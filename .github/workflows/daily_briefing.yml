@@ -1,0 +1,50 @@
+name: Daily Intelligence Briefing (07:00 KST)
+
+on:
+  schedule:
+    # UTC 22:00 = 매일 오전 07:00 KST (전체 브리핑)
+    - cron: '0 22 * * *'
+    # UTC 00:15 = 매일 오전 09:15 KST (전일 드라마·예능 시청률 및 화제성 노티 갱신)
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 lxml python-dotenv google-genai anthropic
+
+      - name: Run Daily Intelligence Pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_ACCESS_TOKEN: ${{ secrets.KAKAO_ACCESS_TOKEN }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_PUBLIC_URL: ${{ secrets.DASHBOARD_PUBLIC_URL }}
+        run: python run_daily.py
+
+      - name: Commit & Push Updated Dashboard and Advertiser DB
+        run: |
+          git config user.name "daily-intelligence-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/ data/
+          git diff --staged --quiet || git commit -m "chore: daily briefing $(date +'%Y-%m-%d')"
+          git push
