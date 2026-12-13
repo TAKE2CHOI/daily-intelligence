@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "weekday": "일",
   "dateLabel": "2026.12.13 (일) · 07:00 업데이트",
-  "generatedAt": "2026-12-13 08:03:21",
+  "generatedAt": "2026-12-13 09:37:10",
   "addedAdsToday": 4,
   "signals": [
     {
@@ -388,108 +388,141 @@
     ],
     "yesterdayBroadcast": {
       "broadcastLabel": "2026.12.12 (토) 방송분",
-      "updatedAt": "08:01",
+      "updatedAt": "09:37",
       "dramas": [
         {
           "title": "굿파트너2",
           "channel": "SBS",
           "group": "지상파",
-          "rating": "14.8%",
-          "rating_val": 14.8,
+          "rating": "16.0%",
+          "rating_val": 16.0,
           "url": "https://search.naver.com/search.naver?query=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "엄마가 미쳤어요",
-          "channel": "KBS1",
-          "group": "지상파",
-          "rating": "11.7%",
-          "rating_val": 11.7,
-          "url": "https://search.naver.com/search.naver?query=%EC%97%84%EB%A7%88%EA%B0%80%20%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "욕망의 덫",
+          "title": "사랑이 온다",
           "channel": "KBS2",
           "group": "지상파",
-          "rating": "8.7%",
-          "rating_val": 8.7,
-          "url": "https://search.naver.com/search.naver?query=%EC%9A%95%EB%A7%9D%EC%9D%98%20%EB%8D%AB%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "15.5%",
+          "rating_val": 15.5,
+          "url": "https://search.naver.com/search.naver?query=%EC%82%AC%EB%9E%91%EC%9D%B4%20%EC%98%A8%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "가족관계증명서",
-          "channel": "MBC",
+          "title": "기프트",
+          "channel": "tvN",
+          "group": "케이블",
+          "rating": "5.8%",
+          "rating_val": 5.8,
+          "url": "https://search.naver.com/search.naver?query=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "문무",
+          "channel": "KBS2",
           "group": "지상파",
-          "rating": "5.9%",
-          "rating_val": 5.9,
-          "url": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "5.1%",
+          "rating_val": 5.1,
+          "url": "https://search.naver.com/search.naver?query=%EB%AC%B8%EB%AC%B4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "신의 구슬",
+          "channel": "JTBC",
+          "group": "종편",
+          "rating": "4.0%",
+          "rating_val": 4.0,
+          "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%9D%98%20%EA%B5%AC%EC%8A%AC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         }
       ],
       "varieties": [
         {
-          "title": "나 혼자 산다",
+          "title": "놀면 뭐하니? 1부",
           "channel": "MBC",
           "group": "지상파",
-          "rating": "5.4%",
-          "rating_val": 5.4,
-          "url": "https://search.naver.com/search.naver?query=%EB%82%98%20%ED%98%BC%EC%9E%90%20%EC%82%B0%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "7.0%",
+          "rating_val": 7.0,
+          "url": "https://search.naver.com/search.naver?query=%EB%86%80%EB%A9%B4%20%EB%AD%90%ED%95%98%EB%8B%88%3F%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "아침마당",
+          "title": "불후의 명곡",
+          "channel": "KBS2",
+          "group": "지상파",
+          "rating": "6.0%",
+          "rating_val": 6.0,
+          "url": "https://search.naver.com/search.naver?query=%EB%B6%88%ED%9B%84%EC%9D%98%20%EB%AA%85%EA%B3%A1%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "인생퀴즈",
           "channel": "KBS1",
           "group": "지상파",
-          "rating": "4.8%",
-          "rating_val": 4.8,
-          "url": "https://search.naver.com/search.naver?query=%EC%95%84%EC%B9%A8%EB%A7%88%EB%8B%B9%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "4.0%",
+          "rating_val": 4.0,
+          "url": "https://search.naver.com/search.naver?query=%EC%9D%B8%EC%83%9D%ED%80%B4%EC%A6%88%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "그냥사람친구",
-          "channel": "tvN",
-          "group": "케이블",
-          "rating": "4.5%",
-          "rating_val": 4.5,
-          "url": "https://search.naver.com/search.naver?query=%EA%B7%B8%EB%83%A5%EC%82%AC%EB%9E%8C%EC%B9%9C%EA%B5%AC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "궁금한 이야기 Y",
-          "channel": "SBS",
+          "title": "살림하는 남자들 시즌2",
+          "channel": "KBS2",
           "group": "지상파",
-          "rating": "4.1%",
-          "rating_val": 4.1,
-          "url": "https://search.naver.com/search.naver?query=%EA%B6%81%EA%B8%88%ED%95%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0%20Y%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "3.6%",
+          "rating_val": 3.6,
+          "url": "https://search.naver.com/search.naver?query=%EC%82%B4%EB%A6%BC%ED%95%98%EB%8A%94%20%EB%82%A8%EC%9E%90%EB%93%A4%20%EC%8B%9C%EC%A6%8C2%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "미스&미스터 불타는 금요일 2부",
+          "title": "전지적 참견 시점",
+          "channel": "MBC",
+          "group": "지상파",
+          "rating": "2.7%",
+          "rating_val": 2.7,
+          "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EC%A7%80%EC%A0%81%20%EC%B0%B8%EA%B2%AC%20%EC%8B%9C%EC%A0%90%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "강적들",
           "channel": "TV조선",
           "group": "종편",
-          "rating": "3.8%",
-          "rating_val": 3.8,
-          "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%8A%A4%26%EB%AF%B8%EC%8A%A4%ED%84%B0%20%EB%B6%88%ED%83%80%EB%8A%94%20%EA%B8%88%EC%9A%94%EC%9D%BC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "2.7%",
+          "rating_val": 2.7,
+          "url": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%A0%81%EB%93%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "무엇이든 해줄지니 - 비서진",
+          "title": "접속! 무비월드",
           "channel": "SBS",
           "group": "지상파",
-          "rating": "2.5%",
-          "rating_val": 2.5,
-          "url": "https://search.naver.com/search.naver?query=%EB%AC%B4%EC%97%87%EC%9D%B4%EB%93%A0%20%ED%95%B4%EC%A4%84%EC%A7%80%EB%8B%88%20-%20%EB%B9%84%EC%84%9C%EC%A7%84%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "1.8%",
+          "rating_val": 1.8,
+          "url": "https://search.naver.com/search.naver?query=%EC%A0%91%EC%86%8D%21%20%EB%AC%B4%EB%B9%84%EC%9B%94%EB%93%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "신랑수업2",
-          "channel": "채널A",
-          "group": "종편",
-          "rating": "1.4%",
-          "rating_val": 1.4,
-          "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EB%9E%91%EC%88%98%EC%97%852%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "전현무계획4 2부",
-          "channel": "MBN",
-          "group": "종편",
-          "rating": "1.1%",
-          "rating_val": 1.1,
-          "url": "https://search.naver.com/search.naver?query=%EC%A0%84%ED%98%84%EB%AC%B4%EA%B3%84%ED%9A%8D4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "title": "지구마불 세계여행4",
+          "channel": "ENA",
+          "group": "케이블",
+          "rating": "1.8%",
+          "rating_val": 1.8,
+          "url": "https://search.naver.com/search.naver?query=%EC%A7%80%EA%B5%AC%EB%A7%88%EB%B6%88%20%EC%84%B8%EA%B3%84%EC%97%AC%ED%96%894%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         }
       ],
-      "buzzNotis": []
+      "buzzNotis": [
+        {
+          "tag": "화제 프로그램",
+          "title": "김우빈 일냈다…‘기프트’ 2회만에 시청률 약 2배 껑충",
+          "source": "스포츠동아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41Y3YtZmEyN3BLejBqdU9waVhlbHg1b0h4VndSXzdnNzIwUWlhclZHUnM0NnhZOWx2R09yckdRdjBCRks1ajRZTGsyUXI1aEFDTi16QVJ0LWpIN0ZJRWFjN1B5dmV6VzZvZlpWZnlR?oc=5"
+        },
+        {
+          "tag": "화제성 TOP",
+          "title": "'굿파트너2' 장나라, '외도녀' 김소은 응징 이혼쇼 시작→화제성 1위 등극 [종합]",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOZ2x2MG1WODdsNmZXa1VZMjd3bGRZNjlkNFRuUy1kc2NkU3J1NDE5SEpTT1B2SjNQWWJycVRpY3ZiRlZidWVxSmt1TkFnZ1hDSkJSM1pDSnJ4MXdBYV9DNExuNUlnV1hULVlQOWRuTmZGbmfSAXhBVV95cUxNX3M0NU9yNjcyWUs4ek9UNDh4d0luR2QwUzVFM0ZmWjZReWdXSHU1UFRrLWhaRW5qd2tiOTByX0d5NEIwWUgyMmdjbVFPTWNRS1l3Nm1zLTBkdDZXYkxoMVpRMFV3anlORTF4RmE4SzR3QndTV2thQzE?oc=5"
+        },
+        {
+          "tag": "화제 프로그램",
+          "title": "'굿파트너2' 장나라, 전남편 이혼 사건 조정서 변수 만난다",
+          "source": "스페셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1d2xrZVV1bzJkTEtDUGNNZ0dQVjVqQ0hPTExkM2E4eXBGamg1NG9QY1Nvajl1RTFibEF1eWdLRzNWMGREV2trOXo3Wldqendqb2ZVdDZIZjl3WVpFX3VTTDJBQngwQ0RzV20wdGNfR0c3UQ?oc=5"
+        },
+        {
+          "tag": "화제 프로그램",
+          "title": "[MBC예능결산] 사투리 콩트→숏드라마 제작…2026년 웃음 책임진 '놀뭐'",
+          "source": "iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mNVhRc0JrTmN6VDJGd1hPN2JnTFJLWG0zaklBckVzeE8wWE1KMmtWeGFkZ0VCQnBDaVEtaHc3TmZlSTFWcS1vVjBxNWJWM0toNFRCYQ?oc=5"
+        }
+      ]
     }
   },
   "articles": [
