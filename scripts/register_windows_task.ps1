@@ -22,4 +22,10 @@ $Action1000 = New-ScheduledTaskAction -Execute $PythonwExe -Argument "`"$Project
 $Trigger1000 = New-ScheduledTaskTrigger -Daily -At 10:00AM
 Register-ScheduledTask -TaskName "DailyKakaoSend1000" -Action $Action1000 -Trigger $Trigger1000 -Settings $Settings -Force | Out-Null
 
-Write-Output "✅ Windows 스케줄러 3건 등록 완료: 07:00 전체수집 · 09:15 시청률갱신 · 10:00 카톡 모바일 발송"
+# 4) Windows 로그인 시 대시보드 내부 '지금 업데이트' 버튼용 경량 로컬 서버 자동 기동
+$ActionSrv = New-ScheduledTaskAction -Execute $PythonwExe -Argument "`"$ProjectDir\scripts\local_update_server.py`"" -WorkingDirectory $ProjectDir
+$TriggerSrv = New-ScheduledTaskTrigger -AtLogOn
+$SettingsSrv = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Days 365) -MultipleInstances IgnoreNew
+Register-ScheduledTask -TaskName "DailyIntelligenceUpdateServer" -Action $ActionSrv -Trigger $TriggerSrv -Settings $SettingsSrv -Force | Out-Null
+
+Write-Output "✅ Windows 스케줄러 4건 등록 완료: 07:00 전체수집 · 09:15 시청률갱신 · 10:00 카톡발송 · 로그인시 업데이트버튼 서버"

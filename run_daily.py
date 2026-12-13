@@ -46,11 +46,16 @@ def _auto_git_push(today_iso: str) -> None:
         diff = subprocess.run(["git", "diff", "--staged", "--quiet"], cwd=BASE_DIR)
         if diff.returncode != 0:
             subprocess.run(["git", "commit", "-m", f"update: daily briefing {today_iso}"], cwd=BASE_DIR, check=False, capture_output=True)
-            res = subprocess.run(["git", "push", "origin", "main"], cwd=BASE_DIR, capture_output=True, text=True)
-            if res.returncode == 0:
-                print("[git] GitHub Pages 자동 배포 완료!")
+        subprocess.run(["git", "pull", "--rebase", "-X", "theirs", "origin", "main"], cwd=BASE_DIR, check=False, capture_output=True)
+        res = subprocess.run(["git", "push", "origin", "main"], cwd=BASE_DIR, capture_output=True, text=True)
+        if res.returncode == 0:
+            print("[git] GitHub Pages 자동 배포 완료!")
+        else:
+            res2 = subprocess.run(["git", "push", "--force-with-lease", "origin", "main"], cwd=BASE_DIR, capture_output=True, text=True)
+            if res2.returncode == 0:
+                print("[git] GitHub Pages 동기화 배포 완료!")
             else:
-                print(f"[git] 푸시 스킵: {res.stderr.strip()[:120]}")
+                print(f"[git] 푸시 스킵: {res2.stderr.strip()[:120]}")
     except Exception as exc:
         print(f"[git] 자동 배포 건너뜀: {exc}")
 

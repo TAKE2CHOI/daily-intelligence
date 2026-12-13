@@ -134,6 +134,21 @@ nav.tabs button {{
 }}
 nav.tabs button:hover {{ background: rgba(21,23,28,.05); color: var(--ink); }}
 nav.tabs button.active {{ background: var(--ink); color: #fff; }}
+.btn-update {{
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 5px 11px; border-radius: 7px; border: 1px solid var(--teal);
+  background: rgba(14,122,106,.09); color: var(--teal);
+  font-size: 12px; font-weight: 800; transition: all .15s;
+}}
+.btn-update:hover {{ background: var(--teal); color: #fff; }}
+.btn-update:disabled {{ opacity: .65; cursor: wait; }}
+.update-toast {{
+  position: fixed; right: 20px; bottom: 20px; z-index: 999;
+  background: var(--ink); color: #fff; padding: 11px 16px; border-radius: 10px;
+  font-size: 12.5px; font-weight: 700; box-shadow: 0 10px 28px rgba(0,0,0,.22);
+  display: none; align-items: center; gap: 8px;
+}}
+.update-toast.show {{ display: inline-flex; }}
 
 /* Layout */
 .layout {{ display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; padding: 22px 28px 56px; }}
@@ -387,8 +402,10 @@ mark {{ background: #FFF2A8; padding: 0 2px; border-radius: 2px; }}
       <button data-tab="etc">4. 기타·서울랜드</button>
       <button data-tab="yt_analysis">유튜브 채널 분석</button>
       <button data-tab="gov">공공 입찰 (1억+)</button>
+      <button id="btnAutoUpdate" class="btn-update" title="최신 뉴스·시청률·유튜브·입찰 즉시 수집 및 새로고침">🔄 지금 업데이트</button>
     </nav>
   </header>
+  <div id="updateToast" class="update-toast"></div>
 
   <div class="layout">
     <main class="main-col">
@@ -964,12 +981,81 @@ function renderAll() {{
 
 // Events
 document.getElementById("mainTabs").addEventListener("click", e => {{
-  if (e.target.tagName !== "BUTTON") return;
-  document.querySelectorAll("#mainTabs button").forEach(b => b.classList.remove("active"));
+  if (e.target.tagName !== "BUTTON" || !e.target.dataset.tab) return;
+  document.querySelectorAll("#mainTabs button[data-tab]").forEach(b => b.classList.remove("active"));
   e.target.classList.add("active");
   activeTab = e.target.dataset.tab;
   renderAll();
 }});
+
+// 대시보드 내부 '지금 업데이트' 버튼 (대표님 PC 로컬 서버 연동 + 모바일/웹 최신 JSON 즉시 리로드)
+(function initAutoUpdateButton() {{
+  const btn = document.getElementById("btnAutoUpdate");
+  const toast = document.getElementById("updateToast");
+  if (!btn || !toast) return;
+  const showToast = (msg, autoHideMs = 0) => {{
+    toast.textContent = msg;
+    toast.classList.add("show");
+    if (autoHideMs > 0) setTimeout(() => toast.classList.remove("show"), autoHideMs);
+  }};
+
+  btn.addEventListener("click", async () => {{
+    if (btn.disabled) return;
+    btn.disabled = true;
+    btn.textContent = "⏳ 업데이트 중…";
+    showToast("🔄 최신 인텔리전스(뉴스·시청률·유튜브·입찰) 수집 중입니다… (약 40초 소요)");
+
+    try {{
+      const res = await fetch("http://127.0.0.1:8765/api/update", {{ method: "POST" }});
+      if (!res.ok) throw new Error("local updater unavailable");
+
+      // 완료까지 폴링
+      const poll = setInterval(async () => {{
+        try {{
+          const sr = await fetch("http://127.0.0.1:8765/api/status");
+          const st = await sr.json();
+          if (!st.running) {{
+            clearInterval(poll);
+            if (st.status === "done") {{
+              showToast("✅ 업데이트 완료! 최신 화면을 불러옵니다…");
+              setTimeout(() => location.reload(), 900);
+            }} else {{
+              btn.disabled = false;
+              btn.textContent = "🔄 지금 업데이트";
+              showToast("⚠️ " + (st.message || "업데이트 중 오류가 발생했습니다."), 5000);
+            }}
+          }}
+        }} catch (_) {{
+          clearInterval(poll);
+          btn.disabled = false;
+          btn.textContent = "🔄 지금 업데이트";
+        }}
+      }}, 2000);
+    }} catch (_) {{
+      // 모바일/외부 웹 접속 시: GitHub Pages에서 최신 날짜 JSON 캐시 무시하고 즉시 재로딩
+      try {{
+        const dr = await fetch(`data/dates.json?t=${{Date.now()}}`);
+        if (dr.ok) {{
+          const list = await dr.json();
+          if (list.length) {{
+            const latest = list[0].date;
+            const jr = await fetch(`data/${{latest}}.json?t=${{Date.now()}}`);
+            if (jr.ok) {{
+              DATA = await jr.json();
+              ARCHIVE_STORE[latest] = DATA;
+              renderAll();
+              showToast(`✅ 최신 배포 데이터(${{latest}})로 새로고침 완료!`, 3500);
+              btn.disabled = false;
+              btn.textContent = "🔄 지금 업데이트";
+              return;
+            }}
+          }}
+        }}
+      }} catch (_) {{}}
+      location.reload();
+    }}
+  }});
+}})();
 document.getElementById("dmTabs").addEventListener("click", e => {{
   if (!e.target.dataset.dm) return;
   document.querySelectorAll("#dmTabs button").forEach(b => b.classList.remove("active"));
