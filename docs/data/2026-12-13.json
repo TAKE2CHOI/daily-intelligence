@@ -2,29 +2,36 @@
   "date": "2026-12-13",
   "weekday": "일",
   "dateLabel": "2026.12.13 (일) · 07:00 업데이트",
-  "generatedAt": "2026-12-13 09:37:10",
-  "addedAdsToday": 4,
+  "generatedAt": "2026-12-13 09:44:56",
+  "addedAdsToday": 1,
   "signals": [
     {
       "badge": "드라마",
       "color": "var(--purple)",
       "href": "#article-1",
       "title": "조진웅 불러낸 tvN, 잃을 것 없는 방송사의 선택",
-      "desc": "tvN이 조진웅을 캐스팅하며 AI 기술을 활용한 드라마 제작에 나섰다."
+      "desc": "tvN이 조진웅을 캐스팅하며 공격적인 콘텐츠 전략을 펼치고 있다."
     },
     {
       "badge": "AI",
       "color": "var(--blue)",
       "href": "#article-5",
       "title": "AI가 보고 듣는 시대, 퀄컴이 6G에 주목한 이유",
-      "desc": "퀄컴이 AI 기술과 6G 통신의 결합에 주목하며 미래 기술 발전에 투자하고 있다."
+      "desc": "퀄컴이 AI와 연결된 6G 기술에 전략적 초점을 맞추고 있다."
+    },
+    {
+      "badge": "YT",
+      "color": "var(--rose)",
+      "href": "#article-9",
+      "title": "메타·틱톡·유튜브, 2031년 동영상 광고 시장 72% 차지",
+      "desc": "메타, 틱톡, 유튜브 3개사가 2031년 동영상 광고 시장의 약 3분의 2를 차지할 것으로 예상된다."
     },
     {
       "badge": "서울랜드",
       "color": "var(--amber)",
-      "href": "#article-9",
-      "title": "'부산 풀코스' 밈으로 뜨더니…'이곳' 또 관광지 1위 올랐다",
-      "desc": "소셜 미디어 밈을 통해 관광 붐이 일어나며 특정 관광지가 최고 인기도를 기록했다."
+      "href": "#article-13",
+      "title": "부산 풀코스 밈으로 뜨더니, 이곳이 관광지 1위 올랐다",
+      "desc": "부산 풀코스 밈이 화제를 모으면서 특정 관광지가 인기도 1위로 급상승했다."
     }
   ],
   "dramaMetrics": {
@@ -388,7 +395,7 @@
     ],
     "yesterdayBroadcast": {
       "broadcastLabel": "2026.12.12 (토) 방송분",
-      "updatedAt": "09:37",
+      "updatedAt": "09:43",
       "dramas": [
         {
           "title": "굿파트너2",
@@ -538,7 +545,7 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WTko0RHlrVEtsM2RXTEhma2VkNlFjcDVUckYtZ0s0bDdNeE55MDF2cnB6RmRPS0VnQ3NnemVpYy02ejBGZkxabkZTa0k0Y183VzRpZjB0U3o?oc=5",
       "raw_summary": "[김민서의 AI가-중계] 조진웅 불러낸 tvN, 잃을 것 없는 방송사의 선택 미디어펜",
       "id": 1,
-      "summary": "tvN이 조진웅을 캐스팅하며 AI 기술을 활용한 드라마 제작에 나섰다."
+      "summary": "tvN이 조진웅을 캐스팅하며 공격적인 콘텐츠 전략을 펼치고 있다."
     },
     {
       "group": "drama",
@@ -552,7 +559,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLdnRWcW4wb0Rub1d6bGdEVS1uS3Ria3FZMWRrdWhKdGJCXzkzalRkeGYyMVdDelFuLUFMenMxOXZCNTJxTXNXZHdQcVBaeTBDZGxaM2xaWThjZWhmUTFYZVFDRUNZdnpNUzRGM1pHVQ?oc=5",
       "raw_summary": "[AI드라마의 역습②] 유튜브로 몰려드는 AI 드라마, 국경 없는 영상시장 케이트렌디뉴스",
       "id": 2,
-      "summary": "AI로 제작된 드라마가 유튜브를 중심으로 확산되며 글로벌 콘텐츠 시장 경쟁이 심화되고 있다."
+      "summary": "AI 드라마가 유튜브를 통해 글로벌 시장으로 확산되고 있다."
     },
     {
       "group": "drama",
@@ -562,11 +569,11 @@
       "source": "인베스트 | invest",
       "trusted": false,
       "date": "2026.12.11",
-      "title": "세계가 열광하는 K-콘텐츠, 국내 제작업계는 생존 고민",
+      "title": "세계가 열광하는 K-콘텐츠, 정작 국내 제작업계는 생존 고민",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xRVBKZ20tTXlZWVRDeE9fTl81MGhVdDFRMHlIVW5OZDRYTkxwQzFuQlNsVTFRMDFjV1F4MUVNZnR3SDBVNXdkRy0wTkJaRlFCalJGUXVuc3BqMEtHcEtaZk9sZ1VQZGhuaWZseXN0bW5hUdIBdkFVX3lxTFA5a0gxMnRoRmZKVDZYV0hnTm5hMUZGRjRSOXgtYzlScHBlNE00emZiR2czWmlqR3ZKb1F5R3M1bUNXckNqUndLcW4tczFJclo2OTRvVFNPU2JocWh0N0tHM3U2N1JsZ0tLUjJsbWlqNWxVNjBYZ2c?oc=5",
       "raw_summary": "[현장] 세계가 열광하는 K-콘텐츠... 정작 국내 콘텐츠 제작업계는 생존 고민 인베스트 | invest",
       "id": 3,
-      "summary": "K-콘텐츠가 세계적으로 인기를 얻고 있으나 국내 제작사들은 경영난으로 어려움을 겪고 있다."
+      "summary": "K-콘텐츠는 글로벌 인기지만 국내 제작사들은 경영난으로 어려움을 겪고 있다."
     },
     {
       "group": "drama",
@@ -580,7 +587,7 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11cm5hY2JmSkhYS1llVFJJWjA3ZC1TcEhhUTBnZXRYWFJCc05fNEVXNnFvYmxWVWFyaWxpNzBIQUJJZ1BuM2pHaEVXUkZQMXI5YmhHa2lpRGRkdzhJSTRYUWRlR1g0dHdWWEhZQmtNTEVpU2s?oc=5",
       "raw_summary": "영화 '폭설' 3주 연속 1위, OTT '두번째 시그널' 첫 방송 뒤 정상 올라 비즈니스포스트",
       "id": 4,
-      "summary": "영화 '폭설'이 3주 연속 박스오피스 1위를 차지했고 OTT 콘텐츠도 인기를 끌고 있다."
+      "summary": "'폭설'이 연속 1위를 유지하고 '두번째 시그널'도 OTT 차트 최상위에 진입했다."
     },
     {
       "group": "ai",
@@ -594,7 +601,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TdEhUMll5ckdGTnJCUXM5WDBQQXNJUFhRaEtCdndSVXcwV1JVRVROVzdvcVZ4bWh6ZEtDV0dKRzdFT2Y5YUZPRUJIWkdyS1NVUnNucVh3?oc=5",
       "raw_summary": "AI가 보고 듣는 시대…퀄컴이 6G에 주목한 이유 지디넷코리아",
       "id": 5,
-      "summary": "퀄컴이 AI 기술과 6G 통신의 결합에 주목하며 미래 기술 발전에 투자하고 있다."
+      "summary": "퀄컴이 AI와 연결된 6G 기술에 전략적 초점을 맞추고 있다."
     },
     {
       "group": "ai",
@@ -604,11 +611,11 @@
       "source": "전자신문",
       "trusted": true,
       "date": "2026.12.11",
-      "title": "앤트로픽, AI 에이전트 '클로드 듀엣' 한국 등 150개국 개시",
+      "title": "앤트로픽, AI 에이전트 '클로드 듀엣' 150개국 개시",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jMHlON2xTOWVPNFpuS1hSOVBOM1RKOE1hUTFubmxrT2xBSnBWSWZYOUxNU2s1eG5tMVlvZWFJYU1DUzVpeG5UVWc2djlVUQ?oc=5",
       "raw_summary": "앤트로픽, AI 에이전트 '클로드 듀엣' 한국 등 150개국 개시 전자신문",
       "id": 6,
-      "summary": "앤트로픽의 AI 에이전트 '클로드 듀엣'이 한국을 포함 150개국에서 서비스를 시작했다."
+      "summary": "앤트로픽의 AI 에이전트 '클로드 듀엣'이 한국을 포함 150개국에서 출시됐다."
     },
     {
       "group": "ai",
@@ -618,11 +625,11 @@
       "source": "디지털 인사이트 DIGITAL iNSIGHT",
       "trusted": false,
       "date": "2026.12.10",
-      "title": "'생성'에서 '제작'으로, 디지털 에이전시가 본 영상 AI의 현주소",
+      "title": "'생성'에서 '제작'으로, 영상 AI의 현주소",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQUXRDaGZCd2x6TFVxVFZTYXJuUnlENlZ0aXJnMERrbHl6WTNyOVhsMDJXWUhFd2F6X05GVFlZMWc2NFJKV0FJQmRNVjUxdDJwLXhFd25qYTk2YVlfRlVBM0tRTlVIZ3RZRUhfckhvSWpqVEcxMkhGM05XRk1lLTVsNEJybm9uR1NVVnNXQkNXSXRsZ29hZElpOWhWSVB6THRydVNES21YWEplT3R5S2FvV09NYkY5YXFPX2xTd0xYa3Z6d1RmMnY4cFl4S3JNZGFaaW5nTUhGWGIxSDZDYm1JaDV6bHpENjFSTWQ3NmFtRHpPSi1Fd3U4MGdBYkt5S3dqdlZMdkp6bXBfUQ?oc=5",
       "raw_summary": "‘생성’에서 ‘제작’으로… 디지털 에이전시가 본 영상 AI의 현주소 디지털 인사이트 DIGITAL iNSIGHT",
       "id": 7,
-      "summary": "영상 AI 기술이 단순 생성을 넘어 본격적인 제작 단계로 진화하고 있다는 평가가 나온다."
+      "summary": "디지털 에이전시가 본 영상 AI는 단순 생성에서 실질적 제작 단계로 진화 중이다."
     },
     {
       "group": "ai",
@@ -636,7 +643,63 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xRXY5bGVWdHYtdDBXbmlXSHRVdThDcGtKTGZzSGY4RDB6U1FWNlJlT2loaHlZdXFRQ3ZUZGk5Y3VzUnRkM0VVc2Z0NFRTWUhjVDFKUmdtN25QdWhjaFNtdTBpc2hNdFZXX0hzSHBWbmVNZw?oc=5",
       "raw_summary": "AI 에이전트가 뭐길래? '답변하는 AI'에서 '행동하는 AI'로 미래한국",
       "id": 8,
-      "summary": "기존의 질문에 답하는 AI를 넘어 직접 행동하고 작업을 수행하는 AI 에이전트 기술이 주목받고 있다."
+      "summary": "기존 질문에 답하는 AI를 넘어 스스로 작업을 수행하고 의사결정하는 'AI 에이전트' 시대가 도래하고 있다."
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "지디넷코리아",
+      "trusted": true,
+      "date": "2026.12.09",
+      "title": "메타·틱톡·유튜브, 2031년 동영상 광고 시장 72% 차지",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nS015TkxHSzBVeGhTM0FfN05SWmlDV2pSUjlpOGxqNTVIc053SmgzMERXU0xiZUxTZkliM25TaW96MjIzZGlIcEc2cFhEaHhkSjkyNWNB?oc=5",
+      "raw_summary": "\"메타·틱톡·유튜브, 2031년 동영상 광고 시장 72% 차지\" 지디넷코리아",
+      "id": 9,
+      "summary": "메타, 틱톡, 유튜브 3개사가 2031년 동영상 광고 시장의 약 3분의 2를 차지할 것으로 예상된다."
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "IT조선",
+      "trusted": true,
+      "date": "2026.12.11",
+      "title": "무료 오디오북 출시한 유튜브, 스포티파이·아마존 오디블에 도전",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxcGZLQkdObENhMTUxdVh5YVNZMlNjUGVrZDNwakRNSGE5WV9yUnFiTGhubHl1dllMV3YwOWFEWjBmQ2pBcEVMNmM3OGVBcXFaMWxodGQwUjZuUlJRZVNPSkg5Tm1YcWNfUkpZLWl0ZUxnY3BN0gF0QVVfeXFMUHFwZktCR05sQ2ExNTF1WHlhU1kyU2NQZWtkM3BqRE1IYTlZX3JScWJMaG5seXV2WUxXdjA5YURaMGZDakFwRUw2Yzc4ZUFxcVoxbGh0ZDBSNm5SUlFlU09KSDlObVhxY19SSlktaXRlTGdjcE0?oc=5",
+      "raw_summary": "‘무료 오디오북’ 꺼낸 유튜브, 스포티파이·아마존 오디블에 도전장 IT조선",
+      "id": 10,
+      "summary": "유튜브가 무료 오디오북 서비스를 론칭해 스포티파이, 아마존 오디블 등 기존 강자들과 경쟁에 나선다."
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "아이보스",
+      "trusted": true,
+      "date": "2026.12.11",
+      "title": "유튜브, 북튜브 기반 오디오북 시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sNkY1UWJVNVMyZk1vUG1Jb0xQX3lacXNEdTlCMXhTR3Y1Z040R1VWMmVFd3hOTGN0V3VtRHJYM1VXeHFuRV9PU2FrOUJrS2s?oc=5",
+      "raw_summary": "유튜브, 북튜브 기반 오디오북 시장 공략 아이보스",
+      "id": 11,
+      "summary": "유튜브가 북튜브 콘텐츠를 활용해 오디오북 시장 진출을 추진 중이다."
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "오픈애즈",
+      "trusted": true,
+      "date": "2026.12.11",
+      "title": "유튜브 레퍼런스 6가지 기준, 인급동 폐지 후 새로운 선정 방식 도입",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56cmtTTlM3amp0d2o1Mm9nSk44Yk16SkJwVDROai1Jc2FiVERqZkdRRUlKb1FNUDVCWE1QOHhfV0dyNHRUQnE2WFZmVmNuc295OWdfTUNVSWRjdWVyOVZwbFdSejY3ZVhFNzZNcVp3?oc=5",
+      "raw_summary": "유튜브 레퍼런스 6가지 기준, 인급동 사라진 뒤엔 이렇게 고릅니다 오픈애즈",
+      "id": 12,
+      "summary": "유튜브가 '인기급상동' 폐지 후 6가지 새로운 기준으로 레퍼런스 콘텐츠를 선정한다."
     },
     {
       "group": "etc",
@@ -646,11 +709,11 @@
       "source": "한국경제",
       "trusted": true,
       "date": "2026.12.02",
-      "title": "'부산 풀코스' 밈으로 뜨더니…'이곳' 또 관광지 1위 올랐다",
+      "title": "부산 풀코스 밈으로 뜨더니, 이곳이 관광지 1위 올랐다",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzYkJrWGswUEdqNjUwckZENlBjaF9zN1BPQzE5NnRWc0JpRlZyTEk2d0FGSWFHQnJZU3ptbHZEN1owTU52YzBxaENJcGtlOWVKQ2dGY1M1cjIwZw?oc=5",
       "raw_summary": "\"부산 풀코스\" 밈으로 뜨더니…'이곳' 또 관광지 1위 올랐다 한국경제",
-      "id": 9,
-      "summary": "소셜 미디어 밈을 통해 관광 붐이 일어나며 특정 관광지가 최고 인기도를 기록했다."
+      "id": 13,
+      "summary": "부산 풀코스 밈이 화제를 모으면서 특정 관광지가 인기도 1위로 급상승했다."
     },
     {
       "group": "etc",
@@ -660,11 +723,11 @@
       "source": "머니투데이",
       "trusted": true,
       "date": "2026.12.05",
-      "title": "'서울랜드 적자여도 괜찮아'…40년 키운 한일시멘트, 운영권 재확보 나서",
+      "title": "서울랜드 적자여도 괜찮아, 한일시멘트 40년 만에 운영권 재확보 추진",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1d1c0QWZfbXY2NjNNSXV1WHNTQTFKQ0Rxb0FGSDY4U3dFbllxX2NNRHgtZDdreVJNNC04WFRvQWN6N0toWFVqS2NGN1B3UkdZeFlablMtRXJQaEpBNHk1OFJ6Yl9WMG9nLXfSAW9BVV95cUxNdVVzMms2dXVVeG9zckh6QVVNMWRLd2lrZzlkeV9TMTlOSUw3THA5SDJVdFhsVzB5SEdESVVOenl5cm5YRVRCV2dPaFJTenpXVENrZmQ1aDNoejhUZ01HanM1dGUxV2xvNXNkaDdwSUU?oc=5",
       "raw_summary": "\"서울랜드 적자여도 괜찮아\"…40년 키운 한일시멘트, 운영권 재확보 나서 머니투데이",
-      "id": 10,
-      "summary": "한일홀딩스가 40년간 운영한 서울랜드의 운영권 재확보를 추진하고 있으며 적자에도 불구하고 사업 계속을 천명했다."
+      "id": 14,
+      "summary": "한일시멘트가 40년간 개발·육성한 서울랜드의 운영권 재확보를 추진하며 장기 비전을 제시했다."
     },
     {
       "group": "etc",
@@ -674,11 +737,11 @@
       "source": "머니투데이",
       "trusted": true,
       "date": "2026.12.06",
-      "title": "서울랜드 적자에도 '우리가 지킨다'...한일홀딩스의 '40년 키운 정'",
+      "title": "서울랜드 적자에도 \"우리가 지킨다\"...한일홀딩스의 '40년 키운 정'",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yRml6UFd0WUJ4T0pYWFZwckg1cVE0NEVKS2JEd2Y5d0xCOVBiMEZUUk44aEQxWEtrOEQzdEF4aEFPQkIydWVlR2dLX2JreF8xQ2JtMHEyUTlCYmFUSDFsc05JUkVLQzlpX2fSAW9BVV95cUxObXNsTWZZNmpUazFFRmN5U2kySkFxcWc4Q1BubGtPbFp6cFpyeWZ1eW9PUmNISlc1SzVvOU54Q3dlS2ExX1YxdkFvTGg4cDZydFNFR2hFdmRSb05CdHBkZl9vZDkwcHJMWGRkNXVPOGs?oc=5",
       "raw_summary": "서울랜드 적자에도 \"우리가 지킨다\"...한일홀딩스의 '40년 키운 정' 머니투데이",
-      "id": 11,
-      "summary": "한일홀딩스가 적자 운영에도 40년간 키워온 서울랜드를 계속 지킬 것을 다짐했다."
+      "id": 15,
+      "summary": "한일홀딩스가 40년간 운영해온 서울랜드가 적자에도 불구하고 계속 지켜나가겠다는 의지를 드러냈다."
     },
     {
       "group": "ai",
@@ -688,11 +751,11 @@
       "source": "TechCrunch AI",
       "trusted": true,
       "date": "2026.12.12",
-      "title": "구글, 데이터 라벨링 스타트업 머코르와의 협력 중단 추진 중",
+      "title": "구글, 데이터 라벨링 스타트업 머코르와의 협력 중단",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "raw_summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "id": 12,
-      "summary": "구글이 머코르와의 데이터 라벨링 작업 협력을 중단한 것으로 알려졌으며, 중국 내 의혹과는 별개의 사항으로 보인다."
+      "id": 16,
+      "summary": "구글이 머코르와의 업무를 일시 중단했으며, 이는 중국 내 머코르의 사업 관련 의혹과는 별개의 사안으로 알려졌다."
     },
     {
       "group": "drama",
@@ -702,11 +765,11 @@
       "source": "Variety Digital",
       "trusted": true,
       "date": "2026.12.12",
-      "title": "포스트 말론, 새로운 게임과 수집 카드 게임에 대해 언급",
+      "title": "포스트 말론, 새 게임 영상과 자신의 '너드' 취향 공개",
       "url": "https://variety.com/2026/gaming/news/post-malone-magic-the-gathering-new-game-star-cards-etsy-1236973053/",
       "raw_summary": "Post Malone is a self-proclaimed “giant nerd” who has decided to take his love for tabletop collectible card games to a whole new level by creating his own deck-building strategy video game. On Thursday, Malone (born Austin Post) took the stage at the 2026 Game Awards in Los Angeles to reveal his new project, “Sundown,” […]",
-      "id": 13,
-      "summary": "포스트 말론이 자신을 '거대한 덕후'라고 표현하며 카드 게임 기반의 비디오 게임 개발에 나서고 있다."
+      "id": 17,
+      "summary": "자칭 \"거대한 너드\"인 포스트 말론이 카드 게임에 대한 애정을 바탕으로 직접 개발한 덱 빌딩 전략 게임을 선보였다."
     }
   ],
   "channels": [
@@ -716,13 +779,13 @@
       "channel": "MBCentertainment",
       "channel_url": "https://www.youtube.com/@mbc_i_live_alone",
       "subscribers": "구독자 65.5만명",
-      "views": "조회수 11.1만회",
+      "views": "조회수 56.8만회",
       "published": "1일 전",
-      "video_id": "_zERmFJHu-s",
-      "video_title": "[나 혼자 산다] 능숙하게 청소하는 애견 봉사 유경험자 전현무🐕 아이들과 뛰어놀며 교감하는 시간, MBC 261211 방송",
-      "video_url": "https://www.youtube.com/watch?v=_zERmFJHu-s",
-      "guest": "전현무",
-      "feature": "애견 봉사 경험자의 반려견과의 교감 모습 담은 일상 에피소드",
+      "video_id": "xdzPSKzbfAQ",
+      "video_title": "[나 혼자 산다] 반려묘 애옹이를 데리고 병원에 간 기안84🏥 다행히 괜찮아진 눈 상태, MBC 261211 방송",
+      "video_url": "https://www.youtube.com/watch?v=xdzPSKzbfAQ",
+      "guest": "기안84",
+      "feature": "반려묘 애옹이의 병원 방문기, 눈 상태 회복 과정",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -734,13 +797,13 @@
       "channel": "SBS ",
       "channel_url": "https://www.youtube.com/@SBSRunningMan",
       "subscribers": "구독자 336만명",
-      "views": "조회수 79.8만회",
+      "views": "조회수 79.9만회",
       "published": "5일 전",
       "video_id": "LLt25Wcd-6E",
       "video_title": "[#습집🗂] 나연짱 채령짱 원희짱 이 세 미녀의 만남 너무 기쁘다💘 게임부터 이름표 떼기 + 벌칙까지 알차게 즐기고 간 나연X채령X원희 활약상✨ | 런닝맨 | SBS",
       "video_url": "https://www.youtube.com/watch?v=LLt25Wcd-6E",
       "guest": "나연, 채령, 원희",
-      "feature": "세 여성 게스트 출연으로 게임과 벌칙 콘텐츠 진행",
+      "feature": "트와이스 멤버 3인과 런닝맨의 협력 게임 및 벌칙 진행",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -752,13 +815,13 @@
       "channel": "놀면 뭐하니?",
       "channel_url": "https://www.youtube.com/@Hangoutwith_Yoo",
       "subscribers": "구독자 160만명",
-      "views": "조회수 46.9만회",
-      "published": "12시간 전",
+      "views": "조회수 48.8만회",
+      "published": "14시간 전",
       "video_id": "6aAciBjPUFk",
       "video_title": "[놀면 뭐하니] 강력하고 강렬하다..✨이소라 🎈예나x우재 🤠정일영",
       "video_url": "https://www.youtube.com/watch?v=6aAciBjPUFk",
-      "guest": "이소라, 예나, 우재, 정일영",
-      "feature": "서울가요제 연계 가수 출연 스페셜 에피소드",
+      "guest": "이소라, 예나, 정일영",
+      "feature": "서울가요제 출연진과의 뮤직 토크 및 성격 분석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -770,13 +833,13 @@
       "channel": "777PLAY : 칠칠칠 플레이 및 미미미누",
       "channel_url": "https://www.youtube.com/@mimiminu_official",
       "subscribers": "구독자 213만명",
-      "views": "조회수 17.6만회",
+      "views": "조회수 18.1만회",
       "published": "1일 전",
       "video_id": "ewwSrMgzjX4",
       "video_title": "미미미누 압박 면접ㅣ언더비전",
       "video_url": "https://www.youtube.com/watch?v=ewwSrMgzjX4",
-      "guest": "미미미누",
-      "feature": "언더비전 신입 사원 채용 테마의 엔터테인먼트 콘텐츠",
+      "guest": "단독 진행",
+      "feature": "언더비전 신입 사원 채용 압박 면접 콘셉트",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -787,14 +850,14 @@
       "tierLabel": "메가 (토업로드→일리포트)",
       "channel": "김종국 GYM JONG KOOK",
       "channel_url": "https://www.youtube.com/@GYMJONGKOOK",
-      "subscribers": "구독자 313만명",
+      "subscribers": "집계중",
       "views": "조회수 7.8만회",
       "published": "2일 전",
       "video_id": "uodCcmt8hvo",
-      "video_title": "우리 본 적 있지 않아요...? (Feat. 사무라이 바텐더, 마선호)",
+      "video_title": "야구장 만취남 매니저 ㅋ ... (Feat. APBC 2026, 마선호)",
       "video_url": "https://www.youtube.com/watch?v=uodCcmt8hvo",
-      "guest": "사무라이 바텐더, 마선호",
-      "feature": "일본 도쿄돔 야구 직관과 한국 응원단 체험 여행 콘텐츠",
+      "guest": "마선호",
+      "feature": "도쿄돔 야구 경기 직관 및 한국 응원단 체험기",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -806,13 +869,13 @@
       "channel": "잡식맨 JOBXICMAN",
       "channel_url": "https://www.youtube.com/@YOOXICMAN",
       "subscribers": "구독자 145만명",
-      "views": "조회수 56.6만회",
+      "views": "조회수 56.7만회",
       "published": "2일 전",
       "video_id": "P9HsgFVgjkQ",
       "video_title": "굽네 1황 고추바사삭의 자리를 위협한다는 신메뉴 먹어봤습니다. (굽네 신메뉴 '파떡치')",
       "video_url": "https://www.youtube.com/watch?v=P9HsgFVgjkQ",
       "guest": "단독 진행",
-      "feature": "굽네 신메뉴 '파떡치' 먹방 리뷰",
+      "feature": "굽네 신메뉴 '파떡치' 리뷰 및 기존 메뉴와 비교",
       "ad_type": "PPL",
       "ad_brand": "굽네",
       "ad_industry": "자동차/모빌리티",
@@ -830,7 +893,7 @@
       "video_title": "600만 조회수의 일본식 간장계란밥 만들어보기",
       "video_url": "https://www.youtube.com/watch?v=d1u1KnW_eAc",
       "guest": "단독 진행",
-      "feature": "600만 조회수 일본식 간장계란밥 레시피 재현 콘텐츠",
+      "feature": "600만 조회수 일본식 간장계란밥 레시피 재현",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -841,14 +904,14 @@
       "tierLabel": "vs 살찐삼촌 (육류/맛집리뷰)",
       "channel": "정육왕 MeatCreator",
       "channel_url": "https://www.youtube.com/@meatcreator",
-      "subscribers": "구독자 83.1만명",
+      "subscribers": "집계중",
       "views": "조회수 4.9만회",
       "published": "3일 전",
       "video_id": "Xt0UscuOjfE",
       "video_title": "현지 홍소육은 진짜 맛있을까? / 상해 원조 게살비빔면, 홍소육, 야식 맛집",
       "video_url": "https://www.youtube.com/watch?v=Xt0UscuOjfE",
       "guest": "단독 진행",
-      "feature": "상해 맛집 여행에서 홍소육, 게살비빔면 등 현지 음식 체험",
+      "feature": "상해 맛집 투어 및 고단백 돼지안심 소세지 판매",
       "ad_type": "PPL+커머스",
       "ad_brand": "정육왕 고단백 돼지안심 소세지",
       "ad_industry": "플랫폼/IT",
@@ -866,7 +929,7 @@
       "video_title": "2+1 터졌다! 3,333원으로 도파민 꽉 껴;;",
       "video_url": "https://www.youtube.com/watch?v=iid0Okor244",
       "guest": "단독 진행",
-      "feature": "GS25 2+1 치즈폭탄 라볶퀸 신상품 먹방 및 레시피 소개",
+      "feature": "GS25 2+1 치즈폭탄 라볶퀸 신상품 먹방 및 레시피",
       "ad_type": "PPL",
       "ad_brand": "라볶퀸, GS25",
       "ad_industry": "금융/카드",
@@ -875,38 +938,38 @@
     {
       "tier": "급상승",
       "tierLabel": "화제/역주행 채널",
-      "channel": "SBS 뉴스",
-      "channel_url": "https://www.youtube.com/@sbsnews8",
+      "channel": "원초적 인사이트 : 쇼츠로 파이프라인 만들기",
+      "channel_url": "https://www.youtube.com/@onein-z8x",
       "subscribers": "집계중",
-      "views": "조회수 1.5만회",
-      "published": "1일 전",
-      "video_id": "eGKjS0Gq1Yg",
-      "video_title": "2천만 인기 '토스트 알바'..이젠 직접 해볼 수 있다? / 모닝 핫토픽 / SBS 모닝와이드",
-      "video_url": "https://www.youtube.com/watch?v=eGKjS0Gq1Yg",
+      "views": "조회수 4.1만회",
+      "published": "8개월 전",
+      "video_id": "qVDj8Z2gAE4",
+      "video_title": "\"지금 멈추면 안돼요\"유튜브가 채널 떡상 시키는 5가지 신호",
+      "video_url": "https://www.youtube.com/watch?v=qVDj8Z2gAE4",
       "guest": "단독 진행",
-      "feature": "토스트 알바 영상 유행 현상을 다룬 뉴스 보도",
+      "feature": "유튜브 채널 떡상 직전의 5가지 신호 분석 가이드",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
-      "description": "요즘 '이순채'라는 토스트 가게 아르바이트생이 본인이 일하는 영상을 직접 찍은 영상이 온라인에서 화제가 되고 있습니다\n\n급기야 이 아르바이트를 가상으로 체험해 볼 수 있는 게임까지 나왔습니다.\n\n시작은 지난달 25일, 토스트 가게 아르바이트생 이순채 씨가 올린 영상입니다.\n\n본인 유튜브에 일하는 모습을 1인칭으로 찍은 것이고요. \n\n영상은 단 2개인데, 하나가 2,000만 회 넘게 나왔고 다른 하나가 860만 회, 누적 조회수가 2,900만 회를 기록하며 상당한 인기입니다.\n\n그리고 이 영상처럼 토스트를 만드는 게 진짜 게임으로까지 만들어진 겁니다. \n\n이용자가 직접 게임을 만들어 올리는 플랫폼에 이 토스트 알바가 등장했습니다.\n\n주문에 맞춰 버터를 녹이고 식빵을 구운 뒤, 달걀과 햄 치즈 등을 올리고, 소스도 뿌리고, 포장까지 하나하나 직접 조작하는 방식입니다.\n\n제목과 화면 구도를 보면 이 씨의 영상을 모티브로 한 것으로 보입니다.\n\n이 씨가 일하는 토스트 프랜차이즈 본사 역시도 이런 상황에 맞게 박자에 맞춰 재료를 쌓아 토스트를 완성하는 게임을 내놨습니다.\n\n개인도 손쉽게 게임을 만들어 퍼뜨릴 수 있게 되면서, 밈을 보고 공유하던 데서 한발 나아가 직접"
+      "description": "떡상 직전에 채널을 접는 크레이터분들이 정말 많습니다 이게 떡상이 안 돼서가 아니라 잘못된 숫자를 보고 있기 때문입니다 구독자가 ..."
     },
     {
       "tier": "급상승",
       "tierLabel": "급상승 신규 채널",
-      "channel": "유노-Yuno",
-      "channel_url": "https://www.youtube.com/@%EC%9C%A0%EB%85%B8-Yuno",
+      "channel": "채널십오야",
+      "channel_url": "https://www.youtube.com/@15ya_egg",
       "subscribers": "집계중",
-      "views": "조회수 138.4만회",
-      "published": "1년 전",
-      "video_id": "sJyH4FGT0Wg",
-      "video_title": "200만 유튜버가 구독자들 몰래 차린 식당에서 최고 매출 내드리고 왔습니다🔥 (with.보물섬-현석님, 재넌)",
-      "video_url": "https://www.youtube.com/watch?v=sJyH4FGT0Wg",
-      "guest": "보물섬-현석, 재넌",
-      "feature": "유튜버가 몰래 차린 식당에서 최고 매출 달성 미션 콘텐츠",
+      "views": "조회수 576.0만회",
+      "published": "2개월 전",
+      "video_id": "Mwncl5gTHFQ",
+      "video_title": "🔔EP.1 FULL | 대한민국 유튜버 역사상 이런 날도 옵니다 | 🔔유튜버 골든벨",
+      "video_url": "https://www.youtube.com/watch?v=Mwncl5gTHFQ",
+      "guest": "유튜버 다수 출연",
+      "feature": "대한민국 유명 유튜버들의 골든벨 토너먼트 출연",
       "ad_type": "PPL",
-      "ad_brand": "보물섬",
-      "ad_industry": "금융/카드",
-      "description": "🍒유노 인스타그램:https://www.instagram.com/u.n.o_o/\n✉광고 및 협찬 문의 이메일 :choiyunho00@naver.com\n★유노 (후원)투네이션★: https://toon.at/donate/637394666084144314\n---------------------------------------------------------------------------------------------\n\n#맛집 \n#mukbang \n#먹방 \n#yuno \n#food \n#eatingshow \n#밥독\n#보물섬 \n#재넌"
+      "ad_brand": "tvN 십오야",
+      "ad_industry": "브랜드/소비재",
+      "description": "대한민국 최고의 유튜버들이 한 자리에 모였다! \n웃음과 재미로 하나 되는 신나는 두뇌 운동회 \n유튜버 골든벨🔔\n\n📍[목] 밤 10:50 tvN 십오야 골든벨\n📍[금] 오후 6시 유튜브 채널십오야 풀버전 공개!\n\n#유튜버골든벨 #YoutuberGoldenbell\ntvN에선 #십오야골든벨 #15yaGoldenbell\n#채널십오야 #십오야 #유튜버 #유료광고포함"
     }
   ],
   "week1Tracking": {
@@ -993,7 +1056,7 @@
         "initial_text": "조회수 22.5만회"
       }
     ],
-    "totalTracked": 31
+    "totalTracked": 34
   },
   "advertisers": [
     {
@@ -1051,6 +1114,20 @@
       "date": "2026.12.13",
       "video": "200만 유튜버가 구독자들 몰래 차린 식당에서 최고 매출 내드리고 왔습니다🔥 (with.보물섬-현석님, 재넌)",
       "url": "https://www.youtube.com/watch?v=sJyH4FGT0Wg"
+    },
+    {
+      "key": "채널십오야::tvN 십오야",
+      "program": "채널십오야",
+      "channel_url": "https://www.youtube.com/@15ya_egg",
+      "tier": "급상승",
+      "ad_type": "PPL",
+      "brand": "tvN 십오야",
+      "industry": "브랜드/소비재",
+      "guest": "유튜버 다수 출연",
+      "count": 1,
+      "date": "2026.12.13",
+      "video": "🔔EP.1 FULL | 대한민국 유튜버 역사상 이런 날도 옵니다 | 🔔유튜버 골든벨",
+      "url": "https://www.youtube.com/watch?v=Mwncl5gTHFQ"
     },
     {
       "key": "tzuyang쯔양::굿쯔, 가든즈",
