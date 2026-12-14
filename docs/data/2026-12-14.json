@@ -2,36 +2,36 @@
   "date": "2026-12-14",
   "weekday": "월",
   "dateLabel": "2026.12.14 (월) · 07:00 업데이트",
-  "generatedAt": "2026-12-14 09:15:16",
-  "addedAdsToday": 2,
+  "generatedAt": "2026-12-14 10:04:44",
+  "addedAdsToday": 1,
   "signals": [
     {
       "badge": "드라마",
       "color": "var(--purple)",
       "href": "#article-1",
-      "title": "조진웅을 캐스팅한 tvN, 잃을 것 없는 방송사의 선택",
-      "desc": "tvN이 조진웅을 새 드라마에 캐스팅하며 적극적인 콘텐츠 투자를 단행했다. 경쟁 심화 속 방송사의 차별화 전략으로 평가된다."
+      "title": "JTBC, '굿데이2'→고현정 '최애로그'…예능 라인업 강화",
+      "desc": "JTBC가 '굿데이2'와 고현정의 '최애로그' 등 신규 예능 프로그램으로 편성을 강화하고 있다."
     },
     {
       "badge": "AI",
       "color": "var(--blue)",
       "href": "#article-5",
-      "title": "장보기부터 회의 준비까지…AI 에이전트 대중화 본격화",
-      "desc": "AI 에이전트가 일상 업무부터 복잡한 작업까지 수행하며 대중화되고 있다. 기술 발전으로 AI 활용 범위가 급속히 확대 중이다."
+      "title": "장보기도 회의 준비도 AI에…AI에이전트 대중화 '성큼'",
+      "desc": "AI 에이전트가 장보기, 회의 준비 등 일상적 업무를 자동화하면서 대중화가 가속화되고 있다."
     },
     {
       "badge": "YT",
       "color": "var(--rose)",
       "href": "#article-9",
-      "title": "무료 오디오북 출시한 유튜브, 스포티파이·아마존 오디블에 도전장",
-      "desc": "유튜브가 무료 오디오북 서비스를 출시해 스포티파이, 아마존 오디블 등과 경쟁합니다."
+      "title": "'무료 오디오북' 꺼낸 유튜브, 스포티파이·아마존 오디블에 도전장",
+      "desc": "유튜브가 무료 오디오북 서비스를 출시하며 스포티파이, 아마존 오디블 등과의 경쟁에 나선다. 오디오 콘텐츠 시장 확장을 노린다."
     },
     {
       "badge": "서울랜드",
       "color": "var(--amber)",
       "href": "#article-13",
-      "title": "부산 밈이 관광지 1위로…또 다른 명소가 떠올랐다",
-      "desc": "'부산 풀코스' 밈 인기에 힘입어 한 관광지가 1위에 올랐습니다."
+      "title": "\"부산 풀코스\" 밈으로 뜨더니…'이곳' 또 관광지 1위 올랐다",
+      "desc": "'부산 풀코스' 밈이 유행하면서 한 관광지가 인기도 1위에 올랐다. SNS 트렌드가 관광 산업에 영향을 미친다."
     }
   ],
   "dramaMetrics": {
@@ -395,7 +395,7 @@
     ],
     "yesterdayBroadcast": {
       "broadcastLabel": "2026.12.13 (일) 방송분",
-      "updatedAt": "09:15",
+      "updatedAt": "10:03",
       "dramas": [
         {
           "title": "사랑이 온다",
@@ -538,14 +538,14 @@
       "cat": "드라마",
       "media": "언론기사",
       "must_include": false,
-      "source": "미디어펜",
-      "trusted": false,
-      "date": "2026.12.10",
-      "title": "조진웅을 캐스팅한 tvN, 잃을 것 없는 방송사의 선택",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WTko0RHlrVEtsM2RXTEhma2VkNlFjcDVUckYtZ0s0bDdNeE55MDF2cnB6RmRPS0VnQ3NnemVpYy02ejBGZkxabkZTa0k0Y183VzRpZjB0U3o?oc=5",
-      "raw_summary": "[김민서의 AI가-중계] 조진웅 불러낸 tvN, 잃을 것 없는 방송사의 선택 미디어펜",
+      "source": "티브이데일리",
+      "trusted": true,
+      "date": "2026.12.11",
+      "title": "JTBC, '굿데이2'→고현정 '최애로그'…예능 라인업 강화",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4Q3MycVZtVDZWLVg4MVRiZWVGMnJFdE80OEVYbHJ6endxMWd1Y2s2ZkRtS1lEREx5WjlfZWM4UFBUMkFJLV9rZGRWSnFDZEtwLWxGeDdDQXZtNjNGM3B1dThuc0FQc1h0MEdBdE16Vk4?oc=5",
+      "raw_summary": "JTBC, \\'굿데이2\\'→고현정 \\'최애로그\\'…예능 라인업 강화 티브이데일리",
       "id": 1,
-      "summary": "tvN이 조진웅을 새 드라마에 캐스팅하며 적극적인 콘텐츠 투자를 단행했다. 경쟁 심화 속 방송사의 차별화 전략으로 평가된다."
+      "summary": "JTBC가 '굿데이2'와 고현정의 '최애로그' 등 신규 예능 프로그램으로 편성을 강화하고 있다."
     },
     {
       "group": "drama",
@@ -555,11 +555,11 @@
       "source": "인베스트 | invest",
       "trusted": false,
       "date": "2026.12.11",
-      "title": "K-콘텐츠 세계적 성공에도 국내 제작업계는 생존 위기",
+      "title": "세계가 열광하는 K-콘텐츠, 정작 국내 제작업계는 생존 고민",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xRVBKZ20tTXlZWVRDeE9fTl81MGhVdDFRMHlIVW5OZDRYTkxwQzFuQlNsVTFRMDFjV1F4MUVNZnR3SDBVNXdkRy0wTkJaRlFCalJGUXVuc3BqMEtHcEtaZk9sZ1VQZGhuaWZseXN0bW5hUdIBdkFVX3lxTFA5a0gxMnRoRmZKVDZYV0hnTm5hMUZGRjRSOXgtYzlScHBlNE00emZiR2czWmlqR3ZKb1F5R3M1bUNXckNqUndLcW4tczFJclo2OTRvVFNPU2JocWh0N0tHM3U2N1JsZ0tLUjJsbWlqNWxVNjBYZ2c?oc=5",
       "raw_summary": "[현장] 세계가 열광하는 K-콘텐츠... 정작 국내 콘텐츠 제작업계는 생존 고민 인베스트 | invest",
       "id": 2,
-      "summary": "한류 콘텐츠가 글로벌 인기를 얻으면서도 국내 제작사들은 채산성 악화로 어려움을 겪고 있다. 산업 구조 개선이 필요한 상황이다."
+      "summary": "K-콘텐츠가 세계적으로 인기를 얻고 있으나 국내 콘텐츠 제작업계는 경영 어려움을 겪고 있다."
     },
     {
       "group": "drama",
@@ -569,25 +569,25 @@
       "source": "비즈니스포스트",
       "trusted": false,
       "date": "2026.12.11",
-      "title": "영화 '폭설' 3주 연속 1위, OTT '두번째 시그널' 신작 순위 진입",
+      "title": "영화 '폭설' 3주 연속 1위, OTT '두번째 시그널' 첫 방송 후 정상 올라",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11cm5hY2JmSkhYS1llVFJJWjA3ZC1TcEhhUTBnZXRYWFJCc05fNEVXNnFvYmxWVWFyaWxpNzBIQUJJZ1BuM2pHaEVXUkZQMXI5YmhHa2lpRGRkdzhJSTRYUWRlR1g0dHdWWEhZQmtNTEVpU2s?oc=5",
       "raw_summary": "영화 '폭설' 3주 연속 1위, OTT '두번째 시그널' 첫 방송 뒤 정상 올라 비즈니스포스트",
       "id": 3,
-      "summary": "영화 '폭설'이 박스오피스 3주 연속 1위를 유지 중이며, OTT 오리지널 '두번째 시그널'이 첫 방송 후 인기리에 안착했다."
+      "summary": "'폭설'이 박스오피스 3주 연속 1위를 차지했고, OTT 콘텐츠 '두번째 시그널'도 첫 방송 후 인기를 모으고 있다."
     },
     {
       "group": "drama",
       "cat": "드라마",
       "media": "언론기사",
       "must_include": false,
-      "source": "성남포커스",
+      "source": "핀포인트뉴스",
       "trusted": false,
       "date": "2026.12.11",
-      "title": "경기도의회 의정홍보위원회, 2027년도 추진 방향 논의",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFA0QXRyM1NHQy1xRXR2X0hEaUg2X1dDMlQ5M0dQcDIzaU9IQjFNaW5MQUphWUExYk5jVXBVb0U1Y2Y4Ujg?oc=5",
-      "raw_summary": "경기도의회 의정홍보위원회, 2027년도 의정홍보 추진 방향 논의 성남포커스",
+      "title": "음원·애니메이션주는 상승, 대형 엔터주는 하락…온도 차 커져",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwYWJfZGpSalVVWDAxemx5dFBTc2pvNVI3cjNiS1ViQWdkQnZjVElmWk13LXdEWkdyQllyZkZFbldDNkU1dGJVYTBHb1VGdnBMa2VVbjJHSTFGWmdpUnhYeDdRRWRzREpoWVJwaDNsWUdvX1BSYlNZ0gF3QVVfeXFMUDBhYl9kalJqVVVYMDF6bHl0UFNzam81UjdyM2JLVWJBZ2RCdmNUSWZaTXctd0RaR3JCWXJmRkVuV0M2RTV0YlVhMEdvVUZ2cExrZVVuMkdJMUZaZ2lSeFh4N1FFZHNESmhZUnBoM2xZR29fUFJiU1k?oc=5",
+      "raw_summary": "음원·애니메이션주는 뛰는데 대형 엔터주는 하락…온도 차 커졌다 핀포인트뉴스",
       "id": 4,
-      "summary": "경기도의회 의정홍보위원회가 2027년도 의정홍보 전략을 논의했다. 향후 의회 홍보 방향성 수립 중이다."
+      "summary": "음원과 애니메이션 관련주는 상승하는 반면 대형 엔터테인먼트주는 하락하며 업종 간 편차가 확대되고 있다."
     },
     {
       "group": "ai",
@@ -597,25 +597,11 @@
       "source": "이데일리",
       "trusted": true,
       "date": "2026.12.11",
-      "title": "장보기부터 회의 준비까지…AI 에이전트 대중화 본격화",
+      "title": "장보기도 회의 준비도 AI에…AI에이전트 대중화 '성큼'",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQME9LQjJBeGduS1VNbHB2RlFHd3BjSTB5dWVkUDhzdzhKT1RqcUtEbXF3NldGUUZ3dlA0TkE2VUx2UlRpVlhyMEVWNTgwazR1czlnSzZ2REZaX3pOZzRPemRxSmhmamYxUGR0WVdFbHVBbVpMVW12RjNYMERtRldZdA?oc=5",
       "raw_summary": "장보기도 회의 준비도 AI에…AI에이전트 대중화 '성큼' 이데일리",
       "id": 5,
-      "summary": "AI 에이전트가 일상 업무부터 복잡한 작업까지 수행하며 대중화되고 있다. 기술 발전으로 AI 활용 범위가 급속히 확대 중이다."
-    },
-    {
-      "group": "ai",
-      "cat": "AI",
-      "media": "언론기사",
-      "must_include": false,
-      "source": "전자신문",
-      "trusted": true,
-      "date": "2026.12.13",
-      "title": "AI 에이전트 확산으로 기업 부담 증가, API 보안 주목",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLOWVaWXVfcnN0YW1fVzRLbEo2QXZPT2dzUmVZX0piUkN0a0pUQ2ZSTVQ2WmFPeUpMOHZLeHBRNmNkOXJ5cHlaVmlUTHBTUQ?oc=5",
-      "raw_summary": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상 전자신문",
-      "id": 6,
-      "summary": "AI 에이전트 도입 확대로 기업의 보안 위협이 커지면서 API 보안의 중요성이 부상하고 있다. 접근 통제 강화 필요성이 대두됐다."
+      "summary": "AI 에이전트가 장보기, 회의 준비 등 일상적 업무를 자동화하면서 대중화가 가속화되고 있다."
     },
     {
       "group": "ai",
@@ -626,10 +612,24 @@
       "trusted": true,
       "date": "2026.12.13",
       "title": "GPT-6.3의 등장과 변화",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OQVBDZVo3eTZfRlZyd21EN1BjcnNpbGN4V3NhZXlWVGx3SkhkbERKeTZ1OTN3SUJXWUNpaUQxcS1wZ0dCT2FLVmxnMUh0U0wwR2RqSU00YjVDdC1HcUpwNkFJLUljc251QjlocDB6WWfSAXRBVV95cUxOdWJnUHJRZ181NXJBYmQ3R1lWMzVwS3l5aG9OclpmSHY0cjRWdlJ2LXpsMmVLcGZuRWVEMmttWUlOa0RUNnA4bEhrWUk1ZjVocFpqZkZsX3B0Rmt5a1dSRElvU0Zvd0ZUNUxhOTdLb2xzejNlRg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51YmdQclFnXzU1ckFiZDdHWVYzNXBLeXlob05yWmZIdjRyNFZ2UnYtemwyZUtwZm5FZUQya21ZSU5rRFQ2cDhsSGtZSTVmNWhwWmpmRmxfcHRGa3lrV1JESW9TRm93RlQ1TGE5N0tvbHN6M2VG0gF0QVVfeXFMTnViZ1ByUWdfNTVyQWJkN0dZVjM1cEt5eWhvTnJaZkh2NHI0VnZSdi16bDJlS3BmbkVlRDJrbVlJTmtEVDZwOGxIa1lJNWY1aHBaamZGbF9wdEZreWtXUkRJb1NGb3dGVDVMYTk3S29sc3ozZUY?oc=5",
       "raw_summary": "﻿GPT-6.3의 등장과 변화 [윤석빈의 Thinking] IT조선",
+      "id": 6,
+      "summary": "최신 AI 모델 GPT-6.3의 출시로 인한 기술 변화와 영향에 대한 분석이다."
+    },
+    {
+      "group": "ai",
+      "cat": "AI",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "전자신문",
+      "trusted": true,
+      "date": "2026.12.13",
+      "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLOWVaWXVfcnN0YW1fVzRLbEo2QXZPT2dzUmVZX0piUkN0a0pUQ2ZSTVQ2WmFPeUpMOHZLeHBRNmNkOXJ5cHlaVmlUTHBTUQ?oc=5",
+      "raw_summary": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상 전자신문",
       "id": 7,
-      "summary": "GPT-6.3의 출시로 AI 기술 패러다임 변화가 일어나고 있다. 차기 버전의 성능 개선과 활용도 확대가 기대되고 있다."
+      "summary": "AI 에이전트 확산에 따라 기업의 보안 부담이 증가하면서 API 보안 필요성이 대두되고 있다."
     },
     {
       "group": "ai",
@@ -643,7 +643,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03eUFzTFkxSmloSUVIdVFnRE0zX2pmMkJIalZjZU02Zm43d21HQ0RRbzV4NWhPNl80UENwZURkOHF0Y3dVRjFUbFkwZ3lzRnplTmlrcG5n?oc=5",
       "raw_summary": "직업계고서 AI 에이전트·클라우드 배운다…KOSA, 교과개편 지원 지디넷코리아",
       "id": 8,
-      "summary": "KOSA가 직업계고 교과과정에 AI 에이전트와 클라우드 교육을 추가하도록 지원합니다."
+      "summary": "KOSA가 직업계고 교과과정에 AI 에이전트와 클라우드 교육을 추가하도록 지원한다. 미래 산업 인력 양성을 위한 커리큘럼 개편이 추진된다."
     },
     {
       "group": "youtube",
@@ -653,11 +653,11 @@
       "source": "IT조선",
       "trusted": true,
       "date": "2026.12.11",
-      "title": "무료 오디오북 출시한 유튜브, 스포티파이·아마존 오디블에 도전장",
+      "title": "'무료 오디오북' 꺼낸 유튜브, 스포티파이·아마존 오디블에 도전장",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxcGZLQkdObENhMTUxdVh5YVNZMlNjUGVrZDNwakRNSGE5WV9yUnFiTGhubHl1dllMV3YwOWFEWjBmQ2pBcEVMNmM3OGVBcXFaMWxodGQwUjZuUlJRZVNPSkg5Tm1YcWNfUkpZLWl0ZUxnY3BN0gF0QVVfeXFMUHFwZktCR05sQ2ExNTF1WHlhU1kyU2NQZWtkM3BqRE1IYTlZX3JScWJMaG5seXV2WUxXdjA5YURaMGZDakFwRUw2Yzc4ZUFxcVoxbGh0ZDBSNm5SUlFlU09KSDlObVhxY19SSlktaXRlTGdjcE0?oc=5",
       "raw_summary": "‘무료 오디오북’ 꺼낸 유튜브, 스포티파이·아마존 오디블에 도전장 IT조선",
       "id": 9,
-      "summary": "유튜브가 무료 오디오북 서비스를 출시해 스포티파이, 아마존 오디블 등과 경쟁합니다."
+      "summary": "유튜브가 무료 오디오북 서비스를 출시하며 스포티파이, 아마존 오디블 등과의 경쟁에 나선다. 오디오 콘텐츠 시장 확장을 노린다."
     },
     {
       "group": "youtube",
@@ -667,11 +667,11 @@
       "source": "서울경제",
       "trusted": true,
       "date": "2026.12.12",
-      "title": "이영지 1200만뷰 영상 삭제…유튜브가 문제 삼은 이유",
+      "title": "이영지 1200만뷰 영상 삭제…유튜브의 이유는",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tZkk5RnFyWTZxTVhCcDJ5akNoSzhWUVZ2LWhXdGdFRlh3aTQ2ZkFOckpsdlh0bjZsa0lidnNvNjg2Y01uamhYbGtMVFhiN1FONVHSAVNBVV95cUxQZ1l1VnliUTFWcnVsb011bUp6NEJOZE1yeEU5V250QTc2VVNIWHJUSHRCcUg3dUNjalJRNFZXbVN3bUxLVlQ1aVJyZ0pHMDhSeEVJQQ?oc=5",
       "raw_summary": "“다시 돌려주세요. 제발” 이영지 1200만뷰 영상 날아갔다…유튜브가 문제 삼은 건 서울경제",
       "id": 10,
-      "summary": "유튜브가 유명 크리에이터 이영지의 1200만뷰 영상을 삭제했습니다."
+      "summary": "유튜브가 유튜버 이영지의 1200만뷰 영상을 삭제했다. 플랫폼의 콘텐츠 정책 위반이 원인으로 지적된다."
     },
     {
       "group": "youtube",
@@ -685,7 +685,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KRy1zbjRCc245bEVtdkQ4d1JhMDlpRXJTVjdJMk9oRnB4Y0VTUHNYX0R6c0JiM0FBYnJqTW11ZG1WSjM0ZmVNMmFvdjVEckN3MGppMGxpa2JieGdsYnluTW8xT24td1XSAWxBVV95cUxPN3BKb2doR2d1RGxJWTBUNUhRZkxsbmdNQ0hoOFkwdEtRTlNHY3RhTmhycVZFdUNNd0d6blNkUE9CQ2pDUkY4VUdLNjZnam1xekhGUlM1NTNFMkFfR0c1M3owMEloUWhUZV9YdnU?oc=5",
       "raw_summary": "구독자보다 '구매전환율' 숏폼 마케팅 판도 바뀐다 머니투데이",
       "id": 11,
-      "summary": "숏폼 마케팅에서 구독자 수보다 구매전환율이 중요한 지표로 변화하고 있습니다."
+      "summary": "숏폼 마케팅에서 구독자 수보다 구매전환율이 중요해지고 있다. 마케팅 성과 평가 기준이 변화하고 있다."
     },
     {
       "group": "youtube",
@@ -699,7 +699,7 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56cmtTTlM3amp0d2o1Mm9nSk44Yk16SkJwVDROai1Jc2FiVERqZkdRRUlKb1FNUDVCWE1QOHhfV0dyNHRUQnE2WFZmVmNuc295OWdfTUNVSWRjdWVyOVZwbFdSejY3ZVhFNzZNcVp3?oc=5",
       "raw_summary": "유튜브 레퍼런스 6가지 기준, 인급동 사라진 뒤엔 이렇게 고릅니다 오픈애즈",
       "id": 12,
-      "summary": "유튜브가 추천 콘텐츠 선정 시 6가지 새로운 기준을 적용합니다."
+      "summary": "유튜브가 추천 영상 선정의 6가지 기준을 공개했다. '인기급상승' 폐지 후 새로운 기준으로 콘텐츠를 추천한다."
     },
     {
       "group": "etc",
@@ -709,11 +709,11 @@
       "source": "한국경제",
       "trusted": true,
       "date": "2026.12.02",
-      "title": "부산 밈이 관광지 1위로…또 다른 명소가 떠올랐다",
+      "title": "\"부산 풀코스\" 밈으로 뜨더니…'이곳' 또 관광지 1위 올랐다",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzYkJrWGswUEdqNjUwckZENlBjaF9zN1BPQzE5NnRWc0JpRlZyTEk2d0FGSWFHQnJZU3ptbHZEN1owTU52YzBxaENJcGtlOWVKQ2dGY1M1cjIwZw?oc=5",
       "raw_summary": "\"부산 풀코스\" 밈으로 뜨더니…'이곳' 또 관광지 1위 올랐다 한국경제",
       "id": 13,
-      "summary": "'부산 풀코스' 밈 인기에 힘입어 한 관광지가 1위에 올랐습니다."
+      "summary": "'부산 풀코스' 밈이 유행하면서 한 관광지가 인기도 1위에 올랐다. SNS 트렌드가 관광 산업에 영향을 미친다."
     },
     {
       "group": "etc",
@@ -723,11 +723,11 @@
       "source": "머니투데이",
       "trusted": true,
       "date": "2026.12.03",
-      "title": "남산타워 검은 자국 정체는…혼문 열렸다는 추측까지",
+      "title": "\"서울에 혼문 열린 거 아냐?\"…남산타워 검은 자국 정체는",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yQ1hRSWhMT2d1c1F6WkpTdjIydGttS1dzV25yd3VhTnRwZHFKWlVVZExyemtxSWQ4WHRnTGpwTGZfLUk3aWRFSzduTUZzRXM2cUt6VnBjOEYwb2c5TlJjR3M0YWNoVi1Wb1RB0gFwQVVfeXFMUEpKOFhwZ2trWFhzb1gwODdvNlZFU3R5RWxZd1kyak1xeE4xSk9aY2RPQjBYeTdDbDl2SHFPVTlZUnVYa3lHU0JsT09TV2xvRmNhUVd2bzBMcXdlQmZtNmJCYkkzMVRHaXdpUFlDd3NVUg?oc=5",
       "raw_summary": "\"서울에 혼문 열린 거 아냐?\"…남산타워 검은 자국 정체는 머니투데이",
       "id": 14,
-      "summary": "남산타워의 검은 자국이 화제가 되며 다양한 추측을 낳고 있습니다."
+      "summary": "남산타워에 나타난 검은 자국이 화제다. 정체가 무엇인지 궁금증을 사고 있다."
     },
     {
       "group": "etc",
@@ -741,7 +741,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1d1c0QWZfbXY2NjNNSXV1WHNTQTFKQ0Rxb0FGSDY4U3dFbllxX2NNRHgtZDdreVJNNC04WFRvQWN6N0toWFVqS2NGN1B3UkdZeFlablMtRXJQaEpBNHk1OFJ6Yl9WMG9nLXfSAW9BVV95cUxNdVVzMms2dXVVeG9zckh6QVVNMWRLd2lrZzlkeV9TMTlOSUw3THA5SDJVdFhsVzB5SEdESVVOenl5cm5YRVRCV2dPaFJTenpXVENrZmQ1aDNoejhUZ01HanM1dGUxV2xvNXNkaDdwSUU?oc=5",
       "raw_summary": "\"서울랜드 적자여도 괜찮아\"…40년 키운 한일시멘트, 운영권 재확보 나서 머니투데이",
       "id": 15,
-      "summary": "한일시멘트가 40년간 운영해온 서울랜드의 운영권 재확보에 나섰으며, 적자에도 불구하고 사업 지속 의지를 보이고 있다."
+      "summary": "한일시멘트가 40년간 개발·운영해온 서울랜드의 운영권 재확보에 나섰다. 적자에도 불구하고 사업 지속의 의지를 드러낸 것으로 보인다."
     },
     {
       "group": "ai",
@@ -751,11 +751,11 @@
       "source": "TechCrunch AI",
       "trusted": true,
       "date": "2026.12.13",
-      "title": "내년 애플, 스마트 안경과 많은 아이폰 출시 예상",
+      "title": "2027년 애플, 스마트 글래스와 다양한 아이폰 출시 예상",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "raw_summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
       "id": 16,
-      "summary": "애플이 아이폰 20주년을 기념해 스마트 안경을 포함한 다양한 신제품 출시를 계획하고 있다."
+      "summary": "애플이 아이폰 20주년을 맞아 2027년 스마트 글래스를 포함한 대규모 신제품 라인업을 선보일 계획이다."
     },
     {
       "group": "drama",
@@ -764,12 +764,12 @@
       "must_include": false,
       "source": "Variety Digital",
       "trusted": true,
-      "date": "2026.12.12",
-      "title": "포스트 말론, 새 '너드' 비디오게임과 스타워즈 매직 카드 구매 계획 언급",
-      "url": "https://variety.com/2026/gaming/news/post-malone-magic-the-gathering-new-game-star-cards-etsy-1236973053/",
-      "raw_summary": "Post Malone is a self-proclaimed “giant nerd” who has decided to take his love for tabletop collectible card games to a whole new level by creating his own deck-building strategy video game. On Thursday, Malone (born Austin Post) took the stage at the 2026 Game Awards in Los Angeles to reveal his new project, “Sundown,” […]",
+      "date": "2026.12.13",
+      "title": "뮤지컬 'Book of Mormon' 스태프, 공연 중 심장마비로 사망",
+      "url": "https://variety.com/2026/digital/news/book-of-mormon-crew-member-dies-1236973594/",
+      "raw_summary": "“The Book of Mormon” crew member Scott Dixon died after suffering a cardiac arrest before the Broadway show’s matinee performance on Saturday. He was 66. Dixon was the production flyman, meaning he operated the system that is used to raise and lower scenery and other stage equipment. The medical event happened as he reached his […]",
       "id": 17,
-      "summary": "자칭 '거대한 너드'인 포스트 말론이 카드 게임 사랑을 바탕으로 직접 만든 덱빌딩 전략 게임을 선보였다."
+      "summary": "브로드웨이 뮤지컬 'Book of Mormon'의 무대 조작원 스콧 딕슨(66세)이 토요일 오후 공연 중 심장마비로 사망했다."
     }
   ],
   "channels": [
@@ -778,14 +778,14 @@
       "tierLabel": "메가 (일업로드→월리포트)",
       "channel": "지식한입",
       "channel_url": "https://www.youtube.com/@%EC%A7%80%EC%8B%9D%ED%95%9C%EC%9E%85",
-      "subscribers": "구독자 147만명",
-      "views": "조회수 57.8만회",
+      "subscribers": "집계중",
+      "views": "조회수 60.4만회",
       "published": "1일 전",
       "video_id": "m7BWTl0UETo",
       "video_title": "유럽의 실패가 주는 교훈",
       "video_url": "https://www.youtube.com/watch?v=m7BWTl0UETo",
       "guest": "단독 진행",
-      "feature": "유럽의 복지정책 실패 사례를 통한 사회 문제 분석",
+      "feature": "유럽 복지정책 실패 사례를 통한 사회 정책 교훈 분석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -797,13 +797,13 @@
       "channel": "셜록현준",
       "channel_url": "https://www.youtube.com/@Sherlock_HJ",
       "subscribers": "구독자 146만명",
-      "views": "조회수 11.5만회",
-      "published": "11시간 전",
+      "views": "조회수 12.9만회",
+      "published": "14시간 전",
       "video_id": "-XR1A3rck8c",
       "video_title": "도쿄의 청담동? 시끄러운 도쿄가 싫다면 가야할 곳",
       "video_url": "https://www.youtube.com/watch?v=-XR1A3rck8c",
       "guest": "단독 진행",
-      "feature": "도쿄 다이칸야마 숨은 명소 소개 여행 콘텐츠",
+      "feature": "도쿄 다이칸야마 여행지 추천 및 도시 문화 소개",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -812,34 +812,34 @@
     {
       "tier": "메가",
       "tierLabel": "메가 (일업로드→월리포트)",
-      "channel": "이반장tv",
+      "channel": "슈퍼장대양봉TV",
       "channel_url": "https://www.youtube.com/@eo_korea",
       "subscribers": "구독자 77.1만명",
-      "views": "조회수 2.3만회",
-      "published": "1일 전",
-      "video_id": "1kp5pX5gyGw",
-      "video_title": "풍산, 대원미디어, 이오테크닉스 수사합니다! [주식 수사반장]",
-      "video_url": "https://www.youtube.com/watch?v=1kp5pX5gyGw",
+      "views": "조회수 318회",
+      "published": "45분 전",
+      "video_id": "0ajSiNM7-_w",
+      "video_title": "[이오테크닉스 주가전망] *시초 긴급* 와.. 미국 반도체 +4% 반등 보셨나요? 근데 \"이 자리\" 때문에 또 밀릴 수 있습니다.",
+      "video_url": "https://www.youtube.com/watch?v=0ajSiNM7-_w",
       "guest": "단독 진행",
-      "feature": "주식 종목 심층 분석 및 투자 정보 제공 시리즈",
+      "feature": "이오테크닉스 주가 분석 및 미국 반도체 시장 전망",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
-      "description": "12월 2주차 주식종목 수사합니다!\n26년 12월 11일 마감 기준\n\n📩관심종목 지명수배 받습니다.\n여러분의 사연과 관심종목을 메일로 보내주세요!\nljhtv123@gmail.com\n\n00:00 Intro 이반장의 한마디\n09:13 수사종목 : #풍산\n22:14 수사종목 : #대원미디어\n32:20 수사종목 : #이오테크닉스\n41:16 Outro\n\n투자는 본인의 선택이므로 결과에 대한 책임은\n본인이 부담하게 된다는 점 유념하시기 바랍니다!\n\n⚠️이반장tv는 유튜브 외 타 플랫폼을 운영하지 않으며\n이반장 사칭, 무단불펌, 재배포를 허용하지 않습니다!\nCopyright. 이반장tv all rights reserved."
+      "description": "📌 오늘의 종목 : 이오테크닉스\n\n이오테크닉스 보유하고 계신가요?\n지금부터 어떤 부분을 체크해야 하는지 핵심만 짚어드립니다.\n\n뉴스·거시경제가 주가에 미치는 영향과\n프라이스액션·캔들·거래량을 함께 읽어\n황종철 대표의 관점으로 방향을 짚어드립니다.\n\n━━━━━━━━━━━━━━━━━━\n\n📲 내 종목도 궁금하다면?\n\n☎️ 010-5445-1634\n\n문자로 종목명 「이오테크닉스」을(를) 보내주세요\n\n보내주신 종목을 확인하고\n종목 분석 및 상담에 참고해 안내드리겠습니다.\n\n━━━━━━━━━━━━━━━━━━\n\n📺 슈퍼장대양봉TV\n\n✔ 오늘 시장에서 주목할 종목\n✔ 보유 종목 대응 포인트\n✔ 프라이스액션 · 캔들 · 거래량 해석\n✔ 뉴스 · 거시경제와 주가의 연결\n\n복잡한 주식시장,\n슈퍼장대양봉TV가 핵심만 짚어드립니다.\n\n👤 황종철 대표\n📞 010-5445-1634\n💬 문자 내용 : 이오테크닉스\n\n구독 🔔 좋아요 👍 알림 설정까지 해두시면\n새로운 종목 분석 영상을 빠르게 확인하실 수 있습니다.\n\n━━━━━━━━━━━━━━━━━━\n\n※ 본 영상은 투자에 참고하기 위한 정보 제공을 목적으로 제작되었습니다.\n※ 특정 종목의 매수·매도를 권유하거나 투자수익을 보장하지 않습니다"
     },
     {
       "tier": "메가",
       "tierLabel": "메가 (일업로드→월리포트)",
       "channel": "안될과학 Unrealscience",
       "channel_url": "https://www.youtube.com/@Unrealscience",
-      "subscribers": "구독자 141만명",
-      "views": "조회수 11.9만회",
-      "published": "16시간 전",
+      "subscribers": "집계중",
+      "views": "조회수 13.0만회",
+      "published": "19시간 전",
       "video_id": "KYnCJn6R2mU",
       "video_title": "전자의 질량이 무한대? 한국 연구진이 만든 놀라운 신물질 ‘카고민’으로 상온 양자컴퓨터 가능해진다 (서울대 강민구 교수)",
       "video_url": "https://www.youtube.com/watch?v=KYnCJn6R2mU",
-      "guest": "강민구 교수",
-      "feature": "한국 연구진 신물질 카고민과 양자컴퓨터 기술 소개",
+      "guest": "강민구",
+      "feature": "서울대 신물질 '카고민'으로 상온 양자컴퓨터 실현 가능성",
       "ad_type": "커머스",
       "ad_brand": "안될과학-모어사이언스 스마트스토어",
       "ad_industry": "브랜드/소비재",
@@ -851,17 +851,17 @@
       "channel": "너덜트",
       "channel_url": "https://www.youtube.com/@NERDULT",
       "subscribers": "구독자 222만명",
-      "views": "조회수 163.5만회",
-      "published": "1개월 전",
-      "video_id": "gzyKacRPut0",
-      "video_title": "어느 날 더러운 남자와 살게 되었다",
-      "video_url": "https://www.youtube.com/watch?v=gzyKacRPut0",
+      "views": "조회수 357.1만회",
+      "published": "11일 전",
+      "video_id": "PLpZqrveDvs",
+      "video_title": "만나면 지능 낮아짐",
+      "video_url": "https://www.youtube.com/watch?v=PLpZqrveDvs",
       "guest": "단독 진행",
-      "feature": "청결과 불결한 성향의 남자들 동거 코믹 숏무비",
+      "feature": "남자들의 일상적 행동 패턴을 코믹하게 표현한 숏폼 콘텐츠",
       "ad_type": "PPL",
-      "ad_brand": "로보락 F25 Ultra Steam Gen 2",
+      "ad_brand": "밥풀릭스",
       "ad_industry": "브랜드/소비재",
-      "description": "#코믹숏무비 #너덜트 #룸메이트 \n\n[로보락 F25 Ultra Steam Gen 2 런칭 프로모션]\n모서리 먼지까지, 빈틈없는 스팀 청소\n\n로보락의 스팀 청소 기술력을 담은 신제품,\n로보락 F25 Ultra Steam Gen 2를 런칭 프로모션 혜택으로 만나보세요.\n\n📅 행사 기간\n10월 12일(월) ~ 10월 18일(일)\n\n🎁프로모션 혜택\n•  판매가 : 1,290,000원\n•  프로모션가 : 890,000원 (31% 할인)\n•  구매 사은품 : 클리너 및 필터\n\n🛒 제품 보러가기\nhttps://bit.ly/4z6aYbc\n\n\n무조건 깨끗하게 살아야하는 남자와 더러워도 괜찮은 남자의 좌충우돌 동거 브로맨스 이야기 \n\n \n연출 | 유현규 김성훈\n각본 | 유현규 김성훈\n촬영 | 김성훈 임재형 박주명\n조명 | 유현규 전상협 \n녹음 | 김성훈 유현규\n조감독 | 박주명\n조연출 | 김서연 김다영 황혜린 \n편집 | 김성훈 임재형 전상협\n믹싱 | 전상협\n마스터링&색보정 | 유현규\n\n\n현규 역 | 유현규\nhttps://www.instagram.com/gyuis_\n\n상협 역 | 전상협\nhttps://www.instagram.com/j_negotiation\n\n현규 친구 재형 역"
+      "description": "#코믹숏무비 #너덜트 #남자특\n멀쩡하게 살다가도 만나면 지능이 낮아지는 남자들 이야기\n\n_____________________________\n\n🔥 대한민국 대표 혼밥브랜드 밥풀릭스 🔥\n\n남자들이라면 한 번쯤 공감할 그 순간들.\n별거 아닌 일에도 진심이고, 먹는 것 앞에서는 더 진심인 남자들 😂\n\n남자들의 취향을 제대로 저격하는 소울푸드 한 상!\n오늘의 한 끼는 밥풀릭스와 함께하세요 🍚\n\n📍 밥풀릭스에서 영상 속 메뉴를 만나보세요!\n👉  https://s.baemin.com/io000LpqL4sGl\n\n당근 프로모션 링크 : \n👉https://daangn.com/kr/share/pickup/brand/d34f81a8-1e1d-4fd8-b998-4fe446379d36\n_____________________________\n\n\n연출 | 유현규\n각본 | 유현규\n촬영 | 김성훈 박주명\n조명 | 유현규\n녹음 | 박주명\n조감독 | 박주명\n조연출 | 김다영 황혜린 채윤서\n편집 | 유현규\n믹싱 | 전상협\n마스터링/색보정 | 유현규\n헤어메이크업 | 헤메스123\n\n\n상협 역 | 전상협\nhttps://www.instagram.com/j_negotiation\n\n현규 역 | 유현규\nht"
     },
     {
       "tier": "경쟁",
@@ -869,13 +869,13 @@
       "channel": "잡식맨 JOBXICMAN",
       "channel_url": "https://www.youtube.com/@JOBXICMAN",
       "subscribers": "집계중",
-      "views": "조회수 61.1만회",
+      "views": "조회수 61.2만회",
       "published": "3일 전",
       "video_id": "P9HsgFVgjkQ",
       "video_title": "굽네 1황 고추바사삭의 자리를 위협한다는 신메뉴 먹어봤습니다. (굽네 신메뉴 '파떡치')",
       "video_url": "https://www.youtube.com/watch?v=P9HsgFVgjkQ",
       "guest": "단독 진행",
-      "feature": "굽네 신메뉴 파떡치 먹방 및 맛 평가 콘텐츠",
+      "feature": "굽네 신메뉴 '파떡치' 먹방 리뷰 및 맛 평가",
       "ad_type": "PPL",
       "ad_brand": "굽네",
       "ad_industry": "자동차/모빌리티",
@@ -893,7 +893,7 @@
       "video_title": "일본 SNS에서 난리난 초간단 대패 돈카츠",
       "video_url": "https://www.youtube.com/watch?v=kOI4TkOK_9s",
       "guest": "단독 진행",
-      "feature": "일본 SNS 화제의 대패 돈카츠 간단 조리법 소개",
+      "feature": "일본 SNS 화제 초간단 대패 돈카츠 조리법 소개",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -905,13 +905,13 @@
       "channel": "정육왕 MeatCreator",
       "channel_url": "https://www.youtube.com/@meatcreator",
       "subscribers": "구독자 83.1만명",
-      "views": "조회수 6.3만회",
-      "published": "14시간 전",
+      "views": "조회수 6.5만회",
+      "published": "17시간 전",
       "video_id": "uZ5DyDwMsaQ",
       "video_title": "미슐랭 1스타 셰프가 스테이크 굽는법",
       "video_url": "https://www.youtube.com/watch?v=uZ5DyDwMsaQ",
-      "guest": "이상근 셰프",
-      "feature": "미슐랭 1스타 셰프의 프로페셔널 스테이크 굽는법",
+      "guest": "이상근",
+      "feature": "미슐랭 1스타 셰프의 스테이크 조리 기법 및 레스토랑 스토리",
       "ad_type": "PPL+커머스",
       "ad_brand": "정육왕XWMM, 정육왕 고단백 돼지안심 소세지",
       "ad_industry": "플랫폼/IT",
@@ -923,15 +923,15 @@
       "channel": "떡볶퀸 Tteokbokqueen",
       "channel_url": "https://www.youtube.com/@Tteokbokqueen",
       "subscribers": "구독자 65.7만명",
-      "views": "조회수 29.9만회",
+      "views": "조회수 30.0만회",
       "published": "3일 전",
       "video_id": "iid0Okor244",
       "video_title": "2+1 터졌다! 3,333원으로 도파민 꽉 껴;;",
       "video_url": "https://www.youtube.com/watch?v=iid0Okor244",
       "guest": "단독 진행",
-      "feature": "GS25 치즈폭탄 라볶퀸 2+1 할인 상품 리뷰 및 활용법",
+      "feature": "GS25 치즈폭탄 라볶퀸 2+1 프로모션 및 레시피 추천",
       "ad_type": "PPL",
-      "ad_brand": "GS25, 치즈폭탄 라볶퀸",
+      "ad_brand": "라볶퀸",
       "ad_industry": "금융/카드",
       "description": "치즈폭탄 라볶퀸 12/10~12/31 GS25에서 2+1으로 만나요💞\n\n\n00:00 ‼️치즈폭탄 라볶퀸 보이면 무조건 담아야 해‼️\n00:28 더 매운맛을 원한다면 이대로 잡솨봐\n02:10 고자극에 지친 당신을 위한 고능한 레시피✨\n03:37 한국인이라면 삼각김밥 못 참지\n04:53 추가 재료 없이 색다르게 즐기는 방법!\n06:06 치즈폭탄 라볶퀸X로제 떡볶퀸을 더한다면?\n\n\n-유료광고 미포함 영상은 모두 제돈제산입니다:)\n\n-본 채널의 모든 콘텐츠 (초상권,성명권,영상 녹화,영상 일부 캡쳐 등)에 대한 무단 도용과 협의되지 않은 상업적 목적의 사용을 금합니다. \n\n-음식에 대한 평가는 개인적인 기준이니 참고만 해주시고, 자신의 입맛에 맞는 다양한 정보를 탐색한 후 방문하시는걸 추천드립니다.\n\n💫INSTAGRAM \n @tteokbokqueen  \n\n💌E-MAIL\ntteokqueen@naver.com"
     },
@@ -947,7 +947,7 @@
       "video_title": "유퀴즈 직후 12년 전 숨은 명곡까지 터진 베스티",
       "video_url": "https://www.youtube.com/watch?v=H00OLFTSvIo",
       "guest": "단독 진행",
-      "feature": "베스티의 유퀴즈 출연 화제성과 12년전 곡 역주행 분석",
+      "feature": "베스티의 유퀴즈 출연 화제성과 12년 전 명곡 역주행 분석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -964,8 +964,8 @@
       "video_id": "Mwncl5gTHFQ",
       "video_title": "🔔EP.1 FULL | 대한민국 유튜버 역사상 이런 날도 옵니다 | 🔔유튜버 골든벨",
       "video_url": "https://www.youtube.com/watch?v=Mwncl5gTHFQ",
-      "guest": "유튜버 다수 출연",
-      "feature": "대한민국 유명 유튜버들이 참여하는 신개념 골든벨",
+      "guest": "유튜버 다수",
+      "feature": "유명 유튜버 출연 골든벨 게임쇼 본격 첫 에피소드 공개",
       "ad_type": "PPL",
       "ad_brand": "tvN 십오야",
       "ad_industry": "브랜드/소비재",
@@ -1056,7 +1056,7 @@
         "initial_text": "조회수 22.5만회"
       }
     ],
-    "totalTracked": 47
+    "totalTracked": 49
   },
   "advertisers": [
     {
@@ -1086,6 +1086,20 @@
       "date": "2026.12.14",
       "video": "어느 날 더러운 남자와 살게 되었다",
       "url": "https://www.youtube.com/watch?v=gzyKacRPut0"
+    },
+    {
+      "key": "너덜트::밥풀릭스",
+      "program": "너덜트",
+      "channel_url": "https://www.youtube.com/@NERDULT",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "밥풀릭스",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.14",
+      "video": "만나면 지능 낮아짐",
+      "url": "https://www.youtube.com/watch?v=PLpZqrveDvs"
     },
     {
       "key": "잡식맨 JOBXICMAN::굽네",
@@ -1522,15 +1536,15 @@
   "market": [
     {
       "name": "KOSPI",
-      "value": "5,064.32",
-      "change": "-3.38%",
+      "value": "5,169.95",
+      "change": "-1.03%",
       "dir": "down"
     },
     {
       "name": "KOSDAQ",
-      "value": "707.88",
-      "change": "-0.49%",
-      "dir": "down"
+      "value": "732.13",
+      "change": "+3.51%",
+      "dir": "up"
     },
     {
       "name": "S&P 500",
@@ -1546,15 +1560,15 @@
     },
     {
       "name": "원/달러",
-      "value": "1,325.0원",
-      "change": "+0.69%",
+      "value": "1,319.5원",
+      "change": "+0.59%",
       "dir": "up"
     },
     {
       "name": "원/100엔",
-      "value": "818.8원",
-      "change": "-0.00%",
-      "dir": "flat"
+      "value": "815.1원",
+      "change": "-0.37%",
+      "dir": "down"
     }
   ]
 }
