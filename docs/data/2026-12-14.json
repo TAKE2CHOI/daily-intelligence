@@ -2,7 +2,7 @@
   "date": "2026-12-14",
   "weekday": "월",
   "dateLabel": "2026.12.14 (월) · 07:00 업데이트",
-  "generatedAt": "2026-12-14 07:01:22",
+  "generatedAt": "2026-12-14 09:15:16",
   "addedAdsToday": 2,
   "signals": [
     {
@@ -40,49 +40,49 @@
         "title": "사랑이 온다",
         "channel": "KBS2",
         "group": "지상파 주간",
-        "rating": "17.0%",
-        "rating_val": 17.0,
+        "rating": "16.8%",
+        "rating_val": 16.8,
         "url": "https://search.naver.com/search.naver?query=%EC%82%AC%EB%9E%91%EC%9D%B4%20%EC%98%A8%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "굿파트너2",
         "channel": "SBS",
         "group": "지상파 주간",
-        "rating": "12.5%",
-        "rating_val": 12.5,
+        "rating": "15.4%",
+        "rating_val": 15.4,
         "url": "https://search.naver.com/search.naver?query=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "엄마가 미쳤어요",
         "channel": "KBS1",
         "group": "지상파 주간",
-        "rating": "10.8%",
-        "rating_val": 10.8,
+        "rating": "11.6%",
+        "rating_val": 11.6,
         "url": "https://search.naver.com/search.naver?query=%EC%97%84%EB%A7%88%EA%B0%80%20%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "욕망의 덫",
         "channel": "KBS2",
         "group": "지상파 주간",
-        "rating": "8.8%",
-        "rating_val": 8.8,
+        "rating": "9.2%",
+        "rating_val": 9.2,
         "url": "https://search.naver.com/search.naver?query=%EC%9A%95%EB%A7%9D%EC%9D%98%20%EB%8D%AB%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "기프트",
+        "channel": "tvN",
+        "group": "케이블 주간",
+        "rating": "6.4%",
+        "rating_val": 6.4,
+        "url": "https://search.naver.com/search.naver?query=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "가족관계증명서",
         "channel": "MBC",
         "group": "지상파 주간",
-        "rating": "5.5%",
-        "rating_val": 5.5,
+        "rating": "5.8%",
+        "rating_val": 5.8,
         "url": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
-        "title": "라이어",
-        "channel": "MBC",
-        "group": "지상파 주간",
-        "rating": "5.2%",
-        "rating_val": 5.2,
-        "url": "https://search.naver.com/search.naver?query=%EB%9D%BC%EC%9D%B4%EC%96%B4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "문무",
@@ -93,59 +93,59 @@
         "url": "https://search.naver.com/search.naver?query=%EB%AC%B8%EB%AC%B4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
-        "title": "기프트",
+        "title": "두번째 시그널",
         "channel": "tvN",
         "group": "케이블 주간",
         "rating": "5.1%",
         "rating_val": 5.1,
-        "url": "https://search.naver.com/search.naver?query=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
-        "title": "크래시2 : 분노의 도로",
-        "channel": "ENA",
-        "group": "케이블 주간",
-        "rating": "4.0%",
-        "rating_val": 4.0,
-        "url": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%9E%98%EC%8B%9C2%20%3A%20%EB%B6%84%EB%85%B8%EC%9D%98%20%EB%8F%84%EB%A1%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        "url": "https://search.naver.com/search.naver?query=%EB%91%90%EB%B2%88%EC%A7%B8%20%EC%8B%9C%EA%B7%B8%EB%84%90%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "신의 구슬",
         "channel": "JTBC",
         "group": "종편 주간",
-        "rating": "3.8%",
-        "rating_val": 3.8,
+        "rating": "4.9%",
+        "rating_val": 4.9,
         "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%9D%98%20%EA%B5%AC%EC%8A%AC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "나인 투 식스",
         "channel": "SBS",
         "group": "지상파 주간",
-        "rating": "3.4%",
-        "rating_val": 3.4,
+        "rating": "3.8%",
+        "rating_val": 3.8,
         "url": "https://search.naver.com/search.naver?query=%EB%82%98%EC%9D%B8%20%ED%88%AC%20%EC%8B%9D%EC%8A%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "크래시2 : 분노의 도로",
+        "channel": "ENA",
+        "group": "케이블 주간",
+        "rating": "3.8%",
+        "rating_val": 3.8,
+        "url": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%9E%98%EC%8B%9C2%20%3A%20%EB%B6%84%EB%85%B8%EC%9D%98%20%EB%8F%84%EB%A1%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "대리수능",
+        "channel": "tvN",
+        "group": "케이블 주간",
+        "rating": "1.8%",
+        "rating_val": 1.8,
+        "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%A6%AC%EC%88%98%EB%8A%A5%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "뜨거운 안녕",
         "channel": "tvN",
         "group": "케이블 주간",
-        "rating": "1.2%",
-        "rating_val": 1.2,
+        "rating": "1.3%",
+        "rating_val": 1.3,
         "url": "https://search.naver.com/search.naver?query=%EB%9C%A8%EA%B1%B0%EC%9A%B4%20%EC%95%88%EB%85%95%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
-        "title": "옆자리, 프란체스카 2부",
-        "channel": "MBC",
-        "group": "지상파 주간",
-        "rating": "0.8%",
-        "rating_val": 0.8,
-        "url": "https://search.naver.com/search.naver?query=%EC%98%86%EC%9E%90%EB%A6%AC%2C%20%ED%94%84%EB%9E%80%EC%B2%B4%EC%8A%A4%EC%B9%B4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "보스의 노골적 취향",
         "channel": "MBN",
         "group": "종편 주간",
-        "rating": "0.8%",
-        "rating_val": 0.8,
+        "rating": "0.9%",
+        "rating_val": 0.9,
         "url": "https://search.naver.com/search.naver?query=%EB%B3%B4%EC%8A%A4%EC%9D%98%20%EB%85%B8%EA%B3%A8%EC%A0%81%20%EC%B7%A8%ED%96%A5%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       }
     ],
@@ -186,15 +186,15 @@
           },
           {
             "rank": 6,
-            "title": "나인 투 식스",
-            "meta": "넷플릭스 국내",
-            "url": "https://search.naver.com/search.naver?query=%EB%82%98%EC%9D%B8%20%ED%88%AC%20%EC%8B%9D%EC%8A%A4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
-          },
-          {
-            "rank": 7,
             "title": "굿파트너",
             "meta": "넷플릭스 국내",
             "url": "https://search.naver.com/search.naver?query=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 7,
+            "title": "푸른길",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.naver.com/search.naver?query=%ED%91%B8%EB%A5%B8%EA%B8%B8%20%EB%93%9C%EB%9D%BC%EB%A7%88"
           }
         ]
       },
@@ -204,15 +204,15 @@
         "items": [
           {
             "rank": 1,
-            "title": "크래시2 : 분노의 도로",
-            "meta": "디즈니+ 국내",
-            "url": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%9E%98%EC%8B%9C2%20%3A%20%EB%B6%84%EB%85%B8%EC%9D%98%20%EB%8F%84%EB%A1%9C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
-          },
-          {
-            "rank": 2,
             "title": "재혼 황후",
             "meta": "디즈니+ 국내",
             "url": "https://search.naver.com/search.naver?query=%EC%9E%AC%ED%98%BC%20%ED%99%A9%ED%9B%84%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 2,
+            "title": "크래시2 : 분노의 도로",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%9E%98%EC%8B%9C2%20%3A%20%EB%B6%84%EB%85%B8%EC%9D%98%20%EB%8F%84%EB%A1%9C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
           },
           {
             "rank": 3,
@@ -222,15 +222,15 @@
           },
           {
             "rank": 4,
-            "title": "크래시",
-            "meta": "디즈니+ 국내",
-            "url": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%9E%98%EC%8B%9C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
-          },
-          {
-            "rank": 5,
             "title": "킬러들의 쇼핑몰 시즌2",
             "meta": "디즈니+ 국내",
             "url": "https://search.naver.com/search.naver?query=%ED%82%AC%EB%9F%AC%EB%93%A4%EC%9D%98%20%EC%87%BC%ED%95%91%EB%AA%B0%20%EC%8B%9C%EC%A6%8C2%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 5,
+            "title": "21세기 대군부인",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.naver.com/search.naver?query=21%EC%84%B8%EA%B8%B0%20%EB%8C%80%EA%B5%B0%EB%B6%80%EC%9D%B8%20%EB%93%9C%EB%9D%BC%EB%A7%88"
           },
           {
             "rank": 6,
@@ -240,9 +240,9 @@
           },
           {
             "rank": 7,
-            "title": "21세기 대군부인",
+            "title": "크래시",
             "meta": "디즈니+ 국내",
-            "url": "https://search.naver.com/search.naver?query=21%EC%84%B8%EA%B8%B0%20%EB%8C%80%EA%B5%B0%EB%B6%80%EC%9D%B8%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+            "url": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%9E%98%EC%8B%9C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
           }
         ]
       },
@@ -258,15 +258,15 @@
           },
           {
             "rank": 2,
-            "title": "두번째 시그널",
-            "meta": "티빙 국내",
-            "url": "https://search.naver.com/search.naver?query=%EB%91%90%EB%B2%88%EC%A7%B8%20%EC%8B%9C%EA%B7%B8%EB%84%90%20%EB%93%9C%EB%9D%BC%EB%A7%88"
-          },
-          {
-            "rank": 3,
             "title": "기프트",
             "meta": "티빙 국내",
             "url": "https://search.naver.com/search.naver?query=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 3,
+            "title": "두번째 시그널",
+            "meta": "티빙 국내",
+            "url": "https://search.naver.com/search.naver?query=%EB%91%90%EB%B2%88%EC%A7%B8%20%EC%8B%9C%EA%B7%B8%EB%84%90%20%EB%93%9C%EB%9D%BC%EB%A7%88"
           },
           {
             "rank": 4,
@@ -276,15 +276,15 @@
           },
           {
             "rank": 5,
-            "title": "시그널",
+            "title": "대리수능",
             "meta": "티빙 국내",
-            "url": "https://search.naver.com/search.naver?query=%EC%8B%9C%EA%B7%B8%EB%84%90%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+            "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%A6%AC%EC%88%98%EB%8A%A5%20%EB%93%9C%EB%9D%BC%EB%A7%88"
           },
           {
             "rank": 6,
-            "title": "뜨거운 안녕",
+            "title": "시그널",
             "meta": "티빙 국내",
-            "url": "https://search.naver.com/search.naver?query=%EB%9C%A8%EA%B1%B0%EC%9A%B4%20%EC%95%88%EB%85%95%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+            "url": "https://search.naver.com/search.naver?query=%EC%8B%9C%EA%B7%B8%EB%84%90%20%EB%93%9C%EB%9D%BC%EB%A7%88"
           },
           {
             "rank": 7,
@@ -395,31 +395,31 @@
     ],
     "yesterdayBroadcast": {
       "broadcastLabel": "2026.12.13 (일) 방송분",
-      "updatedAt": "07:00",
+      "updatedAt": "09:15",
       "dramas": [
-        {
-          "title": "굿파트너2",
-          "channel": "SBS",
-          "group": "지상파",
-          "rating": "16.0%",
-          "rating_val": 16.0,
-          "url": "https://search.naver.com/search.naver?query=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
         {
           "title": "사랑이 온다",
           "channel": "KBS2",
           "group": "지상파",
-          "rating": "15.5%",
-          "rating_val": 15.5,
+          "rating": "18.1%",
+          "rating_val": 18.1,
           "url": "https://search.naver.com/search.naver?query=%EC%82%AC%EB%9E%91%EC%9D%B4%20%EC%98%A8%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
           "title": "기프트",
           "channel": "tvN",
           "group": "케이블",
-          "rating": "5.8%",
-          "rating_val": 5.8,
+          "rating": "7.0%",
+          "rating_val": 7.0,
           "url": "https://search.naver.com/search.naver?query=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "신의 구슬",
+          "channel": "JTBC",
+          "group": "종편",
+          "rating": "5.7%",
+          "rating_val": 5.7,
+          "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%9D%98%20%EA%B5%AC%EC%8A%AC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
           "title": "문무",
@@ -430,78 +430,78 @@
           "url": "https://search.naver.com/search.naver?query=%EB%AC%B8%EB%AC%B4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "신의 구슬",
-          "channel": "JTBC",
-          "group": "종편",
-          "rating": "4.0%",
-          "rating_val": 4.0,
-          "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%9D%98%20%EA%B5%AC%EC%8A%AC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "title": "대리수능",
+          "channel": "tvN",
+          "group": "케이블",
+          "rating": "2.0%",
+          "rating_val": 2.0,
+          "url": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%A6%AC%EC%88%98%EB%8A%A5%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         }
       ],
       "varieties": [
         {
-          "title": "놀면 뭐하니? 1부",
-          "channel": "MBC",
+          "title": "미운 우리 새끼",
+          "channel": "SBS",
           "group": "지상파",
-          "rating": "7.0%",
-          "rating_val": 7.0,
-          "url": "https://search.naver.com/search.naver?query=%EB%86%80%EB%A9%B4%20%EB%AD%90%ED%95%98%EB%8B%88%3F%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "9.1%",
+          "rating_val": 9.1,
+          "url": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%9A%B4%20%EC%9A%B0%EB%A6%AC%20%EC%83%88%EB%81%BC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "불후의 명곡",
+          "title": "1박 2일 시즌4",
           "channel": "KBS2",
           "group": "지상파",
-          "rating": "6.0%",
-          "rating_val": 6.0,
-          "url": "https://search.naver.com/search.naver?query=%EB%B6%88%ED%9B%84%EC%9D%98%20%EB%AA%85%EA%B3%A1%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "7.8%",
+          "rating_val": 7.8,
+          "url": "https://search.naver.com/search.naver?query=1%EB%B0%95%202%EC%9D%BC%20%EC%8B%9C%EC%A6%8C4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "인생퀴즈",
+          "title": "전국노래자랑",
           "channel": "KBS1",
+          "group": "지상파",
+          "rating": "6.5%",
+          "rating_val": 6.5,
+          "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%EB%85%B8%EB%9E%98%EC%9E%90%EB%9E%91%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "신인감독 김연경2",
+          "channel": "MBC",
+          "group": "지상파",
+          "rating": "5.1%",
+          "rating_val": 5.1,
+          "url": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%9D%B8%EA%B0%90%EB%8F%85%20%EA%B9%80%EC%97%B0%EA%B2%BD2%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "TV 동물농장",
+          "channel": "SBS",
+          "group": "지상파",
+          "rating": "4.8%",
+          "rating_val": 4.8,
+          "url": "https://search.naver.com/search.naver?query=TV%20%EB%8F%99%EB%AC%BC%EB%86%8D%EC%9E%A5%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "복면가왕 : 황금마스크",
+          "channel": "MBC",
+          "group": "지상파",
+          "rating": "4.4%",
+          "rating_val": 4.4,
+          "url": "https://search.naver.com/search.naver?query=%EB%B3%B5%EB%A9%B4%EA%B0%80%EC%99%95%20%3A%20%ED%99%A9%EA%B8%88%EB%A7%88%EC%8A%A4%ED%81%AC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "사장님 귀는 당나귀 귀",
+          "channel": "KBS2",
+          "group": "지상파",
+          "rating": "4.3%",
+          "rating_val": 4.3,
+          "url": "https://search.naver.com/search.naver?query=%EC%82%AC%EC%9E%A5%EB%8B%98%20%EA%B7%80%EB%8A%94%20%EB%8B%B9%EB%82%98%EA%B7%80%20%EA%B7%80%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "런닝맨",
+          "channel": "SBS",
           "group": "지상파",
           "rating": "4.0%",
           "rating_val": 4.0,
-          "url": "https://search.naver.com/search.naver?query=%EC%9D%B8%EC%83%9D%ED%80%B4%EC%A6%88%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "살림하는 남자들 시즌2",
-          "channel": "KBS2",
-          "group": "지상파",
-          "rating": "3.6%",
-          "rating_val": 3.6,
-          "url": "https://search.naver.com/search.naver?query=%EC%82%B4%EB%A6%BC%ED%95%98%EB%8A%94%20%EB%82%A8%EC%9E%90%EB%93%A4%20%EC%8B%9C%EC%A6%8C2%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "전지적 참견 시점",
-          "channel": "MBC",
-          "group": "지상파",
-          "rating": "2.7%",
-          "rating_val": 2.7,
-          "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EC%A7%80%EC%A0%81%20%EC%B0%B8%EA%B2%AC%20%EC%8B%9C%EC%A0%90%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "강적들",
-          "channel": "TV조선",
-          "group": "종편",
-          "rating": "2.7%",
-          "rating_val": 2.7,
-          "url": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%A0%81%EB%93%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "접속! 무비월드",
-          "channel": "SBS",
-          "group": "지상파",
-          "rating": "1.8%",
-          "rating_val": 1.8,
-          "url": "https://search.naver.com/search.naver?query=%EC%A0%91%EC%86%8D%21%20%EB%AC%B4%EB%B9%84%EC%9B%94%EB%93%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "지구마불 세계여행4",
-          "channel": "ENA",
-          "group": "케이블",
-          "rating": "1.8%",
-          "rating_val": 1.8,
-          "url": "https://search.naver.com/search.naver?query=%EC%A7%80%EA%B5%AC%EB%A7%88%EB%B6%88%20%EC%84%B8%EA%B3%84%EC%97%AC%ED%96%894%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "url": "https://search.naver.com/search.naver?query=%EB%9F%B0%EB%8B%9D%EB%A7%A8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         }
       ],
       "buzzNotis": [
@@ -510,6 +510,12 @@
           "title": "김우빈 일냈다…‘기프트’ 2회만에 시청률 약 2배 껑충",
           "source": "스포츠동아",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41Y3YtZmEyN3BLejBqdU9waVhlbHg1b0h4VndSXzdnNzIwUWlhclZHUnM0NnhZOWx2R09yckdRdjBCRks1ajRZTGsyUXI1aEFDTi16QVJ0LWpIN0ZJRWFjN1B5dmV6VzZvZlpWZnlR?oc=5"
+        },
+        {
+          "tag": "화제 프로그램",
+          "title": "야알못도 빠져든다..'기프트' 사이다 김우빈이 끌고 성장캐 차빈X한시현이 끈다",
+          "source": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGNEc3V2X1hSbmZIUk80djVjb1ZJR0tkcU5DVms4c2c3b295dTBpX0daUzNHbnpuTVpPSG5BUkhFWldCck1PRDJjQWNkUmJOWXRKeURFcVdLd092NFdUZTJNdExrb1pqRHNsUWlDZm5ieGNXS2c4VTVySklfNUdHN2Z2U0pzNjgtLTZoNDZwOA?oc=5"
         },
         {
           "tag": "화제 프로그램",
@@ -522,12 +528,6 @@
           "title": "‘100일의 거짓말’ 김유정, 독립운동 후손 지원 위해 1억원 기부",
           "source": "매일경제",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqWndtYWxKM0NfWFVBcF9lcWtMejZvOC1zSkhZSVFleVh5Q19ZdnROZmo0ZWRzd2FGODJqNzNvZ0ZVSUQtclE?oc=5"
-        },
-        {
-          "tag": "화제 프로그램",
-          "title": "유재석 ‘유퀴즈’→박보검 ‘보검매직컬2’…tvN 예능 웃었다",
-          "source": "스포츠동아",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5acnpBc3E5dEdDUGNBRUk1SUF1SklGQWFKWElJQjR3WTlXN29JVmlnZmlPWG5iLXU4VFE4NzB4Z2tNMkJXcTNWMGc4VFZYemptWUlPSHVPVHF3ZEtkWVoycG9TdW1YTDktOGFpUG9R?oc=5"
         }
       ]
     }
