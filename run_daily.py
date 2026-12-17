@@ -47,6 +47,7 @@ def _auto_git_push(today_iso: str) -> None:
         if diff.returncode != 0:
             subprocess.run(["git", "commit", "-m", f"update: daily briefing {today_iso}"], cwd=BASE_DIR, check=False, capture_output=True)
         subprocess.run(["git", "pull", "--rebase", "-X", "theirs", "origin", "main"], cwd=BASE_DIR, check=False, capture_output=True)
+        subprocess.run(["git", "fetch", "origin", "main"], cwd=BASE_DIR, check=False, capture_output=True)
         res = subprocess.run(["git", "push", "origin", "main"], cwd=BASE_DIR, capture_output=True, text=True)
         if res.returncode == 0:
             print("[git] GitHub Pages 자동 배포 완료!")
