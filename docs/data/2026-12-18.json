@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "weekday": "금",
   "dateLabel": "2026.12.18 (금) · 07:00 업데이트",
-  "generatedAt": "2026-12-18 07:01:29",
+  "generatedAt": "2026-12-18 09:05:13",
   "addedAdsToday": 4,
   "signals": [
     {
@@ -101,20 +101,20 @@
         "url": "https://search.daum.net/search?w=tot&q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
-        "title": "사랑이온다<재>",
-        "channel": "KBS2",
-        "group": "지상파 주간",
-        "rating": "1%",
-        "rating_val": 1.0,
-        "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EB%9E%91%EC%9D%B4%EC%98%A8%EB%8B%A4%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
         "title": "사운드트랙",
         "channel": "KBS2",
         "group": "지상파 주간",
         "rating": "1%",
         "rating_val": 1.0,
         "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EC%9A%B4%EB%93%9C%ED%8A%B8%EB%9E%99%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "사랑이온다<재>",
+        "channel": "KBS2",
+        "group": "지상파 주간",
+        "rating": "1%",
+        "rating_val": 1.0,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EB%9E%91%EC%9D%B4%EC%98%A8%EB%8B%A4%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "나인투식스<재>",
@@ -395,71 +395,71 @@
     ],
     "yesterdayBroadcast": {
       "broadcastLabel": "2026.12.17 (목) 방송분",
-      "updatedAt": "07:00",
+      "updatedAt": "09:05",
       "dramas": [
         {
           "title": "엄마가미쳤어요",
           "channel": "KBS1",
           "group": "지상파",
-          "rating": "11.7%",
-          "rating_val": 11.7,
+          "rating": "11.9%",
+          "rating_val": 11.9,
           "url": "https://search.daum.net/search?w=tot&q=%EC%97%84%EB%A7%88%EA%B0%80%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
           "title": "욕망의덫",
           "channel": "KBS2",
           "group": "지상파",
-          "rating": "8.4%",
-          "rating_val": 8.4,
+          "rating": "8.9%",
+          "rating_val": 8.9,
           "url": "https://search.daum.net/search?w=tot&q=%EC%9A%95%EB%A7%9D%EC%9D%98%EB%8D%AB%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
           "title": "가족관계증명서",
           "channel": "MBC",
           "group": "지상파",
-          "rating": "5.3%",
-          "rating_val": 5.3,
+          "rating": "5.4%",
+          "rating_val": 5.4,
           "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
           "title": "나인투식스",
           "channel": "SBS",
           "group": "지상파",
-          "rating": "4.2%",
-          "rating_val": 4.2,
+          "rating": "3.3%",
+          "rating_val": 3.3,
           "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EC%9D%B8%ED%88%AC%EC%8B%9D%EC%8A%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "사운드트랙",
-          "channel": "KBS2",
-          "group": "지상파",
-          "rating": "1.7%",
-          "rating_val": 1.7,
-          "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EC%9A%B4%EB%93%9C%ED%8A%B8%EB%9E%99%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "가족관계증명서<재>",
-          "channel": "MBC",
-          "group": "지상파",
-          "rating": "1%",
-          "rating_val": 1.0,
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
           "title": "욕망의덫<재>",
           "channel": "KBS2",
           "group": "지상파",
-          "rating": "0.8%",
-          "rating_val": 0.8,
+          "rating": "1.1%",
+          "rating_val": 1.1,
           "url": "https://search.daum.net/search?w=tot&q=%EC%9A%95%EB%A7%9D%EC%9D%98%EB%8D%AB%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "나인투식스<재>",
-          "channel": "SBS",
+          "title": "가족관계증명서<재>",
+          "channel": "MBC",
           "group": "지상파",
-          "rating": "0.7%",
-          "rating_val": 0.7,
-          "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EC%9D%B8%ED%88%AC%EC%8B%9D%EC%8A%A4%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "0.8%",
+          "rating_val": 0.8,
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "엄마가미쳤어요<재>",
+          "channel": "KBS2",
+          "group": "지상파",
+          "rating": "0.8%",
+          "rating_val": 0.8,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%97%84%EB%A7%88%EA%B0%80%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "문무<재>",
+          "channel": "KBS2",
+          "group": "지상파",
+          "rating": "0.6%",
+          "rating_val": 0.6,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EB%AC%B4%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         }
       ],
       "varieties": [
@@ -467,79 +467,79 @@
           "title": "아침마당",
           "channel": "KBS1",
           "group": "지상파",
-          "rating": "6.7%",
-          "rating_val": 6.7,
+          "rating": "5.1%",
+          "rating_val": 5.1,
           "url": "https://search.daum.net/search?w=tot&q=%EC%95%84%EC%B9%A8%EB%A7%88%EB%8B%B9%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "유퀴즈온더블럭",
-          "channel": "tvN",
-          "group": "케이블",
-          "rating": "3.74%",
-          "rating_val": 3.74,
-          "url": "https://search.daum.net/search?w=tot&q=%EC%9C%A0%ED%80%B4%EC%A6%88%EC%98%A8%EB%8D%94%EB%B8%94%EB%9F%AD%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "title": "이혼숙려캠프",
+          "channel": "JTBC",
+          "group": "종편",
+          "rating": "3.24%",
+          "rating_val": 3.24,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9D%B4%ED%98%BC%EC%88%99%EB%A0%A4%EC%BA%A0%ED%94%84%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "황신혜의같이삽시다",
-          "channel": "KBS1",
-          "group": "지상파",
-          "rating": "3.5%",
-          "rating_val": 3.5,
-          "url": "https://search.daum.net/search?w=tot&q=%ED%99%A9%EC%8B%A0%ED%98%9C%EC%9D%98%EA%B0%99%EC%9D%B4%EC%82%BD%EC%8B%9C%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "황금어장라디오스타",
-          "channel": "MBC",
+          "title": "신상출시편스토랑",
+          "channel": "KBS2",
           "group": "지상파",
           "rating": "3.1%",
           "rating_val": 3.1,
-          "url": "https://search.daum.net/search?w=tot&q=%ED%99%A9%EA%B8%88%EC%96%B4%EC%9E%A5%EB%9D%BC%EB%94%94%EC%98%A4%EC%8A%A4%ED%83%80%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "url": "https://search.daum.net/search?w=tot&q=%EC%8B%A0%EC%83%81%EC%B6%9C%EC%8B%9C%ED%8E%B8%EC%8A%A4%ED%86%A0%EB%9E%91%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "슈퍼맨이돌아왔다",
-          "channel": "KBS2",
+          "title": "피땀눈물쇼트트랙도전기무쇠소녀단3",
+          "channel": "tvN",
+          "group": "케이블",
+          "rating": "2.26%",
+          "rating_val": 2.26,
+          "url": "https://search.daum.net/search?w=tot&q=%ED%94%BC%EB%95%80%EB%88%88%EB%AC%BC%EC%87%BC%ED%8A%B8%ED%8A%B8%EB%9E%99%EB%8F%84%EC%A0%84%EA%B8%B0%EB%AC%B4%EC%87%A0%EC%86%8C%EB%85%80%EB%8B%A83%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "구해줘홈즈",
+          "channel": "MBC",
           "group": "지상파",
-          "rating": "2.7%",
-          "rating_val": 2.7,
-          "url": "https://search.daum.net/search?w=tot&q=%EC%8A%88%ED%8D%BC%EB%A7%A8%EC%9D%B4%EB%8F%8C%EC%95%84%EC%99%94%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "2.2%",
+          "rating_val": 2.2,
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B5%AC%ED%95%B4%EC%A4%98%ED%99%88%EC%A6%88%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "나는SOLO",
+          "title": "나는SOLO그후사랑은계속된다",
           "channel": "ENA",
           "group": "케이블",
-          "rating": "2.12%",
-          "rating_val": 2.12,
-          "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EB%8A%94SOLO%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "1.16%",
+          "rating_val": 1.16,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EB%8A%94SOLO%EA%B7%B8%ED%9B%84%EC%82%AC%EB%9E%91%EC%9D%80%EA%B3%84%EC%86%8D%EB%90%9C%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         },
         {
-          "title": "영재발굴단더사이언티스트",
+          "title": "기분좋은날",
+          "channel": "MBC",
+          "group": "지상파",
+          "rating": "0.9%",
+          "rating_val": 0.9,
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B8%B0%EB%B6%84%EC%A2%8B%EC%9D%80%EB%82%A0%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "좋은아침",
           "channel": "SBS",
           "group": "지상파",
-          "rating": "1.8%",
-          "rating_val": 1.8,
-          "url": "https://search.daum.net/search?w=tot&q=%EC%98%81%EC%9E%AC%EB%B0%9C%EA%B5%B4%EB%8B%A8%EB%8D%94%EC%82%AC%EC%9D%B4%EC%96%B8%ED%8B%B0%EC%8A%A4%ED%8A%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-        },
-        {
-          "title": "개와늑대의시간2",
-          "channel": "채널A",
-          "group": "종편",
-          "rating": "1.12%",
-          "rating_val": 1.12,
-          "url": "https://search.daum.net/search?w=tot&q=%EA%B0%9C%EC%99%80%EB%8A%91%EB%8C%80%EC%9D%98%EC%8B%9C%EA%B0%842%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+          "rating": "0.9%",
+          "rating_val": 0.9,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%A2%8B%EC%9D%80%EC%95%84%EC%B9%A8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         }
       ],
       "buzzNotis": [
         {
           "tag": "최고 시청률",
-          "title": "‘참교육’·이준영 펀덱스어워드 대상…올해 최고 콘텐츠, 데이터로 선정",
-          "source": "미디어오늘",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YYUZTcXFwMF9TaU13a0Fqc3M1Z0FlZUE0VHB3S1NBN3JfSWV1VkZPa0xxYlpNekZHa2Z1aFloUm93Z0xMSUFvbkhVZmpDWUU5LWY1dUc0NVljeVdHNGdJX2kwS3o1elF6OS1tSGlZLTY?oc=5"
-        },
-        {
-          "tag": "최고 시청률",
           "title": "김우빈 주연, 4회 7.0% 자체 최고…화제성 3위 한국 드라마",
           "source": "위키트리",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ORFhCYTF5emp5QXJzOEtpeUZsanctWEo0RG83Qi1MOWxRY0YwVFhJS2VobWNQSWFMallyNzdqVWtDNGVDdW9rbTJVVXlZWlI1T0ZGVTV3?oc=5"
+        },
+        {
+          "tag": "최고 시청률",
+          "title": "‘참교육’·이준영 펀덱스어워드 대상…올해 최고 콘텐츠, 데이터로 선정",
+          "source": "미디어오늘",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YYUZTcXFwMF9TaU13a0Fqc3M1Z0FlZUE0VHB3S1NBN3JfSWV1VkZPa0xxYlpNekZHa2Z1aFloUm93Z0xMSUFvbkhVZmpDWUU5LWY1dUc0NVljeVdHNGdJX2kwS3o1elF6OS1tSGlZLTY?oc=5"
         },
         {
           "tag": "화제성 TOP",
