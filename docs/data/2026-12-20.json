@@ -2,7 +2,7 @@
   "date": "2026-12-20",
   "weekday": "일",
   "dateLabel": "2026.12.20 (일) · 07:00 업데이트",
-  "generatedAt": "2026-12-20 08:16:47",
+  "generatedAt": "2026-12-20 12:53:31",
   "addedAdsToday": 3,
   "signals": [
     {
@@ -109,14 +109,6 @@
         "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EC%9D%B8%ED%88%AC%EC%8B%9D%EC%8A%A4%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
-        "title": "사운드트랙",
-        "channel": "KBS2",
-        "group": "지상파 주간",
-        "rating": "1%",
-        "rating_val": 1.0,
-        "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EC%9A%B4%EB%93%9C%ED%8A%B8%EB%9E%99%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
         "title": "사랑이온다<재>",
         "channel": "KBS2",
         "group": "지상파 주간",
@@ -125,12 +117,12 @@
         "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EB%9E%91%EC%9D%B4%EC%98%A8%EB%8B%A4%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
-        "title": "가족관계증명서<재>",
-        "channel": "MBC",
+        "title": "사운드트랙",
+        "channel": "KBS2",
         "group": "지상파 주간",
-        "rating": "0.8%",
-        "rating_val": 0.8,
-        "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        "rating": "1%",
+        "rating_val": 1.0,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EC%9A%B4%EB%93%9C%ED%8A%B8%EB%9E%99%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "욕망의덫<재>",
@@ -139,6 +131,14 @@
         "rating": "0.8%",
         "rating_val": 0.8,
         "url": "https://search.daum.net/search?w=tot&q=%EC%9A%95%EB%A7%9D%EC%9D%98%EB%8D%AB%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "가족관계증명서<재>",
+        "channel": "MBC",
+        "group": "지상파 주간",
+        "rating": "0.8%",
+        "rating_val": 0.8,
+        "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%3C%EC%9E%AC%3E%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "문무<재>",
@@ -395,7 +395,7 @@
     ],
     "yesterdayBroadcast": {
       "broadcastLabel": "2026.12.19 (토) 방송분",
-      "updatedAt": "08:15",
+      "updatedAt": "12:53",
       "dramas": [
         {
           "title": "사랑이온다",
@@ -523,15 +523,15 @@
       "buzzNotis": [
         {
           "tag": "최고 시청률",
-          "title": "김우빈 주연, 4회 7.0% 자체 최고…화제성 3위 한국 드라마",
-          "source": "위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ORFhCYTF5emp5QXJzOEtpeUZsanctWEo0RG83Qi1MOWxRY0YwVFhJS2VobWNQSWFMallyNzdqVWtDNGVDdW9rbTJVVXlZWlI1T0ZGVTV3?oc=5"
-        },
-        {
-          "tag": "최고 시청률",
           "title": "‘참교육’·이준영 펀덱스어워드 대상…올해 최고 콘텐츠, 데이터로 선정",
           "source": "미디어오늘",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YYUZTcXFwMF9TaU13a0Fqc3M1Z0FlZUE0VHB3S1NBN3JfSWV1VkZPa0xxYlpNekZHa2Z1aFloUm93Z0xMSUFvbkhVZmpDWUU5LWY1dUc0NVljeVdHNGdJX2kwS3o1elF6OS1tSGlZLTY?oc=5"
+        },
+        {
+          "tag": "최고 시청률",
+          "title": "김우빈 주연, 4회 7.0% 자체 최고…화제성 3위 한국 드라마",
+          "source": "위키트리",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ORFhCYTF5emp5QXJzOEtpeUZsanctWEo0RG83Qi1MOWxRY0YwVFhJS2VobWNQSWFMallyNzdqVWtDNGVDdW9rbTJVVXlZWlI1T0ZGVTV3?oc=5"
         },
         {
           "tag": "화제성 TOP",
