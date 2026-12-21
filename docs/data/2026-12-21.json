@@ -2,36 +2,36 @@
   "date": "2026-12-21",
   "weekday": "월",
   "dateLabel": "2026.12.21 (월) · 07:00 업데이트",
-  "generatedAt": "2026-12-21 10:14:30",
-  "addedAdsToday": 2,
+  "generatedAt": "2026-12-21 16:35:18",
+  "addedAdsToday": 1,
   "signals": [
     {
       "badge": "드라마",
       "color": "var(--purple)",
       "href": "#article-1",
-      "title": "경성 뱀파이어, 7080 연예계…시대극에 뭉칫돈 쏟는 K콘텐츠",
-      "desc": "K콘텐츠 제작사들이 시대극에 대규모 투자를 확대하고 있으며, 경성 뱀파이어 등 신작들이 7080 세대 연예인들을 중심으로 제작되고 있다."
+      "title": "OTT 광고 경쟁 본격화… 토종 합병·제작 기반 과제는 해 넘겨",
+      "desc": "2026년 OTT 광고 시장의 경쟁이 가열되는 가운데, 국내 플랫폼들의 합병과 제작 기반 강화 과제가 남아있다."
     },
     {
       "badge": "AI",
       "color": "var(--blue)",
       "href": "#article-5",
-      "title": "AI는 나를 얼마나 알고 있을까",
-      "desc": "네이버의 AI 서비스인 '버드'를 통해 AI 기술이 사용자의 정보를 어느 정도 파악하고 활용하는지 분석한다."
+      "title": "2027년 주목할 AI 트렌드 5가지…반도체·로봇부터 일하는 AI까지",
+      "desc": "2027년 반도체, 로봇, 업무 자동화 AI 등 5가지 주요 AI 트렌드가 주목받을 전망이다."
     },
     {
       "badge": "YT",
       "color": "var(--rose)",
       "href": "#article-9",
-      "title": "동영상 광고, 도달과 노출만으로는 부족…주목도·신뢰도·관련성이 중요",
-      "desc": "유튜브 동영상 광고는 도달과 노출보다 주목도, 신뢰도, 관련성 등 질적 지표가 더 중요하다."
+      "title": "한준호, 블로그·유튜브 이어 페이스북 비공개 전환",
+      "desc": "한준호가 블로그, 유튜브에 이어 페이스북도 비공개로 전환했다."
     },
     {
       "badge": "서울랜드",
       "color": "var(--amber)",
       "href": "#article-13",
-      "title": "서울랜드 적자에도 '우리가 지킨다'…한일홀딩스의 40년 된 '정'",
-      "desc": "한일홀딩스는 서울랜드 적자에도 불구하고 40년간 운영해온 책임감으로 계속 경영하고 있다."
+      "title": "서울랜드 적자에도 한일홀딩스의 '40년 키운 정'",
+      "desc": "한일홀딩스가 서울랜드 적자에도 불구하고 40년간의 인연으로 지속 운영하겠다는 의지를 보였다."
     }
   ],
   "dramaMetrics": {
@@ -256,9 +256,9 @@
           },
           {
             "rank": 7,
-            "title": "전현무계획4",
+            "title": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
             "meta": "디즈니+ 국내",
-            "url": "https://search.daum.net/search?w=tot&q=%EC%A0%84%ED%98%84%EB%AC%B4%EA%B3%84%ED%9A%8D4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+            "url": "https://search.daum.net/search?w=tot&q=%EC%B9%B4%EB%93%9C%20%ED%95%9C%20%EC%9E%A5%EC%97%90%20%EC%9A%B0%EC%A0%95%EC%9D%B4%20%ED%9D%94%EB%93%A4%EB%A6%AC%EB%8A%94%20%EC%A4%84%EC%9D%80%20%EB%AA%B0%EB%9E%90%EC%8A%B5%EB%8B%88%EB%8B%A4%EB%A7%8C%3F%20%EB%93%9C%EB%9D%BC%EB%A7%88"
           }
         ]
       },
@@ -411,7 +411,7 @@
     ],
     "yesterdayBroadcast": {
       "broadcastLabel": "2026.12.20 (일) 방송분",
-      "updatedAt": "10:14",
+      "updatedAt": "16:34",
       "dramas": [
         {
           "title": "사랑이온다",
@@ -546,6 +546,12 @@
       ],
       "buzzNotis": [
         {
+          "tag": "화제 프로그램",
+          "title": "[MBC연예대상③] 웃음만큼은 최강…'놀면 뭐하니?' 유재석·허경환, 베스트 커플상 정조준",
+          "source": "iMBC 연예",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10blFqSVBmSTZsNnFxSUFta1RyOXZOTVdzSXkxMGdtWVhOenlBWXNrbWNoZFhXc0JOLUZiT21PYWROTW9WYnp5azJBYzdMdW53bUt2TA?oc=5"
+        },
+        {
           "tag": "최고 시청률",
           "title": "‘참교육’·이준영 펀덱스어워드 대상…올해 최고 콘텐츠, 데이터로 선정",
           "source": "미디어오늘",
@@ -562,12 +568,6 @@
           "title": "군 복무 중 2관왕…이준영, '펀덱스어워드 2026' 대상",
           "source": "전자신문",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OMGdxWFJUN2J5WmwzcmRaeWd3M2dReHNTUGlDUXNEOEFsTUF3aUJQZjVwZDhaMXk2WTdrUkloVk1VX1BzQ0pxeW1CZFpRZw?oc=5"
-        },
-        {
-          "tag": "화제성 TOP",
-          "title": "이준영, 군 복무 중 펀덱스어워드 2026 대상 포함 2관왕",
-          "source": "한스경제",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vZjBRUlJEY0pEcHhDUkJrNUptRHJZdGFTck1xTkw0QWxNcmpHYkM2cklmc3hpMkpuZEN4NnJ5U1JpUUoxak5uTG9ZUFE4Z2JGNmZsaVpkOFprNGRpcDNQUi0zRFhUaGdSTnVjMENCb9IBb0FVX3lxTE5vZjBRUlJEY0pEcHhDUkJrNUptRHJZdGFTck1xTkw0QWxNcmpHYkM2cklmc3hpMkpuZEN4NnJ5U1JpUUoxak5uTG9ZUFE4Z2JGNmZsaVpkOFprNGRpcDNQUi0zRFhUaGdSTnVjMENCbw?oc=5"
         }
       ]
     }
@@ -578,28 +578,14 @@
       "cat": "드라마",
       "media": "언론기사",
       "must_include": false,
-      "source": "한국경제",
-      "trusted": true,
-      "date": "2026.12.18",
-      "title": "경성 뱀파이어, 7080 연예계…시대극에 뭉칫돈 쏟는 K콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuekxOUGRxWEpJUTROYjlTVWNJMDFfOFliR1RnQl9hbjl5cGF1QWt3OHFWUVRuYUhuQWJ5X2NOWXNUQ0FZY3hkZUI1NTB4N0t5ZXVjZHU4dDRlZw?oc=5",
-      "raw_summary": "경성 뱀파이어, 7080 연예계…시대극에 뭉칫돈 쏟는 K콘텐츠 한국경제",
-      "id": 1,
-      "summary": "K콘텐츠 제작사들이 시대극에 대규모 투자를 확대하고 있으며, 경성 뱀파이어 등 신작들이 7080 세대 연예인들을 중심으로 제작되고 있다."
-    },
-    {
-      "group": "drama",
-      "cat": "드라마",
-      "media": "언론기사",
-      "must_include": false,
       "source": "IT조선",
       "trusted": true,
       "date": "2026.12.18",
-      "title": "OTT 광고 경쟁 본격화…토종 합병·제작 기반 과제는 해 넘겨",
+      "title": "OTT 광고 경쟁 본격화… 토종 합병·제작 기반 과제는 해 넘겨",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BZGFhbUwzbVpMRlFjbUtQemtXc3NyQ29nOTZzWDdYazVKbzBBNVE3elZ3ZlJjN2lCZHFNdlBJZGw0bHJDVmxCRXlaYkRIeERIRXJOTk9sTnJwNUJqWC1sbDdaZ05lQTlNTEZtZWFrTnXSAXRBVV95cUxNSlhXcFMtNDVnSnNhMm8zUHVqYUxxWWJDU21ReW5kR0FWaFlsd2dpSEIxQTlxdm5wZml5QzUxZzFJRk9XQ3FldUhWeWg2MjFXdXYzT0N5ZzBTM3RBZ3c3eVB0VnpyR2EzNWhpOVU0bFRQNFdHeg?oc=5",
       "raw_summary": "[아듀 2026] OTT 광고 경쟁 본격화… 토종 합병·제작 기반 과제는 해 넘겨 IT조선",
-      "id": 2,
-      "summary": "OTT 플랫폼들의 광고 사업 경쟁이 가열되는 가운데, 토종 OTT의 합병과 제작 기반 강화 과제는 여전히 미해결 상태다."
+      "id": 1,
+      "summary": "2026년 OTT 광고 시장의 경쟁이 가열되는 가운데, 국내 플랫폼들의 합병과 제작 기반 강화 과제가 남아있다."
     },
     {
       "group": "drama",
@@ -612,8 +598,8 @@
       "title": "K콘텐츠 화려한 성과 뒤엔…제작·유통 생태계 '외화내빈'",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SVVg4MnNfZHFHaTVkN0RiTTRuT2paMVJfRndLeG90eEVYQ2FLajlJSGhJb2F3aGdzZ1pGNGlhOEpIRTNHNEZNRUlEbmk1eEdCSHdzTVM1c1JlaEXSAWBBVV95cUxPUnJSalktVE9PaWNUaWlUU1hwbC15X3pjUGZaMmZpMVRHdTI0OC1ONFFMQkxBWjZjeWNYVkw1eVN5STVpZWFoMU1WTkFVV3BmNENXaU5nQ1NpV190UTNvRUg?oc=5",
       "raw_summary": "K콘텐츠 화려한 성과 뒤엔…제작·유통 생태계 '외화내빈' 연합뉴스",
-      "id": 3,
-      "summary": "K콘텐츠의 국제적 성공에도 불구하고 국내 제작·유통 생태계는 구조적 문제를 안고 있는 것으로 지적된다."
+      "id": 2,
+      "summary": "K콘텐츠의 국제적 성공에도 불구하고 국내 제작·유통 생태계는 구조적 불균형을 겪고 있다."
     },
     {
       "group": "drama",
@@ -623,39 +609,39 @@
       "source": "지디넷코리아",
       "trusted": true,
       "date": "2026.12.20",
-      "title": "영국서 제작한 '바비'도 유럽 콘텐츠?…EU, OTT 쿼터 손본다",
+      "title": "EU, OTT 쿼터 정책 손본다…영국 제작 콘텐츠 범위 재정의",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZZ1Qyd0JzUy1MMFk4TXZuVFpFcXNmNk0wSXRfdV80aHFwMnFnVTNmR1J5MEUtRnJMQ3dyWU5Yd045WXFNeTFvYllaZzBDdzJDekhmTmFR?oc=5",
       "raw_summary": "\"영국서 제작한 ‘바비’도 유럽 콘텐츠?\"…EU, OTT 쿼터 손본다 지디넷코리아",
+      "id": 3,
+      "summary": "EU가 OTT 쿼터 규정을 개정하여 유럽 콘텐츠의 범위를 재정의하고 있다."
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "미디어오늘",
+      "trusted": true,
+      "date": "2026.12.20",
+      "title": "KBS사장 \"수신료 정당성 먼저 증명해야…신뢰도 경쟁\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQa29SZlFGampVWWZzcVoyWm91MzdlVUduVE9kT3BORmtfR1NxLXAtVjVRcFpqTElzQ2tUOElKaG11WXE0YWsxU3NmZXpFSGlnOVFzaDlDd01PWVZ5bFk2V1NYN2RRYzZxWmd3anhSU0g?oc=5",
+      "raw_summary": "이태현 KBS사장 “수신료 정당성, 먼저 증명해야…신뢰도 경쟁이다” 미디어오늘",
       "id": 4,
-      "summary": "EU가 OTT 플랫폼의 유럽 콘텐츠 쿼터 기준을 조정 검토 중이며, 제작지 기준 재정의가 쟁점이 되고 있다."
+      "summary": "이태현 KBS사장이 수신료의 정당성 입증과 신뢰도 경쟁의 중요성을 강조했다."
     },
     {
       "group": "ai",
       "cat": "AI",
       "media": "언론기사",
       "must_include": false,
-      "source": "블로터",
+      "source": "중앙일보",
       "trusted": true,
-      "date": "2026.12.18",
-      "title": "AI는 나를 얼마나 알고 있을까",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rZVZ1aXhrNWtkMWFaRE16NGNWc3psTW5BY0RKSFd4ZkdFbXNhZ0hLLXN5WFNzMWxjZXBRd1BwbFVQbHJrb2tUQ3JjbUJRUllVRTl4NGFYN3JjVThlQ09KUDlqVVBuZkhT0gFsQVVfeXFMTV9vUTRhOTM2ZEJhRlpwNXAtblluX2tjTkVWUnFuUTQzU2Nxa0JDbTJlYldsZzE1N0xnUzZ5ODRBdHYydlVQOGJ3SXItZTZLSVFHZ1JONlhvOEM3R0pmQXg4NThfelRkRkRwT0lr?oc=5",
-      "raw_summary": "[네이버 버드] AI는 나를 얼마나 알고 있을까 블로터",
+      "date": "2026.12.20",
+      "title": "2027년 주목할 AI 트렌드 5가지…반도체·로봇부터 일하는 AI까지",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVmh0dlE0NGMwQnhlYUZXejBtTzczMWpJWGpmeE1LSTFldW9YQW9FSml2bjAtcTJYMW1SdzBtQWRIcEJaby1ZSVFBVXBwc3FST0dJRFFB?oc=5",
+      "raw_summary": "‘반도체·로봇부터 일하는 AI까지’…2027년 주목할 AI 트렌드 5가지 [트랜D] 중앙일보",
       "id": 5,
-      "summary": "네이버의 AI 서비스인 '버드'를 통해 AI 기술이 사용자의 정보를 어느 정도 파악하고 활용하는지 분석한다."
-    },
-    {
-      "group": "ai",
-      "cat": "AI",
-      "media": "언론기사",
-      "must_include": false,
-      "source": "디지털데일리",
-      "trusted": true,
-      "date": "2026.12.18",
-      "title": "K-AI, 기술 추격전 끝 '돈 버는 싸움' 시작…캐릭터챗·에이전트가 먼저 웃었다",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFd0tQQXp4Q3RLcTNJa2RWVm03ek50UHB5aGlybGxTUEl1OUlQaVlwVnJKQjhUN0VOQmsza1R0dnEwaDdzOFVlX2kwMWVDdXMxYmpDZENYZ1Y3YU4zcmpRZkVDSTk?oc=5",
-      "raw_summary": "[2026결산/AI] K-AI, 기술 추격전 끝 `돈 버는 싸움` 시작… 캐릭터챗·에이전트가 먼저 웃었다 디지털데일리",
-      "id": 6,
-      "summary": "한국 AI 산업이 기술 개발 경쟁을 마감하고 수익화 단계로 진입했으며, 캐릭터챗과 에이전트 분야에서 선전하고 있다."
+      "summary": "2027년 반도체, 로봇, 업무 자동화 AI 등 5가지 주요 AI 트렌드가 주목받을 전망이다."
     },
     {
       "group": "ai",
@@ -668,36 +654,36 @@
       "title": "AI 에이전트 시대의 기업 경쟁력",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrNkZxSlBtbXIwSGE3cEpmbzJsWkxMYlF2X095ckloX0twOXU2S0doMTA2dWk5Z3NkZDd4SDQ0YzVOM1hoakVfQkhqb2EtNkxTemfSAVNBVV95cUxOWUVOZ1Z0MFQ5Snd6YWJsR0hwT2tZUHB4UmtqLUo3c082U24xd3h5NGdMQU1tZWJjQXg5WGEzNTVWZFpFWTJTUk5RdDZIU3NkS0xETQ?oc=5",
       "raw_summary": "[열린송현] AI 에이전트 시대의 기업 경쟁력 서울경제",
-      "id": 7,
-      "summary": "AI 에이전트 기술의 확산으로 기업들의 경쟁력 구도가 재편되고 있으며, 새로운 비즈니스 전략이 요구되고 있다."
+      "id": 6,
+      "summary": "AI 에이전트 기술이 본격화되면서 기업들의 경쟁력 구도가 변화하고 있다."
     },
     {
       "group": "ai",
       "cat": "AI",
       "media": "언론기사",
       "must_include": false,
-      "source": "위런치",
-      "trusted": false,
-      "date": "2026.12.18",
-      "title": "메타, 차세대 생성형 AI '뮤즈 비디오 2·뮤즈 이미지 2' 공개",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RLU1aa0pHeUoxYUJQS2RNdVBsODFSM2JFRkhkVW1YYU1zNENkcjY5UFAtYXRpdmxaSXFfSVJIZ1JKeTZfRjBCNDZYWC14TmtDRk8xM2NSN2lVd0kyQlBQUXppTGI?oc=5",
-      "raw_summary": "메타, 차세대 생성형 AI ‘뮤즈 비디오 2·뮤즈 이미지 2’ 공개 위런치",
-      "id": 8,
-      "summary": "메타가 비디오·이미지 생성 AI인 뮤즈 비디오 2와 뮤즈 이미지 2를 공개했다."
+      "source": "이데일리",
+      "trusted": true,
+      "date": "2026.12.21",
+      "title": "AWS·인스타360 AI 협력…몇 시간 영상도 1분 만에 편집",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORjdfQUhfcERpZjBESkRGRjVuVV9nUGVyYlV6R1dtTmVSYUZ1dW9nclZBQndSV09PdG1MalZrR3B6eV9VdGlSNE16ZllQTVlZUGRzci1uNlhXaDBzNC1vaTUwOGliaW41SzlKVVJXVkZqUEd0Z2kxZHhIMGpCRTdiRw?oc=5",
+      "raw_summary": "\"몇 시간 영상도 1분 만에 편집\"…AWS·인스타360 AI 협력 이데일리",
+      "id": 7,
+      "summary": "AWS와 인스타360이 AI 기술 협력을 통해 대용량 영상 편집을 1분 내에 완료할 수 있게 했다."
     },
     {
-      "group": "youtube",
-      "cat": "YOUTUBE",
+      "group": "ai",
+      "cat": "AI",
       "media": "언론기사",
       "must_include": false,
-      "source": "매드타임스",
+      "source": "플래텀(Platum)",
       "trusted": true,
-      "date": "2026.12.17",
-      "title": "동영상 광고, 도달과 노출만으로는 부족…주목도·신뢰도·관련성이 중요",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fLWZjWGdLZkFBT05Kc0wtSWxDVXpacUVPeE1jOENNWGNCWmpyblduZ2JkVGcwMEUta25GNUNlNVEtT0VTd2VjR2syQXVDR1kwVWVobHZMTFlIbzdVVGdBVmtrZlFESklPcjdkcw?oc=5",
-      "raw_summary": "동영상 광고, 도달과 노출만으로는 부족하다… 주목도·신뢰도·관련성이 중요 매드타임스",
-      "id": 9,
-      "summary": "유튜브 동영상 광고는 도달과 노출보다 주목도, 신뢰도, 관련성 등 질적 지표가 더 중요하다."
+      "date": "2026.12.21",
+      "title": "어도비·텐센트 클라우드, '2027 Beyond Your Imagination' AI 숏폼 콘테스트 개최",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hNlEwR2V3cEpFd2wyZVlVa3ZtTFNYSV9wMHE3U3M1SlNLbVpiOGF4Wm1YNlA2X0JBdUFJbGIxN28teFJrVUZBLQ?oc=5",
+      "raw_summary": "아도바·텐센트 클라우드, ‘2027 Beyond Your Imagination’ AI 숏폼 콘테스트 개최 플래텀(Platum)",
+      "id": 8,
+      "summary": "어도비와 텐센트 클라우드가 AI 기반 숏폼 콘텐츠 콘테스트를 개최한다."
     },
     {
       "group": "youtube",
@@ -710,36 +696,50 @@
       "title": "한준호, 블로그·유튜브 이어 페이스북 비공개 전환",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5ZzBEZE1Ob3ZxZ2RTZGVMQUoxczVNTzMzaERYMWJIejd4UFNhbEd4aUlJcy1WOThURkRLZmFKRkc5WEE3clpsSUNadGdGbnc2eXpn0gFYQVVfeXFMTXhOU0pFVmh3LVRSX0lPYjVfdTN2a1Q4NE9KbXcwaXBJcFFrVGMtU0FJX0lJWkd0S0VoMzRrRWg4Z3U0T3k5VG5XWG1MTS0weXVVbEh2M01wRw?oc=5",
       "raw_summary": "한준호, 블로그·유튜브 이어 페이스북 비공개 전환 SBS Biz",
+      "id": 9,
+      "summary": "한준호가 블로그, 유튜브에 이어 페이스북도 비공개로 전환했다."
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "Chosunbiz",
+      "trusted": true,
+      "date": "2026.12.19",
+      "title": "한준호, 유튜브 폐쇄 이어 페이스북·인스타도 비공개로 전환",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOczJrdmdjTUtJbWdydHFzUjZlTUNMYjlWMW8wNERHellObHAwa0dLRllEX0w3M1Rwd1hxQVJmMk0xSUowSVVIdUFfQmhnLURWa1R2UWdKNEdkTWhPSEZCN0pEQTFXckg0M3lORHN6a1BPTF9ndjdsRjdKN1puTS0xUC1Fa2g0cEF1aXfSAZ4BQVVfeXFMTkxtQW1zRWYyN25JdDNrSi0xSTVXVFBiNGVmdmltdEZCMEV3Y1B1WnA5YVBsdFNjY3dYYl9fVzVDTGRwNlRRNU5Ub01Zd0hlekZSZ1JpRjFGdFUtTXliRlVPWE8tUmNrU1Y3RjN5UWtKbzhvVEUwcVF4dFpQeXdIbUNwSUtDQ0JnR2lNOTVWZG1hR3N4Y1VGT0o1T01vWkE?oc=5",
+      "raw_summary": "한준호, 유튜브 폐쇄 이어 페이스북·인스타도 비공개로 전환 Chosunbiz",
       "id": 10,
-      "summary": "한준호가 블로그, 유튜브에 이어 페이스북 계정도 비공개로 전환했다."
+      "summary": "한준호가 유튜브 폐쇄 후 페이스북과 인스타그램도 비공개로 전환했다."
     },
     {
       "group": "youtube",
       "cat": "YOUTUBE",
       "media": "언론기사",
       "must_include": false,
-      "source": "이데일리",
+      "source": "스포츠조선",
       "trusted": true,
-      "date": "2026.12.19",
-      "title": "릴스 보다가 도박에 빠졌다…청소년 비행 통로 된 SNS",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdlN2R3pnalZsYzZGY2JQR3RETzhXbmRsX2dFZG5BWS1TS0paN1BlaFp2WVRFY2Y0R0k3NXVRckF3MlN5V2swNHVNVVdwbGFSNVdCZ3ZFeTl1UGV1WGhyWGhjUERkaDg3VUVXdUM2VkhVU3RzU3B0R0FqTGZKQ2hKbA?oc=5",
-      "raw_summary": "릴스 보다가 도박에 빠졌다…청소년 비행 통로 된 SNS 이데일리",
+      "date": "2026.12.20",
+      "title": "김나영, 11살 아이에도 철저히 막는 미디어 노출",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaHBpaFRJN19ndHNYV21fd3V6bExEdThjOWZPRE5HQWRRcXJPTlBBODhGRlk3OFpqZkxieUhTWTBhN1hEczVyZHNFMEx2V2R2Y184V0pmZG5sYnZNYTc1WGhlVU0zOFZPRFBTMFB4UmE1VGsySDhkbjFaUkY2VUgwRmNoal8?oc=5",
+      "raw_summary": "김나영, 11살 子에도 철저히 막는 미디어 노출 \"평일엔 유튜브 아예 못 봐\" 스포츠조선",
       "id": 11,
-      "summary": "SNS 릴스 감상 중 도박에 빠지는 청소년이 증가하며 SNS가 청소년 비행의 통로가 되고 있다."
+      "summary": "김나영이 11살 아이에게 평일 유튜브 시청을 금지하며 미디어 노출을 철저히 제한하고 있다."
     },
     {
       "group": "youtube",
       "cat": "YOUTUBE",
       "media": "언론기사",
       "must_include": false,
-      "source": "마이데일리",
+      "source": "매일경제",
       "trusted": true,
-      "date": "2026.12.19",
-      "title": "이현이, 장식 없는 크리스마스 트리 228만원에 놀라며 럭셔리 쇼핑",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YYi1odEtoLTFMLVlCZW92dGpUdU9RU3VMa2lxWXN1Y3BNbFZXMVZlX2ZyRUs4eEJicHFENWc5YmU1bUExLUM0dHZ3aWFfZWhMM0FlTHB0Zy04QU92akE0VA?oc=5",
-      "raw_summary": "이현이, 장식도 없는데 트리만 228만원…럭셔리 쇼핑 중 `화들짝` 마이데일리",
+      "date": "2026.12.21",
+      "title": "249만 채널 폐쇄한 리센느 원이, '배신'인가 '숨 고르기'인가",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SV2dicHNCdXNnMEhVNWNNRVk5SGd3TUF6ZkRNckdfbllxcG90dzU5STdhZGhDZnZGeThIaEk1eFl5bUl5THZ1ZUM1ZTdwS01vNDFGZTBKVQ?oc=5",
+      "raw_summary": "“유튜브로 떴는데…” 249만 채널 접은 리센느 원이의 눈물, ‘배신’일까 ‘숨 고르기’일까 [홍동희 시선] 매일경제",
       "id": 12,
-      "summary": "유튜버 이현이가 장식 없는 크리스마스 트리 228만원 가격에 놀라며 럭셔리 제품 구매 영상을 공개했다."
+      "summary": "유튜브로 유명해진 리센느 원이가 249만 구독자 채널을 접으며 논란이 되고 있다."
     },
     {
       "group": "etc",
@@ -749,39 +749,39 @@
       "source": "머니투데이",
       "trusted": true,
       "date": "2026.12.07",
-      "title": "서울랜드 적자에도 '우리가 지킨다'…한일홀딩스의 40년 된 '정'",
+      "title": "서울랜드 적자에도 한일홀딩스의 '40년 키운 정'",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yRml6UFd0WUJ4T0pYWFZwckg1cVE0NEVKS2JEd2Y5d0xCOVBiMEZUUk44aEQxWEtrOEQzdEF4aEFPQkIydWVlR2dLX2JreF8xQ2JtMHEyUTlCYmFUSDFsc05JUkVLQzlpX2fSAW9BVV95cUxObXNsTWZZNmpUazFFRmN5U2kySkFxcWc4Q1BubGtPbFp6cFpyeWZ1eW9PUmNISlc1SzVvOU54Q3dlS2ExX1YxdkFvTGg4cDZydFNFR2hFdmRSb05CdHBkZl9vZDkwcHJMWGRkNXVPOGs?oc=5",
       "raw_summary": "서울랜드 적자에도 \"우리가 지킨다\"...한일홀딩스의 '40년 키운 정' 머니투데이",
       "id": 13,
-      "summary": "한일홀딩스는 서울랜드 적자에도 불구하고 40년간 운영해온 책임감으로 계속 경영하고 있다."
+      "summary": "한일홀딩스가 서울랜드 적자에도 불구하고 40년간의 인연으로 지속 운영하겠다는 의지를 보였다."
     },
     {
       "group": "etc",
       "cat": "기타 · 서울랜드",
       "media": "언론기사",
       "must_include": true,
-      "source": "여행레저신문",
-      "trusted": false,
-      "date": "2026.12.17",
-      "title": "서울랜드 크리스마스 축제, 24~25일 산타 보물찾기·불꽃쇼…KT회원 종일권 1만5천원",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0tuMHd1SS1CeGFzQnBMV24xdlNuMHJNbEk4UHpMNHJ2U3ZkLUdobXQweDdJb2k2aW9ERDk4TEdocXFXUW9GZm5sWmNIZlQwdzdadVkyRmk5bFRSZ3JSVWgzUXpDU0V5NmJmX3ZfN2thZGlUZm5ZOThvWnQ1Y1NXNjZwZUtJdw?oc=5",
-      "raw_summary": "서울랜드 크리스마스 축제, 24~25일 산타 보물찾기와 불꽃쇼…KT 회원 종일권 1만 5천 원 여행레저신문",
+      "source": "뉴시스",
+      "trusted": true,
+      "date": "2026.12.19",
+      "title": "온 가족이 함께 즐기는 특별한 겨울…서울랜드",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZSXhnZ1ZONWdqaGgzOW9lVGVMTGJIVDhlZUQxNWR6M0tjRDEyTE9qUzltbktQc0ZiY0UwaE1IclR6aUtDRlNnd1V6RVVsZVFtQTVIdUFxOVNDZFRFQ2txQdIBeEFVX3lxTE55akdjS0ExS1VhT29CR2tiZlBhOGtjdnZfS0l0Vm5qZkFVY1VUY2tQb3FtNnY3Zm9oeHR1aHNjVXRZNGtBNlY4ZnBNSm1SeFlrN2w3MEhKSWo2XzlOR0d6VGIydjZPNGlTbExONFdUV1JXNmJLV3NZdA?oc=5",
+      "raw_summary": "온 가족이 함께 즐기는 특별한 겨울…서울랜드 뉴시스",
       "id": 14,
-      "summary": "서울랜드가 24~25일 산타 보물찾기·불꽃쇼 등 크리스마스 축제를 개최하며 KT회원 할인을 제공한다."
+      "summary": "서울랜드가 가족 단위 방문객을 위한 겨울 프로그램을 운영 중이다."
     },
     {
       "group": "etc",
       "cat": "기타 · 서울랜드",
       "media": "언론기사",
       "must_include": true,
-      "source": "아주경제",
+      "source": "매일일보",
       "trusted": false,
-      "date": "2026.12.17",
-      "title": "과천 서울랜드 크리스마스 연휴 맞아 선물찾기·DJ 파티·불꽃놀이 진행",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ocEVIcTlHUGo1N1ZsclFnZXdQUDNHS2hwcW1fd1JpS0t2bDRLQ2IxUFVQRmswb19jY0hCaVVTb0Z4Xzc2NmtLa2JHU0EzT3NFN19MYU1RWUtjd9IBWEFVX3lxTE8wYjRzZFZaNE4zTVdEb05zMVZDdlNJa2FPQzRPX2hScFdPRElqUVdVaDZid29MNE14dzRYQnN4WlZ4bGpFanBzNzYwQ0ZHQnI4VnBWSHV2RHE?oc=5",
-      "raw_summary": "과천 서울랜드 크리스마스 연휴 맞아 선물찾기·DJ 파티·불꽃놀이 진행 아주경제",
+      "date": "2026.12.08",
+      "title": "서울랜드, 빙어낚시 체험장 개장…겨울 시즌 가족 고객 공략",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DbnctMjhMVEhoQXV2WFpSUEx2TVotYlIwNnNQVkNMTzdvLVFOdXYzbm1BczNUQ0ZkZlJWcGlZUFE2Y1JCZzlFVmVzM2VBbEVZcFdYMExpSEgwc3BDd0llMm54MUU?oc=5",
+      "raw_summary": "서울랜드, 빙어낚시 체험장 개장…겨울 시즌 가족 고객 공략 매일일보",
       "id": 15,
-      "summary": "과천 서울랜드 크리스마스 연휴 맞아 선물찾기·DJ 파티·불꽃놀이 진행 아주경제"
+      "summary": "서울랜드가 빙어낚시 체험장을 새로 개장하여 겨울 시즌에 가족 단위 고객 유입을 목표로 하고 있다."
     },
     {
       "group": "ai",
@@ -790,12 +790,12 @@
       "must_include": false,
       "source": "TechCrunch AI",
       "trusted": true,
-      "date": "2026.12.20",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "raw_summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "date": "2026.12.21",
+      "title": "인도에서 점성술 앱이 데이팅 앱을 추월, AI 성장세",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "raw_summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
       "id": 16,
-      "summary": "\"If it replaces human creativity, then there's a problem.\""
+      "summary": "인도에서 올해 1~11월 점성술 앱 다운로드가 전년 대비 100% 이상 증가한 반면, 데이팅 앱은 15% 감소했다."
     },
     {
       "group": "drama",
@@ -805,11 +805,11 @@
       "source": "Variety Digital",
       "trusted": true,
       "date": "2026.12.18",
-      "title": "‘Kingdom Hearts 4,’ ‘The Simpsons: Hit & Run’ Remake and More Big News From 2026 Game Awards",
+      "title": "'킹덤 하츠 4', '심슨: 히트 & 런' 리메이크 등 2026 게임 어워드 주요 소식",
       "url": "https://variety.com/2026/gaming/news/kingdom-hearts-4-simpsons-game-awards-announcements-roundup-1236976889/",
       "raw_summary": "A week out from the 2026 Game Awards, and the internet is still buzzing from all the big titles announced and trailers unveiled in between the presentations of the night’s top honors. Among the slew of splashy pieces of news were Lady Gaga joining “The Witcher 4″; Amazon’s “Secret Level” Season 2 trailer; Post Malone’s […]",
       "id": 17,
-      "summary": "A week out from the 2026 Game Awards, and the internet is still buzzing from all the big titles announced and trail…"
+      "summary": "2026 게임 어워드에서 '킹덤 하츠 4', '더 위쳐 4'에 레이디 가가 참여 등 주요 게임 타이틀과 소식들이 공개됐다."
     }
   ],
   "channels": [
@@ -819,13 +819,13 @@
       "channel": "지식한입",
       "channel_url": "https://www.youtube.com/@%EC%A7%80%EC%8B%9D%ED%95%9C%EC%9E%85",
       "subscribers": "구독자 147만명",
-      "views": "조회수 99.7만회",
-      "published": "1일 전",
+      "views": "조회수 110.9만회",
+      "published": "2일 전",
       "video_id": "RqibX6B7P1Y",
       "video_title": "나만 가난해졌나",
       "video_url": "https://www.youtube.com/watch?v=RqibX6B7P1Y",
       "guest": "단독 진행",
-      "feature": "대한민국 자영업자와 반도체 산업의 경제 현황 분석",
+      "feature": "대한민국 자영업자와 반도체 산업의 경제 위기 분석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -834,20 +834,20 @@
     {
       "tier": "메가",
       "tierLabel": "메가 (일업로드→월리포트)",
-      "channel": "셜록현준",
+      "channel": "문과형",
       "channel_url": "https://www.youtube.com/@Sherlock_HJ",
       "subscribers": "구독자 146만명",
-      "views": "조회수 31.9만회",
-      "published": "7일 전",
-      "video_id": "-XR1A3rck8c",
-      "video_title": "도쿄의 청담동? 시끄러운 도쿄가 싫다면 가야할 곳",
-      "video_url": "https://www.youtube.com/watch?v=-XR1A3rck8c",
+      "views": "조회수 4.1만회",
+      "published": "4일 전",
+      "video_id": "rnlQK-46Kuo",
+      "video_title": "유현준 교수님, 우리는 이걸 뇌피셜이라고 부르기로 했어요 | 『공간이 만든 공간』",
+      "video_url": "https://www.youtube.com/watch?v=rnlQK-46Kuo",
       "guest": "단독 진행",
-      "feature": "도쿄 다이칸야마의 숨은 명소 소개 여행 가이드",
+      "feature": "유현준 교수의 '공간이 만든 공간' 논증 오류 비평",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
-      "description": "#도쿄 #다이칸야마 #도쿄여행 \n\n도쿄의 청담동? 시끄러운 도쿄가 싫다면 가야할 곳\n: 다이칸야마"
+      "description": "유현준 교수의 『공간이 만든 공간』 4장을 읽으며 사실 오류와 논증의 문제를 짚어 봅니다.\n바둑은 정말 농사짓는 게임일까요? 동양 건축에는 정말 양식의 변화가 없었을까요?\n\n비슷해 보이는 것을 찾아냈다고 해서 원인을 설명한 것은 아닙니다. 과학철학자 한스 라이헨바흐는 설명이 있어야 할 자리를 비유가 차지한 상태를 '사이비 설명(pseudo explanation)'이라고 불렀습니다. 이 개념으로 『공간이 만든 공간』의 설명 방식을 살펴봅니다.\n\n※ 제목의 '사이비 설명'은 라이헨바흐의 용어이며, 이 영상은 책의 내용과 논증에 대한 비평입니다.\n\n⏱ 챕터\n0:00 인트로\n0:21 패러다임의 뜻을 모른다\n0:54 알파벳을 써서 유전공학이 나왔다?\n1:25 체스는 서양 것, 불상은 그리스의 후예?\n1:56 바둑은 농사짓는 게임이 아니다\n3:20 동양 건축은 수천 년간 변하지 않았다?\n4:30 규칙이 있다, 없다, 있다: 자기모순\n5:15 SPACE vs 공간, '간(間)'이 바로 '칸'\n6:11 피라미드와 오리온 별자리\n7:19 이슬람 건축과 『파렌탈리아』\n8:04 석굴암도 서양의 영향? 반례를 뭉개는 방식\n8:51 석가탑과 다보탑이 음양의 조화?\n10:01 개미 "
     },
     {
       "tier": "메가",
@@ -856,12 +856,12 @@
       "channel_url": "https://www.youtube.com/@eo_korea",
       "subscribers": "구독자 77.1만명",
       "views": "조회수 4회",
-      "published": "1일 전",
+      "published": "2일 전",
       "video_id": "7GnEo_ViU3M",
       "video_title": "내 세상은 너야 | EO MUSICue · EO SINGS 21 [EO MODE Lyric MV]",
       "video_url": "https://www.youtube.com/watch?v=7GnEo_ViU3M",
       "guest": "단독 진행",
-      "feature": "AI 기술을 활용한 고양이 주제의 창작 뮤직비디오",
+      "feature": "AI 활용한 고양이 EO 캐릭터 뮤직 비디오",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -873,13 +873,13 @@
       "channel": "안될과학 Unrealscience",
       "channel_url": "https://www.youtube.com/@Unrealscience",
       "subscribers": "구독자 142만명",
-      "views": "조회수 7.3만회",
-      "published": "19시간 전",
+      "views": "조회수 8.2만회",
+      "published": "1일 전",
       "video_id": "HwIF-ht-AqM",
       "video_title": "[한글자막] 스타십 다큐멘터리 Don't Panic! 스타십 타워 캐치의 생생한 뒷 이야기! 16차 시험발사를 앞두고 꼭 봐야하는 영상!",
       "video_url": "https://www.youtube.com/watch?v=HwIF-ht-AqM",
       "guest": "단독 진행",
-      "feature": "스페이스X 스타십 15차 시험비행 다큐멘터리 한글자막",
+      "feature": "스페이스X 스타십 15차 시험발사 한글자막 다큐멘터리",
       "ad_type": "커머스",
       "ad_brand": "다큐멘터리",
       "ad_industry": "브랜드/소비재",
@@ -891,13 +891,13 @@
       "channel": "너덜트",
       "channel_url": "https://www.youtube.com/@NERDULT",
       "subscribers": "구독자 223만명",
-      "views": "조회수 145.6만회",
+      "views": "조회수 150.0만회",
       "published": "2일 전",
       "video_id": "7cLanQralrs",
       "video_title": "꿈꾸던 인턴",
       "video_url": "https://www.youtube.com/watch?v=7cLanQralrs",
       "guest": "단독 진행",
-      "feature": "취준생의 꿈과 현실을 그린 코믹 숏무비 Google Gemini 협찬",
+      "feature": "취준생 주인공의 인턴 경험담 코믹 숏무비",
       "ad_type": "PPL",
       "ad_brand": "Google Gemini",
       "ad_industry": "브랜드/소비재",
@@ -906,20 +906,20 @@
     {
       "tier": "경쟁",
       "tierLabel": "vs 살찐삼촌·일루황 (고기/요리)",
-      "channel": "육식맨 YOOXICMAN",
+      "channel": "잡식맨 JOBXICMAN",
       "channel_url": "https://www.youtube.com/@YOOXICMAN",
       "subscribers": "구독자 145만명",
-      "views": "조회수 102.5만회",
-      "published": "5일 전",
-      "video_id": "tZZtm5wi1Xo",
-      "video_title": "스테이크 한 장에 40분을 쓸 가치가 있을까? (그릴수비드 vs 팬프라잉 비교 검증)",
-      "video_url": "https://www.youtube.com/watch?v=tZZtm5wi1Xo",
+      "views": "조회수 55.2만회",
+      "published": "4일 전",
+      "video_id": "a9CDMMF0Nak",
+      "video_title": "진짜 고든램지의 '비프 웰링턴'을 고든램지의 고향 식당에서 먹어봤습니다 (무려 22만원)",
+      "video_url": "https://www.youtube.com/watch?v=a9CDMMF0Nak",
       "guest": "단독 진행",
-      "feature": "그릴수비드 vs 팬프라잉 스테이크 조리법 비교 검증",
-      "ad_type": "PPL+커머스",
-      "ad_brand": "카비아 티타늄 프라이팬",
+      "feature": "고든램지 고향 식당에서 비프 웰링턴 22만원 먹방",
+      "ad_type": "없음",
+      "ad_brand": "",
       "ad_industry": "브랜드/소비재",
-      "description": "Grade1 퓨어 티타늄! 카비아 퓨어 티타늄 프라이팬! 🍳\n🔥 육식맨 구독자 특별 할인 이벤트🔥\n🔗 구매링크 : https://m.site.naver.com/2n1g7\n📅 이벤트 기간 : 12/15 ~ 12/21 (단, 일주일 간!)\n⬇️ 최대 ~53% 할인!\n\n1️⃣ 인공 관절, 임플란트에도 쓰이는 Grade1 고순도 퓨어 티타늄 원판 그대로 \n2️⃣ 카비아의 NanoDeepCell™ 특허 기술로 코팅 없이 코팅팬급 논스틱력 구현\n3️⃣ 최대 538°C까지 버티는 스텐팬/무쇠팬 급 열전도율\n4️⃣ 키친타올로도 쉽게 세척 가능한 세척 용이성으로 집에서도 쉽고 간편하게 관리 \n\n#카비아 #프라이팬 #티타늄팬 #팬추천 #프라이팬추천 \n\n\n육식맨 (홈쿠킹&푸드트립) : https://www.youtube.com/@YOOXICMAN\n잡식맨 (일상&리뷰&쇼츠) : https://www.youtube.com/@JOBXICMAN\n인스타그램 : https://www.instagram.com/yooxicman/\n비즈니스 메일 : yooxicman@gmail.com\n\n[육식맨 YOOXICMAN 채널 소개]\n고기 없이 못 사는 육식주의자를 위한 본격 육식 요리 채널!!!\n평범"
+      "description": "육식맨(홈쿠킹&푸드트립) : https://www.youtube.com/@YOOXICMAN\n잡식맨(일상&리뷰&(고기아닌)먹방) : https://www.youtube.com/@JOBXICMAN\n인스타그램 : https://www.instagram.com/yooxicman/"
     },
     {
       "tier": "경쟁",
@@ -927,13 +927,13 @@
       "channel": "승빠",
       "channel_url": "https://www.youtube.com/@swablive",
       "subscribers": "구독자 18만명",
-      "views": "조회수 23.9만회",
+      "views": "조회수 24.3만회",
       "published": "2일 전",
       "video_id": "eNJkvAXVsFY",
       "video_title": "미친 볶음밥을 만드는 MSG발견",
       "video_url": "https://www.youtube.com/watch?v=eNJkvAXVsFY",
       "guest": "단독 진행",
-      "feature": "MSG를 활용한 미친 볶음밥 레시피 공개",
+      "feature": "MSG를 활용한 미친 볶음밥 조리법 공개",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -942,20 +942,20 @@
     {
       "tier": "경쟁",
       "tierLabel": "vs 살찐삼촌 (육류/맛집리뷰)",
-      "channel": "밥대장 이건영",
+      "channel": "정육왕 MeatCreator",
       "channel_url": "https://www.youtube.com/@meatcreator",
       "subscribers": "구독자 83.2만명",
-      "views": "조회수 3.7만회",
-      "published": "2일 전",
-      "video_id": "zOqoHsHgLoc",
-      "video_title": "2026 연말모임장소로 끝판왕 찾았습니다 (1인 5만원이면 끝!)",
-      "video_url": "https://www.youtube.com/watch?v=zOqoHsHgLoc",
+      "views": "조회수 20.3만회",
+      "published": "3년 전",
+      "video_id": "d1aHsEQjW7o",
+      "video_title": "청주에서 여기보다 잘하는 짝갈비집 있나요..? 정육왕 픽 청주 1등 미친원육!!",
+      "video_url": "https://www.youtube.com/watch?v=d1aHsEQjW7o",
       "guest": "단독 진행",
-      "feature": "2026 연말모임 추천 맛집 한우정육소 먹방 리뷰",
-      "ad_type": "없음",
-      "ad_brand": "",
-      "ad_industry": "브랜드/소비재",
-      "description": "* 100% 내돈내산 리뷰입니다 :) \n\n오늘의 맛집 : 한우정육소 용두동직영점 \n주소 : 서울 동대문구 고산자로31길 6 1층\n\n** 메뉴 ** \n- 오늘의 한우 모둠 2인세트 : 49,500원 \n- 기본찬 : 3,000원\n- 모듬구이야채 : 6,000원 \n- 표고와사비 : 2,000원 \n\n늘 연말모임 어디로 갈지 고민이잖아요.. 직장에서 가는 모임 말고, 편한 사람들과 편한 연말 모임을 가지고 싶으면 여기 추천합니다. 한우인데 100g에 9,900원! 그 외에도 혜택이 미쳤어요.. 저도 퀄리티가 얼마나 좋겠어 라고 생각했는데 꽤 만족스럽게 먹고 왔습니다! 2026년도 모두 수고 많으셨습니다. 연말 맛있는거 많이 드시고, 2027년 화이팅 해봅시다!!\n\n00:00 - 인트로 \n01:42 - 오늘의 맛집 (한우정육소 용두동직영점) \n05:30 - 한우 먹방 \n11:52 - 라면 마무리"
+      "feature": "청주 삼미원의 고급 원육 짝갈비 맛있게 굽는 법",
+      "ad_type": "PPL",
+      "ad_brand": "청주 삼미원",
+      "ad_industry": "플랫폼/IT",
+      "description": "-\n✔️본 영상은 협찬&광고 해당사항이 없습니다.\n\n✔️ \"청주 삼미원\" 위치 정보\n네이버 : https://naver.me/xfaRSVdr\n구글 : https://goo.gl/maps/HK5TS6RLREehCrhT8\n지번 : 충북 청주시 흥덕구 백봉로 178\n전화 : 0507-1439-7847\n주차 : X (인근 주차)\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n00:00 식당 소개\n02:13 미친 원육\n03:00 늑간살 굽기\n04:47 살치살 굽기\n06:18 안창살 굽기\n07:43 사이드 메뉴\n09:13 삼미원 장단점\n\n청주 삼미원 장단점 분석입니다\n\n삼미원은 제가 최근에 리뷰했던 한우를 다루는 고기집 중에선\n별점 4개 이상을 줄 수 있을 정도로 만족도가 정말 높았는데요\n\n최상급 원육의 선별은 물론 고기 작업 공간을 분리해둔 것만 봐도\n고기를 취급하는 기본 마인드가 다른 것을 알 수 있었습니다\n\n투박하지만 이곳만의 색깔이 느껴지는 고기 세팅과\n좋은 소금의 선택까지도 본질의 탄탄함을 볼 수 있었고\n\n기본 반찬이나 소스 구성이 심플했지만\n기름진 한우의 느끼함을 잡아 줄 수 있는\n구색은 잘 갖추고 있었다고 생각합니다\n\n마지막으로 술집에 가까운 컨셉에 적절히"
     },
     {
       "tier": "경쟁",
@@ -963,17 +963,17 @@
       "channel": "떡볶퀸 Tteokbokqueen",
       "channel_url": "https://www.youtube.com/@Tteokbokqueen",
       "subscribers": "구독자 65.7만명",
-      "views": "조회수 15.2만회",
-      "published": "4일 전",
-      "video_id": "iu-TQHNU14s",
-      "video_title": "마라떡볶이 세계관 최강자는?",
-      "video_url": "https://www.youtube.com/watch?v=iu-TQHNU14s",
+      "views": "조회수 18.5만회",
+      "published": "2일 전",
+      "video_id": "T6-h3nHsrhM",
+      "video_title": "이건 진짜 반칙.. 요즘 가장 맛있는 토마토마라떡볶이",
+      "video_url": "https://www.youtube.com/watch?v=T6-h3nHsrhM",
       "guest": "단독 진행",
-      "feature": "유명 프랜차이즈 마라떡볶이 최강자 비교 평가",
+      "feature": "토마토마라 소스의 떡볶이 신메뉴 조합 리뷰",
       "ad_type": "PPL",
       "ad_brand": "KB",
       "ad_industry": "금융/카드",
-      "description": "두구두구 최고의 마라떡볶이는..?!\n\n\n00:00 마라 멸망전이 왔다..!\n01:14 엽떡 마라떡볶이부터!\n01:52 응떡 마라떡볶이\n03:06 청년다방 마라떡볶이\n03:50 ★총 정리 타임★\n\n-유료광고 미포함 영상은 모두 제돈제산입니다:)\n\n-본 채널의 모든 콘텐츠 (초상권,성명권,영상 녹화,영상 일부 캡쳐 등)에 대한 무단 도용과 협의되지 않은 상업적 목적의 사용을 금합니다. \n\n-음식에 대한 평가는 개인적인 기준이니 참고만 해주시고, 자신의 입맛에 맞는 다양한 정보를 탐색한 후 방문하시는걸 추천드립니다.\n\n💫INSTAGRAM \n @tteokbokqueen  \n\n💌E-MAIL\ntteokqueen@naver.com"
+      "description": "봤으면 얼른 신메뉴 가보자고~\n\n\n📌타임라인\n00:00 마라떡볶이에 토마토 소스를 넣어요..?!\n00:45 엽떡 마라+토마토소스\n01:36 응떡 마라+토마토소스\n02:24 청다 마라+토마토소스\n03:13 ✨총정리✨\n\n\n-유료광고 미포함 영상은 모두 제돈제산입니다:)\n\n-본 채널의 모든 콘텐츠 (초상권,성명권,영상 녹화,영상 일부 캡쳐 등)에 대한 무단 도용과 협의되지 않은 상업적 목적의 사용을 금합니다. \n\n-음식에 대한 평가는 개인적인 기준이니 참고만 해주시고, 자신의 입맛에 맞는 다양한 정보를 탐색한 후 방문하시는걸 추천드립니다.\n\n💫INSTAGRAM \n @tteokbokqueen  \n\n💌E-MAIL\ntteokqueen@naver.com"
     },
     {
       "tier": "급상승",
@@ -981,13 +981,13 @@
       "channel": "연예나무",
       "channel_url": "https://www.youtube.com/@%EC%97%B0%EC%98%88%EB%82%98%EB%AC%B4",
       "subscribers": "집계중",
-      "views": "조회수 1.8만회",
+      "views": "조회수 2.0만회",
       "published": "3일 전",
       "video_id": "TqpIjUjgFe4",
       "video_title": "“계약금 0원” 대형사 다 거절하고 12년 매니저 따라간 아이유, 왜?",
       "video_url": "https://www.youtube.com/watch?v=TqpIjUjgFe4",
       "guest": "단독 진행",
-      "feature": "아이유의 대형사 거절과 소속사 설립 경영 분석",
+      "feature": "계약금 0원으로 매니저 따라간 아이유의 경영 전략 분석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -999,17 +999,17 @@
       "channel": "채널십오야",
       "channel_url": "https://www.youtube.com/@15ya_egg",
       "subscribers": "집계중",
-      "views": "조회수 578.6만회",
-      "published": "2개월 전",
-      "video_id": "Mwncl5gTHFQ",
-      "video_title": "🔔EP.1 FULL | 대한민국 유튜버 역사상 이런 날도 옵니다 | 🔔유튜버 골든벨",
-      "video_url": "https://www.youtube.com/watch?v=Mwncl5gTHFQ",
-      "guest": "유명 유튜버 다수",
-      "feature": "유튜버들이 참가하는 골든벨 뇌운동 예능 특집",
-      "ad_type": "PPL",
-      "ad_brand": "tvN",
+      "views": "조회수 436.9만회",
+      "published": "6개월 전",
+      "video_id": "L1xYKeCOIu4",
+      "video_title": "구독자수 1,950만명 유튜버들의 고품격 토론의 장 (1부)ㅣ🤵‍♂️🎤 2026 유튜브 심포지엄",
+      "video_url": "https://www.youtube.com/watch?v=L1xYKeCOIu4",
+      "guest": "강민경, 곽범, 미미미누, 빠니보틀, 엄지윤, 카더가든, 효연, 침착맨, 나영석",
+      "feature": "대형 유튜버들이 모여 2026년 유튜브 트렌드 토론",
+      "ad_type": "없음",
+      "ad_brand": "",
       "ad_industry": "브랜드/소비재",
-      "description": "대한민국 최고의 유튜버들이 한 자리에 모였다! \n웃음과 재미로 하나 되는 신나는 두뇌 운동회 \n유튜버 골든벨🔔\n\n📍[목] 밤 10:50 tvN 십오야 골든벨\n📍[금] 오후 6시 유튜브 채널십오야 풀버전 공개!\n\n#유튜버골든벨 #YoutuberGoldenbell\ntvN에선 #십오야골든벨 #15yaGoldenbell\n#채널십오야 #십오야 #유튜버 #유료광고포함"
+      "description": "2026 제1회 유튜브 심포지엄\n왜 유익한건데…\n\n2026년 유튜브 트렌드와 방향성 그리고… \n사랑의 콜라보 스튜디오..💗 다음주에 계속••\n\n#제1회유튜브심포지엄 #유튜브심포지엄\n#강민경 #곽범 #미미미누 #빠니보틀 #엄지윤 #카더가든 #효연 그리고 #침착맨 #나영석"
     }
   ],
   "week1Tracking": {
@@ -1229,7 +1229,7 @@
         "initial_text": "조회수 2.8만회"
       }
     ],
-    "totalTracked": 108
+    "totalTracked": 112
   },
   "advertisers": [
     {
@@ -1259,6 +1259,20 @@
       "date": "2026.12.21",
       "video": "꿈꾸던 인턴",
       "url": "https://www.youtube.com/watch?v=7cLanQralrs"
+    },
+    {
+      "key": "정육왕 MeatCreator::청주 삼미원",
+      "program": "정육왕 MeatCreator",
+      "channel_url": "https://www.youtube.com/@meatcreator",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "청주 삼미원",
+      "industry": "플랫폼/IT",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.21",
+      "video": "청주에서 여기보다 잘하는 짝갈비집 있나요..? 정육왕 픽 청주 1등 미친원육!!",
+      "url": "https://www.youtube.com/watch?v=d1aHsEQjW7o"
     },
     {
       "key": "떡볶퀸 Tteokbokqueen::KB",
@@ -2059,14 +2073,14 @@
   "market": [
     {
       "name": "KOSPI",
-      "value": "5,150.48",
-      "change": "+1.70%",
+      "value": "5,290.34",
+      "change": "+3.10%",
       "dir": "up"
     },
     {
       "name": "KOSDAQ",
-      "value": "746.92",
-      "change": "+5.52%",
+      "value": "759.19",
+      "change": "+3.41%",
       "dir": "up"
     },
     {
@@ -2083,14 +2097,14 @@
     },
     {
       "name": "원/달러",
-      "value": "1,344.4원",
-      "change": "+1.59%",
+      "value": "1,333.9원",
+      "change": "+0.81%",
       "dir": "up"
     },
     {
       "name": "원/100엔",
-      "value": "828.5원",
-      "change": "+1.06%",
+      "value": "822.2원",
+      "change": "+0.52%",
       "dir": "up"
     }
   ]
