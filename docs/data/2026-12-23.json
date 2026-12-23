@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "weekday": "수",
   "dateLabel": "2026.12.23 (수) · 07:00 업데이트",
-  "generatedAt": "2026-12-23 13:24:55",
+  "generatedAt": "2026-12-23 13:26:52",
   "addedAdsToday": 1,
   "signals": [
     {
@@ -2089,61 +2089,6 @@
   ],
   "govBids": [
     {
-      "dday": "D-12",
-      "deadline": "2027.01.04",
-      "agency": "나라장터 (여수광양항만공사)",
-      "budget": "117.7억 원",
-      "budget_krw": 11774950000,
-      "tier": "1억+",
-      "title": "항만자동화 테스트베드 AI 통합운영시스템(TOS) 구축 및 최적화 용역",
-      "keywords": "AI",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916229&bidPbancOrd=000"
-    },
-    {
-      "dday": "마감",
-      "deadline": "2026.12.21",
-      "agency": "나라장터 (한전KDN(주))",
-      "budget": "13.9억 원",
-      "budget_krw": 1392061387,
-      "tier": "1억+",
-      "title": "[수의시담] 2027년 ExaData Appliance 유지보수",
-      "keywords": "PPL",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913716&bidPbancOrd=000"
-    },
-    {
-      "dday": "진행중",
-      "deadline": "공고 참조",
-      "agency": "나라장터 (배재대학교)",
-      "budget": "7.5억 원",
-      "budget_krw": 750000000,
-      "tier": "1억+",
-      "title": "[긴급] 배재대학교 AI 학사행정시스템 고도화 2차 사업",
-      "keywords": "AI",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914379&bidPbancOrd=000"
-    },
-    {
-      "dday": "마감",
-      "deadline": "2026.12.21",
-      "agency": "나라장터 (서울특별시 서울아리수본부)",
-      "budget": "7.4억 원",
-      "budget_krw": 736400000,
-      "tier": "1억+",
-      "title": "2027~2028년 AI 민원상담시스템 유지관리 용역",
-      "keywords": "AI",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915155&bidPbancOrd=000"
-    },
-    {
-      "dday": "D-6",
-      "deadline": "2026.12.29",
-      "agency": "나라장터 (충청남도 천안시)",
-      "budget": "6.2억 원",
-      "budget_krw": 625000000,
-      "tier": "1억+",
-      "title": "천안시 AI기반 화재대응 솔루션 개발 용역",
-      "keywords": "AI",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914758&bidPbancOrd=000"
-    },
-    {
       "dday": "D-16",
       "deadline": "2027.01.08",
       "agency": "나라장터 (기획예산처)",
@@ -2153,39 +2098,6 @@
       "title": "2027년 기획예산처 뉴미디어 콘텐츠 기획·제작 및 채널 운영",
       "keywords": "미디어 · 뉴미디어 · 콘텐츠",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914918&bidPbancOrd=000"
-    },
-    {
-      "dday": "D-13",
-      "deadline": "2027.01.05",
-      "agency": "나라장터 (한국콘텐츠진흥원)",
-      "budget": "5.4억 원",
-      "budget_krw": 537683000,
-      "tier": "1억+",
-      "title": "[재공고]2027년 콘텐츠 민원상담 창구 운영 위탁용역",
-      "keywords": "콘텐츠",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919445&bidPbancOrd=000"
-    },
-    {
-      "dday": "D-5",
-      "deadline": "2026.12.28",
-      "agency": "나라장터 (충북대학교)",
-      "budget": "4.0억 원",
-      "budget_krw": 400000000,
-      "tier": "1억+",
-      "title": "AI기반 개인 맞춤형 학습지원시스템 고도화 및 학습분석기반 구축 사업",
-      "keywords": "AI",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909277&bidPbancOrd=001"
-    },
-    {
-      "dday": "D-1",
-      "deadline": "2026.12.24",
-      "agency": "나라장터 (한국해양과학기술원 부설 선박해양플랜트연구소)",
-      "budget": "3.3억 원",
-      "budget_krw": 332818000,
-      "tier": "1억+",
-      "title": "AI기반 수중물체 탐지체계 개발을 위한 수중타겟 실해역 설치 및 측면주사소나를 이용한 학습용 수중음향 데이터 취득 용역",
-      "keywords": "AI",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917206&bidPbancOrd=000"
     },
     {
       "dday": "D-12",
@@ -2199,28 +2111,6 @@
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917586&bidPbancOrd=000"
     },
     {
-      "dday": "진행중",
-      "deadline": "공고 참조",
-      "agency": "나라장터 (사단법인 대한축구협회)",
-      "budget": "3.2억 원",
-      "budget_krw": 316000000,
-      "tier": "1억+",
-      "title": "KFA 홍보 콘텐츠 운영 사업자 선정 입찰",
-      "keywords": "콘텐츠 · 홍보",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917287&bidPbancOrd=000"
-    },
-    {
-      "dday": "D-13",
-      "deadline": "2027.01.05",
-      "agency": "나라장터 (한국해외인프라도시개발지원공사)",
-      "budget": "2.9억 원",
-      "budget_krw": 291000000,
-      "tier": "1억+",
-      "title": "26/27년 EIPP 필리핀 국가 AI 데이터센터로의 전환·활용을 위한 기본계획 수립",
-      "keywords": "AI · IP",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918786&bidPbancOrd=000"
-    },
-    {
       "dday": "D-13",
       "deadline": "2027.01.05",
       "agency": "나라장터 (한국에너지정보문화재단)",
@@ -2230,28 +2120,6 @@
       "title": "2027년 한국에너지정보문화재단 유튜브·인스타그램 제작 및 운영 용역",
       "keywords": "유튜브 · 문화",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916179&bidPbancOrd=000"
-    },
-    {
-      "dday": "D-14",
-      "deadline": "2027.01.06",
-      "agency": "나라장터 (국립금오공과대학교산학협력단)",
-      "budget": "2.5억 원",
-      "budget_krw": 247172000,
-      "tier": "1억+",
-      "title": "방산AI부트캠프 사업단 미국 실리콘밸리 해외연수",
-      "keywords": "AI",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916196&bidPbancOrd=000"
-    },
-    {
-      "dday": "D-1",
-      "deadline": "2026.12.24",
-      "agency": "나라장터 (한국과학창의재단)",
-      "budget": "2.4억 원",
-      "budget_krw": 240000000,
-      "tier": "1억+",
-      "title": "2026년 AI·융합교육 성과확산 행사 기획 및 운영 용역",
-      "keywords": "AI",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01898934&bidPbancOrd=000"
     },
     {
       "dday": "D-13",
@@ -2265,15 +2133,15 @@
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919158&bidPbancOrd=000"
     },
     {
-      "dday": "마감",
-      "deadline": "2026.12.22",
+      "dday": "D-13",
+      "deadline": "2027.01.05",
       "agency": "나라장터 (충청남도 보령시)",
       "budget": "2.0억 원",
       "budget_krw": 202013000,
       "tier": "1억+",
       "title": "2027년 보령시 SNS  동영상 콘텐츠 제작",
       "keywords": "동영상 · 콘텐츠 제작 · SNS",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896007&bidPbancOrd=001"
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919067&bidPbancOrd=000"
     },
     {
       "dday": "D-13",
@@ -2298,15 +2166,147 @@
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914202&bidPbancOrd=000"
     },
     {
-      "dday": "D-14",
-      "deadline": "2027.01.06",
-      "agency": "나라장터 (한국해양대학교 산학협력단)",
-      "budget": "1.5억 원",
-      "budget_krw": 146412000,
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (주식회사 케이티스포츠)",
+      "budget": "1.3억 원",
+      "budget_krw": 132000000,
       "tier": "1억+",
-      "title": "2026학년도 국립한국해양대학교 앵커사업 비교과 교육체계 컨설팅 및 콘텐츠 개발 용역",
-      "keywords": "콘텐츠",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917772&bidPbancOrd=000"
+      "title": "2027시즌 kt wiz 홈경기 마케팅영상(전광판) 제작 용역",
+      "keywords": "영상 · 마케팅",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920184&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-0",
+      "deadline": "2026.12.23",
+      "agency": "나라장터 (국제방송교류재단)",
+      "budget": "1.2억 원",
+      "budget_krw": 123624000,
+      "tier": "1억+",
+      "title": "2027년 아리랑국제방송 방송스튜디오 세트 운영 관리 용역",
+      "keywords": "방송",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914734&bidPbancOrd=000"
+    },
+    {
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (재단법인 화성에프씨)",
+      "budget": "1.1억 원",
+      "budget_krw": 114999999,
+      "tier": "1억+",
+      "title": "2027 화성FC 뉴미디어 콘텐츠 제작 용역",
+      "keywords": "콘텐츠 제작 · 미디어 · 뉴미디어",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917751&bidPbancOrd=000"
+    },
+    {
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (재단법인 안양시민프로축구단)",
+      "budget": "1.0억 원",
+      "budget_krw": 104500000,
+      "tier": "1억+",
+      "title": "2027년 FC안양 유튜브 영상 제작 용역",
+      "keywords": "영상 제작 · 유튜브 · 영상",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919960&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-5",
+      "deadline": "2026.12.28",
+      "agency": "나라장터 (가톨릭대학교 산학협력단)",
+      "budget": "1.0억 원",
+      "budget_krw": 100000000,
+      "tier": "1억+",
+      "title": "스타트업 연계 AI 마케팅 컨설팅 프로젝트 운영 용역",
+      "keywords": "AI · 마케팅",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910577&bidPbancOrd=001"
+    },
+    {
+      "dday": "D-6",
+      "deadline": "2026.12.29",
+      "agency": "나라장터 (재단법인 대구전통시장진흥재단)",
+      "budget": "8,000만 원",
+      "budget_krw": 80000000,
+      "tier": "전략추천",
+      "title": "글로벌 크리에이터 연계 교동 글로컬상권 홍보영상 제작(긴급)",
+      "keywords": "영상 제작 · 홍보영상 · 크리에이터",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01911551&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-6",
+      "deadline": "2026.12.29",
+      "agency": "나라장터 (인천광역시 연수구)",
+      "budget": "8,000만 원",
+      "budget_krw": 80000000,
+      "tier": "전략추천",
+      "title": "2027년 구정 영상 콘텐츠 제작",
+      "keywords": "콘텐츠 제작 · 콘텐츠 · 영상",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913338&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.04",
+      "agency": "나라장터 (연암대학교 산학협력단)",
+      "budget": "8,000만 원",
+      "budget_krw": 80000000,
+      "tier": "전략추천",
+      "title": "연암대학교 충청남도 지역성장 인재양성체계(앵커) 사업 충남형 공유대학 온라인 교육 콘텐츠 제작업체 선정",
+      "keywords": "콘텐츠 제작 · 콘텐츠",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918838&bidPbancOrd=000"
+    },
+    {
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (한서대학교 산학협력단)",
+      "budget": "6,000만 원",
+      "budget_krw": 60000000,
+      "tier": "전략추천",
+      "title": "한서대학교 특성화지방대학(글로컬대학) AI 활용 마케팅 콘텐츠 제작 및 기업성장 지원 용역",
+      "keywords": "콘텐츠 제작 · AI · 콘텐츠",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910859&bidPbancOrd=000"
+    },
+    {
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (경민대학 산학협력단)",
+      "budget": "5,999만 원",
+      "budget_krw": 59999999,
+      "tier": "전략추천",
+      "title": "2026 AID전환중점 지원사업 몰입형 학습을 위한 AR/VR 콘텐츠 제작",
+      "keywords": "콘텐츠 제작 · AI · 콘텐츠",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921315&bidPbancOrd=000"
+    },
+    {
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (재단법인스마트팜연구개발사업단)",
+      "budget": "5,000만 원",
+      "budget_krw": 50000000,
+      "tier": "전략추천",
+      "title": "2027년 (재)스마트팜연구개발사업단 홍보물(매거진 및 SNS 콘텐츠) 제작 용역",
+      "keywords": "SNS · 콘텐츠 · 홍보",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913608&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-7",
+      "deadline": "2026.12.30",
+      "agency": "나라장터 (전북특별자치도 정읍시)",
+      "budget": "4,439만 원",
+      "budget_krw": 44392000,
+      "tier": "전략추천",
+      "title": "2027년 정읍시 블로그 및 SNS 콘텐츠 제작 및 운영 용역 수의계약 안내공고",
+      "keywords": "콘텐츠 제작 · SNS · 콘텐츠",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921445&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-8",
+      "deadline": "2026.12.31",
+      "agency": "나라장터 ((주)아이엠티브이)",
+      "budget": "4,400만 원",
+      "budget_krw": 44000000,
+      "tier": "전략추천",
+      "title": "2026년 OTT특화 콘텐츠 제작지원(IP확보형) 녹음 용역",
+      "keywords": "콘텐츠 제작 · OTT · 콘텐츠",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915709&bidPbancOrd=000"
     }
   ],
   "market": [

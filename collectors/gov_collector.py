@@ -61,7 +61,10 @@ def _parse_budget_krw(text: str) -> tuple[int, str]:
 
 EXCLUDE_BID_WORDS = (
     "의료영상", "영상판독", "원격판독", "방사선", "CCTV", "폐쇄회로", "영상감시",
-    "영상보안", "영상정보처리기기", "관제", "신호등", "하수도", "상수도", "청소", "경비", "급식", "폐기물"
+    "영상보안", "영상정보처리기기", "관제", "신호등", "하수도", "상수도", "청소", "경비", "급식", "폐기물",
+    "유지보수", "유지관리", "학사행정", "화재대응", "항만", "ExaData", "Appliance",
+    "민원상담시스템", "학습지원시스템", "통합운영시스템", "정보시스템", "전산", "네트워크",
+    "서버", "GIS", "ERP", "민원상담 창구", "평가운영", "포탈 유지", "오픈소스"
 )
 
 
@@ -95,7 +98,10 @@ def _fetch_g2b_api(api_key: str) -> list[dict[str, Any]]:
     start_dt = (now - timedelta(days=5)).strftime("%Y%m%d0000")
     end_dt = now.strftime("%Y%m%d%H%M")
 
-    search_keywords = ["영상제작", "영상", "홍보영상", "콘텐츠", "유튜브", "드라마", "AI", "PPL", "협찬", "마케팅"]
+    search_keywords = [
+        "영상제작", "홍보영상", "영상 콘텐츠", "AI 영상", "영상",
+        "콘텐츠 제작", "유튜브", "뉴미디어", "SNS", "드라마", "PPL", "협찬", "방송", "마케팅"
+    ]
     search_url = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService02/getBidPblancListInfoServcPPSSrch02"
 
     def _parse_g2b_items(items: list[dict[str, Any]]) -> None:
@@ -121,7 +127,9 @@ def _fetch_g2b_api(api_key: str) -> list[dict[str, Any]]:
             try:
                 cdt = datetime.strptime(close_raw, "%Y-%m-%d")
                 diff = (cdt.date() - now.date()).days
-                dday = f"D-{diff}" if diff >= 0 else "마감"
+                if diff < 0:
+                    continue  # 이미 마감된 공고는 제외
+                dday = f"D-{diff}"
             except Exception:
                 pass
 
