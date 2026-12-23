@@ -2,36 +2,36 @@
   "date": "2026-12-23",
   "weekday": "수",
   "dateLabel": "2026.12.23 (수) · 07:00 업데이트",
-  "generatedAt": "2026-12-23 11:11:29",
-  "addedAdsToday": 5,
+  "generatedAt": "2026-12-23 12:31:50",
+  "addedAdsToday": 1,
   "signals": [
     {
       "badge": "드라마",
       "color": "var(--purple)",
       "href": "#article-1",
-      "title": "지상파부터 OTT까지 '2026 에이판 스타 어워즈' 개최",
-      "desc": "지상파와 OTT를 아우르는 '2026 에이판 스타 어워즈'가 개최된다."
+      "title": "지상파부터 OTT까지…'2026 에이판 스타 어워즈' 개최",
+      "desc": "지상파와 OTT를 아우르는 '2026 에이판 스타 어워즈'가 개최되어 다양한 플랫폼의 스타들을 함께 조명한다."
     },
     {
       "badge": "AI",
       "color": "var(--blue)",
       "href": "#article-5",
       "title": "'반도체·로봇부터 일하는 AI까지'…2027년 주목할 AI 트렌드 5가지",
-      "desc": "반도체, 로봇, 근로 AI 등 2027년 주목할 AI 분야 5가지가 제시됐다."
+      "desc": "2027년 반도체·로봇·업무 자동화 등 주목할 AI 트렌드 5가지를 제시한다."
     },
     {
       "badge": "YT",
       "color": "var(--rose)",
       "href": "#article-9",
-      "title": "쇼츠 2000만뷰 시대…유튜브 수익화 문턱 두 배로",
-      "desc": "유튜브가 쇼츠 수익화 조건을 상향 조정. 쇼츠 시장 성장으로 콘텐츠 크리에이터의 수익 창출 기준이 높아지고 있음."
+      "title": "유튜브로 먹고 살기 더 힘들어진다",
+      "desc": "유튜브 수익화 정책 강화로 창작자들의 수익 창출이 더욱 어려워지고 있다."
     },
     {
       "badge": "서울랜드",
       "color": "var(--amber)",
       "href": "#article-13",
       "title": "온 가족이 함께 즐기는 특별한 겨울…서울랜드",
-      "desc": "서울랜드가 겨울 시즌 가족 단위 이용객 유입에 주력. 계절 맞춤 프로그램으로 방문객 경험 강화."
+      "desc": "서울랜드가 가족 단위 방문객을 위한 특별한 겨울 프로그램을 운영 중이다."
     }
   ],
   "dramaMetrics": {
@@ -411,7 +411,7 @@
     ],
     "yesterdayBroadcast": {
       "broadcastLabel": "2026.12.22 (화) 방송분",
-      "updatedAt": "09:51",
+      "updatedAt": "12:30",
       "dramas": [
         {
           "title": "엄마가미쳤어요",
@@ -579,27 +579,27 @@
       "buzzNotis": [
         {
           "tag": "화제성 TOP",
+          "title": "박보검, '보검 매직컬2'로 출연자 화제성 1위⋯한지민 2위",
+          "source": "조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkSWJlei11NWVnMDdLUjNMRHBEWVdud3FKVE9iY3RQLWpYYWRGWWVkY2ZXTEZzUkFJRWM0NDN0bTBoUUNrX1ZlbVY1MGxJeVU?oc=5"
+        },
+        {
+          "tag": "화제 프로그램",
+          "title": "‘굿파트너2’ 장나라의 더 세진 이혼쇼…2막 관전 포인트3",
+          "source": "스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ndDVHNGlDSzBfM04zZzZnTkowUktfOVFNVUFHanVzbmtNWUdsRWlPNFJqaU9OaGM2aFE1VFBMOGNkeHVZYTlwM2lXTGRDc2tna1ItbzB2Rkt6bVQ2Q0HSAWNBVV95cUxOelZ5dDJuVGF5VURqX0p1UUNQdF9rVU10XzJHTVlpVnpuWExBS3NjcnZLalNUYnJaWi1fbkk0Zklia3c4TEZvR1NWdVNBMm03eXE4VjZpbmk0UFNhWmxMN0E2VFU?oc=5"
+        },
+        {
+          "tag": "화제성 TOP",
           "title": "적수 없는 화제성 1위… '굿파트너2', 후반부 놓치면 아쉬운 관전 포인트 3",
           "source": "m.ctnews.kr",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02SEttMVZtcmVTYlZlUFI1YnMwNE9FTWc3Y3FReURTc3hJVG5rNVg1eWtlMV9iUUtaRVBLS240YkIyc0JrRXNKMkxRR0NDNm5j?oc=5"
         },
         {
-          "tag": "화제성 TOP",
-          "title": "'신인감독 김연경2' 2054 시청률·화제성.. 11주 연속 '일요일 예능 1위'",
-          "source": "브레이크뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYTlQ1by1UZnZyR1F1ZWFXX3h1WUNsa0JfSWdTLTZGdmF4WDZRUXB2d3hTWHVwMTF6OVRmd0ZlOFpqWVBmdndCcA?oc=5"
-        },
-        {
-          "tag": "화제 프로그램",
-          "title": "[MBC연예대상③] 웃음만큼은 최강…'놀면 뭐하니?' 유재석·허경환, 베스트 커플상 정조준",
-          "source": "iMBC 연예",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10blFqSVBmSTZsNnFxSUFta1RyOXZOTVdzSXkxMGdtWVhOenlBWXNrbWNoZFhXc0JOLUZiT21PYWROTW9WYnp5azJBYzdMdW53bUt2TA?oc=5"
-        },
-        {
           "tag": "최고 시청률",
-          "title": "‘참교육’·이준영 펀덱스어워드 대상…올해 최고 콘텐츠, 데이터로 선정",
-          "source": "미디어오늘",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YYUZTcXFwMF9TaU13a0Fqc3M1Z0FlZUE0VHB3S1NBN3JfSWV1VkZPa0xxYlpNekZHa2Z1aFloUm93Z0xMSUFvbkhVZmpDWUU5LWY1dUc0NVljeVdHNGdJX2kwS3o1elF6OS1tSGlZLTY?oc=5"
+          "title": "화제성 1위·최고 17.9% 폭발…'굿파트너2', 후반부 관전 포인트 셋",
+          "source": "SBS연예뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBib2JNczMtQXUwcDgzR1JvclhvdlVRbGJ6OW9TWGtvNUQ1QU1wd0VWTTlydEo1T1N4VlFGc0xQQlZFcDRhRXJZOG9JbEg0WmpyRElzQVRBZ0stUms4dE1hZjJvM09nVFJPb3pzUVZn0gFsQVVfeXFMUGxnTXVXTW5XdTZKNEJmYjcwU0JCSUZhbmZ5NVJSdmxMcnQ2emNuLWVvSlJybGI3ZmdLay1UUmJLX1FnTDZFUzBZNEoyTjBtU0I0X3NseXhlLXBETUhobVNiUWZxaU1lYWJyVUZB?oc=5"
         }
       ]
     }
@@ -613,11 +613,11 @@
       "source": "iMBC 연예",
       "trusted": true,
       "date": "2026.12.22",
-      "title": "지상파부터 OTT까지 '2026 에이판 스타 어워즈' 개최",
+      "title": "지상파부터 OTT까지…'2026 에이판 스타 어워즈' 개최",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83dU9jVERrdGNFcVhGRFNoYjNvTlZCSVRSVFgzVzFseC1wVTZ1d2pHWHlGVnFmTUloNng0M1dzOUtTeEhpSG9qNUVsdmJVTl9zQzA3OQ?oc=5",
       "raw_summary": "지상파부터 OTT까지…'2026 에이판 스타 어워즈' 개최 iMBC 연예",
       "id": 1,
-      "summary": "지상파와 OTT를 아우르는 '2026 에이판 스타 어워즈'가 개최된다."
+      "summary": "지상파와 OTT를 아우르는 '2026 에이판 스타 어워즈'가 개최되어 다양한 플랫폼의 스타들을 함께 조명한다."
     },
     {
       "group": "drama",
@@ -627,25 +627,11 @@
       "source": "스포츠동아",
       "trusted": true,
       "date": "2026.12.22",
-      "title": "'2026 에이판 스타 어워즈' 23일 개최…영예의 대상 주인공은",
+      "title": "'2026 에이판 스타 어워즈' 오늘(23일) 개최…영예의 대상 주인공은",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CZzczYnlhNkItWjMwdkhrelUxTGh4WjRVOVU3eHNuQVh2MkotZDV3TXctdlFka1dzMWtGcmRDdkxrUVNpWWxWSTJ2cVlMZEJTVkFyajZIb2RmSmc2RzhPZk1BRDN2OHZ0ZjdFa3Zn?oc=5",
       "raw_summary": "‘2026 에이판 스타 어워즈’ 오늘(23일) 개최…영예의 대상 주인공은 스포츠동아",
       "id": 2,
-      "summary": "'2026 에이판 스타 어워즈'가 23일 개최되어 대상 수상자를 결정한다."
-    },
-    {
-      "group": "drama",
-      "cat": "드라마",
-      "media": "언론기사",
-      "must_include": false,
-      "source": "디지털데일리",
-      "trusted": true,
-      "date": "2026.12.22",
-      "title": "K콘텐츠 유통 넘어 공동제작·투자로…일본 기업 5곳에 한류공로상",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54UlZwc2hOQnpZQXg1bXRpdG5GYTE1dG9Fa1RselZzcDBrN01Zekw5SVhvZWRQRGxIX3pKYVRrQ2REZUwwRENRSGpjelo0VTZLekdMb2I1NDBoSnRGWFBJQ3RWNzI?oc=5",
-      "raw_summary": "K콘텐츠 유통 넘어 공동제작·투자로…日 기업 5곳에 한류공로상 디지털데일리",
-      "id": 3,
-      "summary": "K콘텐츠 공동제작과 투자로 기여한 일본 기업 5곳이 한류공로상을 받는다."
+      "summary": "'2026 에이판 스타 어워즈'가 23일 개최되어 올해의 영예로운 대상 수상자를 결정한다."
     },
     {
       "group": "drama",
@@ -658,8 +644,22 @@
       "title": "스튜디오쏠쏠, 차입 없이 168억 드라마 제작…본업 수익성 개선",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkSUM1VkRFb3o3emhMb21YbmJ3WU5FeEZTczNWc0tCcjdmbXdrV204bzNRM1I2MXd3VTRzUkpFVTBzZFlTYXhEdGtVSk41WWc?oc=5",
       "raw_summary": "스튜디오쏠쏠, 차입 없이 168억 드라마 제작…본업 수익성 개선 딜사이트",
+      "id": 3,
+      "summary": "스튜디오쏠쏠이 차입금 없이 168억원 규모의 드라마를 제작하며 드라마 제작 사업의 수익성을 개선했다."
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "창업일보",
+      "trusted": false,
+      "date": "2026.12.22",
+      "title": "한국인이 좋아하는 방송 1위 '사랑이 온다'…올해 11번 중 8번 지상파 드라마 정상",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aRGlyMGxHUUZhV3hLSG9vbkdrUjR6UUdSN2RmaFhjYXgtUGFGTkZhTTR1NEFTTXlsSGdwNlN3MDUzb1hQdmlSU2R2U25KR3dSQ3NIWjMyNUVmWVozTTljSjYzYy1RQU5U?oc=5",
+      "raw_summary": "한국인이 좋아하는 방송 1위 ‘사랑이 온다’…올해 11번 중 8번 지상파 드라마 정상 창업일보",
       "id": 4,
-      "summary": "스튜디오쏠쏠이 차입 없이 168억 규모 드라마를 제작하며 수익성을 개선한다."
+      "summary": "'사랑이 온다'가 한국인 최고 인기 방송으로 올해 11회 중 8회 지상파 드라마 1위를 차지했다."
     },
     {
       "group": "ai",
@@ -673,7 +673,7 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVmh0dlE0NGMwQnhlYUZXejBtTzczMWpJWGpmeE1LSTFldW9YQW9FSml2bjAtcTJYMW1SdzBtQWRIcEJaby1ZSVFBVXBwc3FST0dJRFFB?oc=5",
       "raw_summary": "‘반도체·로봇부터 일하는 AI까지’…2027년 주목할 AI 트렌드 5가지 [트랜D] 중앙일보",
       "id": 5,
-      "summary": "반도체, 로봇, 근로 AI 등 2027년 주목할 AI 분야 5가지가 제시됐다."
+      "summary": "2027년 반도체·로봇·업무 자동화 등 주목할 AI 트렌드 5가지를 제시한다."
     },
     {
       "group": "ai",
@@ -687,35 +687,35 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VVk3eGxaSERWbHhEOS1Ld0k1dVdxejNIR3hVSmNsd29xeTNlTW5nOHlaMkc2UllubzZSdTNxOXNydDBIZ2dReks0c3lSUQ?oc=5",
       "raw_summary": "디에스티인터내셔날, 에임인텔리전스와 손잡고 AI 보안 시장 공략 전자신문",
       "id": 6,
-      "summary": "디에스티인터내셔날이 에임인텔리전스와 협력해 AI 보안 시장 진출을 추진한다."
+      "summary": "디에스티인터내셔날이 에임인텔리전스와 협력하여 AI 보안 시장 진출을 추진한다."
     },
     {
       "group": "ai",
       "cat": "AI",
       "media": "언론기사",
       "must_include": false,
-      "source": "파이낸셜뉴스",
-      "trusted": false,
-      "date": "2026.12.21",
-      "title": "\"몇시간 찍은 영상도 1분이면 뚝딱 편집\"…AWS, AI 영상편집 지원",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56bVhfZUNFeFFqWDdwUjlyMEp0ZUEyTm5jYzRRcVk0NHlwWk81dXNfQjJPRUVtemVKOVE0ei10Wk9zWUxKenpPMHRRZ1ZCOTQ2UGxjMW5OSmVwUQ?oc=5",
-      "raw_summary": "\"몇시간 찍은 영상도 1분이면 뚝딱 편집\"…AWS, AI 영상편집 지원 파이낸셜뉴스",
-      "id": 7,
-      "summary": "AWS가 장시간 영상을 1분 내에 편집하는 AI 영상편집 기능을 지원한다."
-    },
-    {
-      "group": "ai",
-      "cat": "AI",
-      "media": "언론기사",
-      "must_include": false,
-      "source": "인공지능신문",
+      "source": "베이비뉴스",
       "trusted": false,
       "date": "2026.12.22",
-      "title": "소비자 57% 'AI 개인정보 접근 통제 미흡하면 거래 중단'",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RYmFvbkE3eDJWWHc4Y0RkaWJoLXZJVkgxMndXVXBseksxc1ZWY2RucTFVRnd4d3FxMGVmQ2hlZXBLZUN3MFdoV0F6SDdpNHdiZjJUZG5TeGdUVGtLR2ktYWZpZXpGNUU?oc=5",
-      "raw_summary": "소비자 57% “AI 개인정보 접근 통제 미흡하면 거래 중단”…AI 에이전트 보안, 기업 신뢰 좌우 인공지능신문",
+      "title": "EBS '다큐프라임-AI 사피엔스', 초지능 시대의 가능성과 위협 조명하며 5부작 마무리",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TZFVXQjdyZE5tTFBnMEp1OVlJZ2lIM200RHB2WmhNWTRfU01zanQ3MlM5S3h2N1VpSmFlQWtYbGt2R3c2ekVFVWZCZUEzZ05uQUxzLTU5d0RyVnpmQnZiTTFMdE5EdmpIVTNGNw?oc=5",
+      "raw_summary": "[A I트렌드] EBS '다큐프라임-AI 사피엔스', 초지능 시대의 가능성과 위협 조명하며 5부작 마무리 外 베이비뉴스",
+      "id": 7,
+      "summary": "EBS '다큐프라임-AI 사피엔스'가 초지능 시대의 가능성과 위험을 다루며 5부작을 완결한다."
+    },
+    {
+      "group": "ai",
+      "cat": "AI",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "데이터넷",
+      "trusted": false,
+      "date": "2026.12.22",
+      "title": "제논, AI 에이전트 시장 본격 진출 ··· 30일 베타 오픈",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UWmZuZEJPRTV6RGFQdGZtdE5CVjE0ZENubjNWN0J3VzQ1dzdyeHhkQkl6Z3VSdTY1b0NSSF9vWXpMWGVFNFlQRy0yNWNMN2NMdU5xZ3F1TUprT2Z0eDhVVkp4TzhrZVpWdDkzRw?oc=5",
+      "raw_summary": "제논, AI 에이전트 시장 본격 진출 ··· 30일 베타 오픈 데이터넷",
       "id": 8,
-      "summary": "소비자의 57%가 AI 에이전트의 개인정보 접근 통제가 미흡할 경우 거래를 중단하겠다고 응답. AI 보안이 기업 신뢰도를 좌우하는 핵심 요소로 부상."
+      "summary": "제논이 30일 AI 에이전트 베타를 오픈하며 AI 에이전트 시장에 본격 진출한다."
     },
     {
       "group": "youtube",
@@ -725,11 +725,11 @@
       "source": "디지털데일리",
       "trusted": true,
       "date": "2026.12.22",
-      "title": "쇼츠 2000만뷰 시대…유튜브 수익화 문턱 두 배로",
+      "title": "유튜브로 먹고 살기 더 힘들어진다",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oNTcwQkRPRGkzSWRQQ2s1QzZZdGt2Mld4UFdkMFFXWHZzV2theW1HOVpJVW1CbGREeDJvOW01WjJpOEE1YjRseWpUb2tOTzhfZGhmYTNRLUh0TVQ1czY5am9JMTk?oc=5",
-      "raw_summary": "쇼츠 2000만뷰 시대…유튜브 수익화 문턱 두 배로 [IT클로즈업] 디지털데일리",
+      "raw_summary": "유튜브로 먹고 살기 더 힘들어진다 [IT클로즈업] 디지털데일리",
       "id": 9,
-      "summary": "유튜브가 쇼츠 수익화 조건을 상향 조정. 쇼츠 시장 성장으로 콘텐츠 크리에이터의 수익 창출 기준이 높아지고 있음."
+      "summary": "유튜브 수익화 정책 강화로 창작자들의 수익 창출이 더욱 어려워지고 있다."
     },
     {
       "group": "youtube",
@@ -739,11 +739,11 @@
       "source": "매일경제",
       "trusted": true,
       "date": "2026.12.22",
-      "title": "내년 유튜브에서 달라지는 6가지, '쇼츠로 돈 벌기 힘들어져'",
+      "title": "내년 유튜브에서 달라지는 6가지, 쇼츠 수익화 축소",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTa2h4Z0hHYlNaTFEwMms0ZTVPRzh5TmFEZVNEdDhmUElMX1FJOS1oN1ZQLW80S3hsd0djczRRbTVoUk14X2J4dTF1enlrUQ?oc=5",
       "raw_summary": "“쇼츠로 돈 벌기 힘들어져요”…내년 유튜브서 달라지는 6가지 [더인플루언서] 매일경제",
       "id": 10,
-      "summary": "2025년 유튜브 쇼츠 수익화 조건이 강화되며 크리에이터들의 수익 창출이 어려워질 전망. 플랫폼의 주요 정책 변화 예고."
+      "summary": "내년 유튜브는 쇼츠 수익 창출 조건을 강화하며 창작자들의 수익성 감소가 예상된다."
     },
     {
       "group": "youtube",
@@ -753,11 +753,11 @@
       "source": "한국경제",
       "trusted": true,
       "date": "2026.12.22",
-      "title": "'야근하다가 춤도 춰봤다'…2030여성 열광한 아이돌의 비밀",
+      "title": "야근하다가 춤도 춰봤다…2030女 열광한 아이돌의 비밀",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ndjd6OGNoN2ZQbmEtU25YQThKVUlnSy1kUDVMcWo1Sk14dTNqem44UlZSUkFkNnNKdzBJT2VMWGF3eWZfR1IxcS1feEpNTVZxQlVZOHZ6ZVB4Zw?oc=5",
       "raw_summary": "\"야근하다가 춤도 춰봤다\"…2030女 열광한 아이돌의 비밀 [박수빈의 요즘것들] 한국경제",
       "id": 11,
-      "summary": "일상적이고 친근한 콘텐츠로 2030대 여성층을 사로잡은 아이돌의 성공 사례 분석. 감정 공감 기반의 소통 전략이 주목."
+      "summary": "일상의 순간을 담은 아이돌 콘텐츠가 2030 여성들의 열광적인 반응을 얻고 있다."
     },
     {
       "group": "youtube",
@@ -771,7 +771,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aeDhNTmlHS05wcXQ3NUJGRUFzanF4ZFJScGs2Zmo1VmY2RUMyM2g1S08xa2otUGo1Ymx6V2g5WjlURjZudzkxZEpCSXU4eWlIa3RxVmZMU1AtYzlPYXdvYlhhb2I?oc=5",
       "raw_summary": "짧은대본, 유튜브 쇼츠로 연극 콘텐츠 공개…온라인 관객 접점 확대 서울경제TV",
       "id": 12,
-      "summary": "연극계가 유튜브 쇼츠를 활용해 온라인 관객층 확보. 짧은 형식 영상으로 전통 공연예술의 접근성을 높이는 추세."
+      "summary": "연극 업계가 유튜브 쇼츠를 통해 짧은 형식의 콘텐츠로 온라인 관객층을 확보하고 있다."
     },
     {
       "group": "etc",
@@ -785,7 +785,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZSXhnZ1ZONWdqaGgzOW9lVGVMTGJIVDhlZUQxNWR6M0tjRDEyTE9qUzltbktQc0ZiY0UwaE1IclR6aUtDRlNnd1V6RVVsZVFtQTVIdUFxOVNDZFRFQ2txQdIBeEFVX3lxTE55akdjS0ExS1VhT29CR2tiZlBhOGtjdnZfS0l0Vm5qZkFVY1VUY2tQb3FtNnY3Zm9oeHR1aHNjVXRZNGtBNlY4ZnBNSm1SeFlrN2w3MEhKSWo2XzlOR0d6VGIydjZPNGlTbExONFdUV1JXNmJLV3NZdA?oc=5",
       "raw_summary": "온 가족이 함께 즐기는 특별한 겨울…서울랜드 뉴시스",
       "id": 13,
-      "summary": "서울랜드가 겨울 시즌 가족 단위 이용객 유입에 주력. 계절 맞춤 프로그램으로 방문객 경험 강화."
+      "summary": "서울랜드가 가족 단위 방문객을 위한 특별한 겨울 프로그램을 운영 중이다."
     },
     {
       "group": "etc",
@@ -799,7 +799,7 @@
       "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNQUVUV0RKWHNHQXJmXzhFVlRuOHVfb05xQjFSekN0eDF4RlhkLTBEbjU0elMtclN3dnBoUTNWZ2tqZzVja1FobTlWRm4tc2djQ2psR040QTFrNVZxaEYzMC15dVltRm5NOGxqR1NCc29xVmh0VDVvMUZ0RWc5bU56bWtRVmp4NzJhTk50TWtsTVFZNVdHc1VaUHdVcXpuQURoLXNjXzdlbE5rdjVpejJkclNDckk5Ymptak56RWtETlFibVNrM0loTTAwSk1fLTRtamQyQk14RC1SaGJ2U00tRng3TnFIX3ZTM2NWVEt4alhDZ041a2hpSU5VX2d4M0c3ZjdhY0Ffb3B1R0hQTnB6cXhLVVBUV0RNMW9IdURGMHZZdHphTGl0ZG11VWRELWFldFdvVUdtWlozY1dRbXZDMnRBZkU0b2t6YUJPMW9HbFZGOVlxVUdEN0dLXzU3Um15NjdWX19XQjNnckw5elpmQnI2RmM2T1RBelNHNmlPUk9nbUw2eGg5ejFMcXlId25SR3BtVzI3YkNIbUJJNzI2MXBueFNDVWZ5S1Y1NXdwYXI2dkR6UlhJY2ctam53TUdYLVFvQUdTdjlNSUR0cEpjMF94TmVpZGZsQWNDVE5pTU8zcm1tRFdsemlBVXBIMlJTejA2X21HVll6eGMxZHRjZUF0cWxYZ2lMWVU3VGdIVEcxUFozT3p1OFhmdHJ4R013aV9pQ1NUTTFfczY2YmZ5ZEU0RExvX0U0V2dsRG1EUDlCb3l3OUt5R3BpS3B3MkVSNWV5NE9NNXBCeG1wLWpJNW9HZnV0Yy1RUEJDcWduRVJPcTVKcGRzVDZLM3oyVENZeVQ1WXZhZU1kZVB6VmIxdUdMTi1zWVFKaENxYzlNRm5zUFlvaVRPcXFEZzRnUHlUVEtwbFZ4cnRtV2NXel94WVlrVEVlUl83cXJIVTdDZjk1aUtLS2pFdDlFVlNCZDNjU2dkZlRjUFNWdmFGdXVvY292dlU2cjEzMFZ5MnBMUi1JdnUwejRv?oc=5",
       "raw_summary": "서울랜드, 17일 크리스마스 마켓 오픈…할로윈과 이색 조합 전자신문",
       "id": 14,
-      "summary": "서울랜드가 17일 크리스마스 마켓을 개장하며 할로윈 테마와의 융합으로 차별화. 계절 이벤트 조합으로 연중 방문 동기 창출."
+      "summary": "서울랜드가 17일 크리스마스 마켓을 오픈하며 할로윈 테마와 조합한 이색 행사를 진행한다."
     },
     {
       "group": "etc",
@@ -813,7 +813,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0tuMHd1SS1CeGFzQnBMV24xdlNuMHJNbEk4UHpMNHJ2U3ZkLUdobXQweDdJb2k2aW9ERDk4TEdocXFXUW9GZm5sWmNIZlQwdzdadVkyRmk5bFRSZ3JSVWgzUXpDU0V5NmJmX3ZfN2thZGlUZm5ZOThvWnQ1Y1NXNjZwZUtJdw?oc=5",
       "raw_summary": "서울랜드 크리스마스 축제, 24~25일 산타 보물찾기와 불꽃쇼…KT 회원 종일권 1만 5천 원 여행레저신문",
       "id": 15,
-      "summary": "서울랜드가 24~25일 크리스마스 축제를 개최한다. KT 회원은 종일권을 1만 5천 원에 구매할 수 있다."
+      "summary": "서울랜드가 24~25일 크리스마스 축제를 개최하며 산타 보물찾기와 불꽃쇼를 진행한다. KT 회원은 종일권을 1만 5천 원에 이용할 수 있다."
     },
     {
       "group": "ai",
@@ -823,11 +823,11 @@
       "source": "TechCrunch AI",
       "trusted": true,
       "date": "2026.12.22",
-      "title": "Friend의 AI 펜던트, 월 999달러에 쇼핑·웹 서핑 기능 추가",
+      "title": "Friend의 AI 펜던트, 월 999달러에 쇼핑·웹 서비스 추가",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "raw_summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
       "id": 16,
-      "summary": "Friend는 AI 펜던트에 웹 브라우징·쇼핑 기능을 추가하며 프리미엄 구독 모델로 사업 전환 중이다."
+      "summary": "Friend의 AI 동반자는 웹 브라우징과 쇼핑 기능을 추가하며 월 999달러의 프리미엄 구독 모델로 전환한다."
     },
     {
       "group": "drama",
@@ -837,11 +837,11 @@
       "source": "Variety Digital",
       "trusted": true,
       "date": "2026.12.22",
-      "title": "톰 레이더 리메이크 '레거시 오브 아틀란티스' 2개월 앞두고 공개",
+      "title": "'Tomb Raider: Legacy of Atlantis', 1996년 오리지널의 리메이크 2개월 앞두고 공개",
       "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
       "raw_summary": "“Tomb Raider” fans are less than two months away from the release of “Legacy of Atlantis,” a reimagined version of the iconic video game franchise’s original 1996 title. And just a few weeks ago, gamers were treated to a big reveal: this remake will directly tie in to the present-day storyline planned for the next […]",
       "id": 17,
-      "summary": "1996년 원작의 리메이크 버전 '톰 레이더: 레거시 오브 아틀란티스'가 2개월 앞으로 다가왔으며, 현재 게임 '카탈리스트'와 직결된다."
+      "summary": "라라 크로프트 성관 재구성을 통해 리메이크된 'Legacy of Atlantis'가 2개월 앞으로 다가왔으며, 현재 게임과 직접 연결되는 오리진 스토리를 제시한다."
     }
   ],
   "channels": [
@@ -851,7 +851,7 @@
       "channel": "노빠꾸탁재훈",
       "channel_url": "https://www.youtube.com/@nobacktak",
       "subscribers": "구독자 197만명",
-      "views": "조회수 104.3만회",
+      "views": "조회수 104.6만회",
       "published": "6일 전",
       "video_id": "b6VM6ZtI9xI",
       "video_title": "아이칠린 주니, 씨범이 형 어깨 루틴만큼 궁금한 그녀의 복근 루틴 │ 노빠꾸탁재훈 시즌4 EP.57",
@@ -869,13 +869,13 @@
       "channel": "뜬뜬 DdeunDdeun",
       "channel_url": "https://www.youtube.com/@ddeunddeun",
       "subscribers": "구독자 348만명",
-      "views": "조회수 1885.4만회",
+      "views": "조회수 1911.3만회",
       "published": "3일 전",
       "video_id": "SgA9TnYXv_k",
       "video_title": "[EN] 제4회 핑계고 시상식ㅣEP.125",
       "video_url": "https://www.youtube.com/watch?v=SgA9TnYXv_k",
       "guest": "단독 진행",
-      "feature": "핑계고 연말 시상식으로 연간 주요 에피소드 재조명",
+      "feature": "연간 시상식 개최로 커뮤니티 결집 및 감사 표현",
       "ad_type": "PPL",
       "ad_brand": "써브웨이",
       "ad_industry": "브랜드/소비재",
@@ -887,17 +887,17 @@
       "channel": "슈카월드",
       "channel_url": "https://www.youtube.com/@syukaworld",
       "subscribers": "구독자 375만명",
-      "views": "조회수 82.4만회",
-      "published": "4일 전",
-      "video_id": "WEfJhskBwx0",
-      "video_title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
-      "video_url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
+      "views": "조회수 56.9만회",
+      "published": "17시간 전",
+      "video_id": "nb6ZPXSXMA4",
+      "video_title": "?? 누가 미국의 동맹인건가요?",
+      "video_url": "https://www.youtube.com/watch?v=nb6ZPXSXMA4",
       "guest": "단독 진행",
-      "feature": "유가 상승과 항공사 경영 전략 변화에 대한 경제 분석",
+      "feature": "최신 G20 정상회의 결과 분석 및 국제 정치 해석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
-      "description": "0:00 유가 상승에 치명타를 받은 항공료 상승\n6:14 프리미엄 좌석을 늘리는 대형 항공사들\n16:20 경쟁이 사라지면, 소비자는 불리해진다.\n22:19 대한항공 아시아나 합병 근황"
+      "description": "0:00 이번 G20에 초청받지 못한 나라\n4:14 푸틴의 연설\n12:11 뭔가 이상한 G20 기념사진\n17:35 한미 정상회담 내용\n23:48 G20 정상회의 합의문 만잔일치 실패"
     },
     {
       "tier": "메가",
@@ -905,13 +905,13 @@
       "channel": "침착맨",
       "channel_url": "https://www.youtube.com/@ChimChakMan_Official",
       "subscribers": "구독자 337만명",
-      "views": "조회수 79.2만회",
-      "published": "14시간 전",
+      "views": "조회수 88.2만회",
+      "published": "17시간 전",
       "video_id": "G02SGV235E8",
       "video_title": "도통 헷갈려서 알 수 없는 것들",
       "video_url": "https://www.youtube.com/watch?v=G02SGV235E8",
       "guest": "단독 진행",
-      "feature": "일상 속 헷갈리는 맞춤법과 발음에 대한 가벼운 풀이",
+      "feature": "일상 속 헷갈리는 맞춤법과 발음 가이드 제공",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -923,13 +923,13 @@
       "channel": "숏박스",
       "channel_url": "https://www.youtube.com/@shortbox",
       "subscribers": "구독자 408만명",
-      "views": "조회수 393.2만회",
+      "views": "조회수 394.8만회",
       "published": "4일 전",
       "video_id": "lgeQB44dPCg",
       "video_title": "이 가격에 이만한 매물 없어요",
       "video_url": "https://www.youtube.com/watch?v=lgeQB44dPCg",
       "guest": "단독 진행",
-      "feature": "부동산 광고를 소재로 한 스케치 코미디",
+      "feature": "부동산 가격 협상 스케치로 웃음과 정보 동시 제공",
       "ad_type": "PPL+커머스",
       "ad_brand": "아정당",
       "ad_industry": "브랜드/소비재",
@@ -941,17 +941,17 @@
       "channel": "맛객리우A foodie",
       "channel_url": "https://www.youtube.com/@Liwoo_foodie",
       "subscribers": "구독자 17.2만명",
-      "views": "조회수 12.7만회",
-      "published": "2개월 전",
-      "video_id": "fgFM2Xohajs",
-      "video_title": "[맛객리우] 25만 원 초호화 해산물 뷔페! 인플루언서 초대 끝난 뒤 가보니… (내돈내산)",
-      "video_url": "https://www.youtube.com/watch?v=fgFM2Xohajs",
+      "views": "조회수 1.8만회",
+      "published": "4개월 전",
+      "video_id": "59nDOcgd2Sw",
+      "video_title": "[맛객리우] 원하는 스시만 골라 먹는 심야 스시바🍣 & 이자카야 (소주도 있음)",
+      "video_url": "https://www.youtube.com/watch?v=59nDOcgd2Sw",
       "guest": "단독 진행",
-      "feature": "고급 해산물 뷔페 오픈 초 vs 후 가격 변동 추적 검증",
+      "feature": "심야 운영 선택식 스시바와 이자카야 먹방 리뷰",
       "ad_type": "PPL",
       "ad_brand": "유료광고/커머스 감지 (영상 더보기 확인)",
       "ad_industry": "브랜드/소비재",
-      "description": "📌 영상 관련 추가 내용 남겨드립니다!\n최근 더 바이킹 가격 인상과 관련해서 ‘유튜버/인플루언서들 초대해서 홍보한 뒤 가격을 올린 것 아니냐’는 반응도 많이 보이더라고요. 관련 내용을 찾아보니 고급 식재료의 잔반이 많이 발생하면서 원가 부담에 대한 이야기가 나오고 있었습니다. 물론 이것이 가격 인상의 직접적인 이유라고 확인된 것은 아니고, 저 역시 오픈 후 비교적 짧은 기간에 150달러 → 180달러로 오른 부분은 아쉽게 생각합니다. 이 부분은 여러 의견이 있을 수 있으니 참고 정도만 해주세요 :)\n\n+ 그리고 영상 중 캐비아를 손등에 받아 먹는 장면(09:00)은 초대 방문 당시 촬영한 장면입니다. 다른 방문 후기를 확인해보니 현재는 캐비아만 따로 요청해서 받는 방식은 어려운 것으로 보여요. 영상만 보고 방문하셨다가 오해하실 수 있을 것 같아 이 부분도 함께 남겨둡니다! 그래도 제가 전달하고자 하는 내용은 동일합니다. 캐비아를 처음 드신다면 다른 음식과 조합하기 전에 캐비아만 먼저 오롯이 맛보시는 걸 추천드려요. 바로 씹기보다는 혀와 입천장 사이에서 지긋이 눌러가며 맛보면 짭짤한 감칠맛과 고소한 풍미, 알이 부드럽게 풀리는 질감을 좀 더 잘 느낄 수 있습니"
+      "description": "✔본 영상은 유료광고 해당사항 없습니다. \n\n🔸️맛있는 식당!\n🔸️가성비 좋은 식당! \n🔸️궁금한 식당! \n🔸️신상 식당! \n🔸️추천 받은 식당! 등을 리뷰 합니다. \n\n맛집 추천. 비즈니스 문의 E-mail. liwoo@liwoostudio.com / Kakaotalk: woo307311\nInstagram. https://www.instagram.com/liwoo_foodie (인스타그램에서는 영상으로 올리지 못한 맛집 들과 영상 업로드 전 예고편이 업로드 됩니다!)\n\n🔆 리식방 오픈 채팅방 : https://open.kakao.com/o/gdaODNig\n리우와 함께 하는 미식회! 일명 리식방이라고 하구요. 맛집 공유 방이라고 보시면 됩니다.  매월 2~3회 저와 함께 식당 다니는 미식회도 열리고, 가고 싶은 식당이 있는데 같이 갈 사람이 없는 경우 운영진 승인 하에 사람을 모집 할 수도 있습니다. 관심 있으신 분들은 들어오세요 💛\n\n#사카이 #스시오코노미 #맛객리우"
     },
     {
       "tier": "경쟁",
@@ -959,13 +959,13 @@
       "channel": "1분요리 뚝딱이형",
       "channel_url": "https://www.youtube.com/@1mincook",
       "subscribers": "구독자 305만명",
-      "views": "조회수 6.9만회",
+      "views": "조회수 7.0만회",
       "published": "4일 전",
       "video_id": "UzXHfVlAEHQ",
       "video_title": "이 정도로 간단하면 라면 먹을 이유가 없습니다!",
       "video_url": "https://www.youtube.com/watch?v=UzXHfVlAEHQ",
       "guest": "단독 진행",
-      "feature": "스팸을 활용한 간단한 두부찌개 레시피 소개",
+      "feature": "간편하고 빠른 스팸 두부찌개 원팬 레시피 공개",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -974,34 +974,34 @@
     {
       "tier": "경쟁",
       "tierLabel": "vs 뭐먹사 (디저트/신상)",
-      "channel": "이상한 과자가게  weird sweets shop",
+      "channel": "유맛",
       "channel_url": "https://www.youtube.com/@sweetshop_s2",
       "subscribers": "구독자 166만명",
-      "views": "조회수 231.8만회",
-      "published": "4년 전",
-      "video_id": "KRc-DRG5CCs",
-      "video_title": "닭발을 사면 발톱이 서비스🔥 보도 듣도 못한 중국간식 먹어보기!",
-      "video_url": "https://www.youtube.com/watch?v=KRc-DRG5CCs",
+      "views": "조회수 19.0만회",
+      "published": "5일 전",
+      "video_id": "-Sv-ZDhVb2k",
+      "video_title": "[미국에서 살아남기] 미국 빈민가에 가면 유독 많이 보이는 '이상한 가게'의 정체",
+      "video_url": "https://www.youtube.com/watch?v=-Sv-ZDhVb2k",
       "guest": "단독 진행",
-      "feature": "대림시장의 생소한 중국 간식들을 직접 맛보고 평가",
+      "feature": "미국 빈민가 특이 편의점 문화와 식품 현황 분석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
-      "description": "#중국간식 #설곤약 #중국간식먹방\n안녕하세요!\n이사장 입니다 ㅎㅎㅎ\n계획없이 우연히 대림시장 쪽을 가게 되었다가\n신기해서 막 중국간식을 집어 오게 되었습니닼ㅋㅋㅋㅋ\n\n집근처 세계과자 할인점에서 파는 설곤약, 어두부 같은건\n먹어본적이 있는데, 나머지는 처음 느껴보는 맛과 식감이였어요!!!\n\n시청자 분이 댓글로\n대왕 초코파이 만들어주세요~~ 라고 하셔서 다음엔 대왕초코파이를\n만들어볼까 싶어요 ㅎㅎ 저 정말 댓글 다 읽어보고 있으니\n재미있는 댓글들 많이 많이 남겨주세용❤️\n\n아 그리구 이건 제 인스타입니다 (sweetshop_s2)"
+      "description": "미국의 맛돌이들을 소개합니다.\n\n문의 : youmatkor@gmail.com\n\n\n\n\n#미국음식 #냉동음식 #가공식품 #미국과자 #해외음식 #먹방 #미국다큐 #미국문화 #미국일상 #미국생활 #천조국 #칠면조 #렌트투오운"
     },
     {
       "tier": "경쟁",
       "tierLabel": "vs 일루황 (미식/맛집탐방)",
       "channel": "비밀이야 bimirya",
       "channel_url": "https://www.youtube.com/@bimirya",
-      "subscribers": "집계중",
-      "views": "조회수 23.5만회",
+      "subscribers": "구독자 61.8만명",
+      "views": "조회수 23.6만회",
       "published": "2일 전",
       "video_id": "mow4N3Yzuew",
       "video_title": "예약 난이도 극악🔥손종원 셰프의 한식 다이닝  | 이타닉가든",
       "video_url": "https://www.youtube.com/watch?v=mow4N3Yzuew",
-      "guest": "단독 진행",
-      "feature": "예약 난이도가 높은 셰프의 프리미엄 한식 다이닝 방문기",
+      "guest": "손종원 셰프",
+      "feature": "예약 난이도 높은 미슐랭 한식 다이닝 방문기",
       "ad_type": "PPL",
       "ad_brand": "유료광고/커머스 감지 (영상 더보기 확인)",
       "ad_industry": "브랜드/소비재",
@@ -1013,35 +1013,17 @@
       "channel": "설계한스푼",
       "channel_url": "https://www.youtube.com/@%EC%84%A4%EA%B3%84%ED%95%9C%EC%8A%A4%ED%91%BC",
       "subscribers": "집계중",
-      "views": "조회수 3.0만회",
+      "views": "조회수 3.1만회",
       "published": "5일 전",
       "video_id": "TqpIjUjgFe4",
       "video_title": "“계약금 0원” 대형사 다 거절하고 12년 매니저 따라간 아이유, 왜?",
       "video_url": "https://www.youtube.com/watch?v=TqpIjUjgFe4",
       "guest": "단독 진행",
-      "feature": "아이유의 독립 레이블 선택 배경과 경영 성과 분석",
+      "feature": "아이유의 파격적 선택과 투명한 기업 경영 모델 분석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
       "description": "대형 기획사의 수십억대 계약금 제안을 거절하고, 계약금 0원 조건으로 12년 지기 매니저 배종한 대표와 함께 세운 이담엔터테인먼트.\n\n소속 가수가 아이유와 우즈 단 두 명뿐인 이 회사의 감사보고서를 열어보니, 2024년 연매출 749억 원, 영업이익 61억 원, 지급수수료 336억 1,980만 원, 현금성 자산 1,012억 원이라는 놀라운 숫자가 찍혀 있었습니다.\n\n단순한 미담을 넘어 카카오엔터테인먼트 52.5% · 배종한 대표 25% · 아이유 22.5%로 설계된 투명한 3자 지분 구조, 15년째 떠나지 않는 스태프들과 후배 우즈의 투톱 도약, 그리고 누적 기부액 80억 원 돌파까지—돈보다 사람을 지킨 선택이 어떻게 가장 탄탄한 기업과 신뢰로 돌아왔는지 공시 숫자와 공식 기록으로 정리했습니다.\n\n여러분이라면 눈앞의 거액 계약금과 12년 믿어 준 사람 가운데 어느 쪽을 택하시겠나요? 댓글로 솔직한 생각을 들려주세요!\n\n자료 출처\n- 이담엔터테인먼트 2024년 감사보고서(2025.03.28 공시) https://www.mt.co.kr/entertainment/2025/03/31/2025033115181344443\n- 더벨 이담엔터테인먼트 재무·투톱 분석(202"
-    },
-    {
-      "tier": "급상승",
-      "tierLabel": "급상승 신규 채널",
-      "channel": "채널십오야",
-      "channel_url": "https://www.youtube.com/@15ya_egg",
-      "subscribers": "집계중",
-      "views": "조회수 579.0만회",
-      "published": "2개월 전",
-      "video_id": "Mwncl5gTHFQ",
-      "video_title": "🔔EP.1 FULL | 대한민국 유튜버 역사상 이런 날도 옵니다 | 🔔유튜버 골든벨",
-      "video_url": "https://www.youtube.com/watch?v=Mwncl5gTHFQ",
-      "guest": "단독 진행",
-      "feature": "대형 유튜버들이 참가하는 골든벨 형식의 경기 예능",
-      "ad_type": "PPL",
-      "ad_brand": "유료광고/커머스 감지 (영상 더보기 확인)",
-      "ad_industry": "브랜드/소비재",
-      "description": "대한민국 최고의 유튜버들이 한 자리에 모였다! \n웃음과 재미로 하나 되는 신나는 두뇌 운동회 \n유튜버 골든벨🔔\n\n📍[목] 밤 10:50 tvN 십오야 골든벨\n📍[금] 오후 6시 유튜브 채널십오야 풀버전 공개!\n\n#유튜버골든벨 #YoutuberGoldenbell\ntvN에선 #십오야골든벨 #15yaGoldenbell\n#채널십오야 #십오야 #유튜버 #유료광고포함"
     }
   ],
   "week1Tracking": {
@@ -1261,7 +1243,7 @@
         "initial_text": "조회수 99.5만회"
       }
     ],
-    "totalTracked": 130
+    "totalTracked": 133
   },
   "advertisers": [
     {
@@ -1273,10 +1255,10 @@
       "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
       "industry": "브랜드/소비재",
       "guest": "단독 진행",
-      "count": 4,
+      "count": 5,
       "date": "2026.12.23",
-      "video": "[맛객리우] 25만 원 초호화 해산물 뷔페! 인플루언서 초대 끝난 뒤 가보니… (내돈내산)",
-      "url": "https://www.youtube.com/watch?v=fgFM2Xohajs"
+      "video": "[맛객리우] 원하는 스시만 골라 먹는 심야 스시바🍣 & 이자카야 (소주도 있음)",
+      "url": "https://www.youtube.com/watch?v=59nDOcgd2Sw"
     },
     {
       "key": "노빠꾸탁재훈::유료광고/커머스 감지 (영상 더보기 확인)",
@@ -2330,20 +2312,20 @@
   "market": [
     {
       "name": "KOSPI",
-      "value": "5,303.33",
-      "change": "+5.23%",
+      "value": "5,209.23",
+      "change": "+3.36%",
       "dir": "up"
     },
     {
       "name": "KOSDAQ",
-      "value": "744.30",
-      "change": "+1.61%",
+      "value": "735.44",
+      "change": "+0.40%",
       "dir": "up"
     },
     {
       "name": "S&P 500",
-      "value": "7,349.16",
-      "change": "+6.61%",
+      "value": "7,318.07",
+      "change": "+6.16%",
       "dir": "up"
     },
     {
@@ -2354,14 +2336,14 @@
     },
     {
       "name": "원/달러",
-      "value": "1,337.4원",
-      "change": "-1.16%",
+      "value": "1,337.9원",
+      "change": "-1.13%",
       "dir": "down"
     },
     {
       "name": "원/100엔",
-      "value": "826.5원",
-      "change": "-0.95%",
+      "value": "825.3원",
+      "change": "-1.09%",
       "dir": "down"
     }
   ]
