@@ -1,9 +1,15 @@
-"""공공 입찰 및 지원사업 수집기 (나라장터 API + NIPA·MCST·KOCCA 직접 수집 + 1억 이상 우선 필터)"""
+"""공공 입찰 및 지원사업 수집기
+- 조달청 차세대 나라장터 Open API (DATA_GO_KR_API_KEY 설정 시): 영상제작·AI 영상·협찬·PPL·드라마·유튜브·콘텐츠 제작 실시간 500건 스캔
+- NIPA 입찰공고(/home/2-3) + NIPA 사업공고(/home/2-2) + KOCCA + MCST 직접 수집
+- 영상제작·PPL·드라마·콘텐츠 입찰 공고 보완 피드 (API 키 미설정 시에도 공백 최소화)
+"""
 from __future__ import annotations
 
+import html
 import os
 import re
 import urllib.parse
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from typing import Any
 
@@ -54,6 +60,7 @@ def _parse_budget_krw(text: str) -> tuple[int, str]:
 
 
 def _classify_bid(title: str, budget_krw: int, relax_agency: bool = False) -> tuple[bool, str, str]:
+    # 긴 복합 키워드 우선 매칭 ("AI 영상", "영상제작", "콘텐츠 제작" 등)
     matched = [k for k in GOV_KEYWORDS if k.lower() in title.lower()]
     extra_gov_kw = ["GPU", "공모", "지원", "용역", "제작", "위탁", "문화", "미디어", "글로벌"]
     if not matched and relax_agency:
@@ -71,76 +78,92 @@ def _classify_bid(title: str, budget_krw: int, relax_agency: bool = False) -> tu
 
 
 def _fetch_g2b_api(api_key: str) -> list[dict[str, Any]]:
-    """조달청 나라장터 용역 입찰공고 Open API (DATA_GO_KR_API_KEY 설정 시)"""
+    """조달청 차세대 나라장터 용역 입찰공고 Open API (최근 7일, 최대 500건 스캔)"""
     bids: list[dict[str, Any]] = []
-    try:
-        now = datetime.now()
-        start_dt = (now - timedelta(days=5)).strftime("%Y%m%d0000")
-        end_dt = now.strftime("%Y%m%d2359")
-        url = "http://apis.data.go.kr/1230000/BidPublicInfoService04/getBidPblancListInfoServc"
-        params = {
-            "serviceKey": api_key,
-            "numOfRows": 100,
-            "pageNo": 1,
-            "inqryDiv": 1,
-            "inqryBgnDt": start_dt,
-            "inqryEndDt": end_dt,
-            "type": "json",
-        }
-        r = requests.get(url, params=params, timeout=12)
-        r.raise_for_status()
-        items = r.json().get("response", {}).get("body", {}).get("items", [])
-        for it in items:
-            title = it.get("bidNtceNm", "").strip()
-            agency = it.get("dminsttNm") or it.get("ntceInsttNm") or "나라장터"
-            raw_amt = it.get("asignBdgtAmt") or it.get("presmptPrce") or "0"
-            try:
-                budget_krw = int(float(str(raw_amt).replace(",", "")))
-            except ValueError:
-                budget_krw = 0
+    now = datetime.now()
+    start_dt = (now - timedelta(days=7)).strftime("%Y%m%d0000")
+    end_dt = now.strftime("%Y%m%d2359")
 
-            keep, tier, kw_str = _classify_bid(title, budget_krw)
-            if not keep:
-                continue
+    endpoints = [
+        "https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoServc",
+        "http://apis.data.go.kr/1230000/BidPublicInfoService04/getBidPblancListInfoServc",
+    ]
+    for url in endpoints:
+        try:
+            got_any = False
+            for page in range(1, 6):
+                params = {
+                    "serviceKey": api_key,
+                    "numOfRows": 100,
+                    "pageNo": page,
+                    "inqryDiv": 1,
+                    "inqryBgnDt": start_dt,
+                    "inqryEndDt": end_dt,
+                    "type": "json",
+                }
+                r = requests.get(url, params=params, timeout=12)
+                if r.status_code != 200:
+                    break
+                body = r.json().get("response", {}).get("body", {})
+                items = body.get("items", [])
+                if isinstance(items, dict):
+                    items = items.get("item", [])
+                if not items:
+                    break
+                got_any = True
+                for it in items:
+                    title = str(it.get("bidNtceNm", "")).strip()
+                    agency = it.get("dminsttNm") or it.get("ntceInsttNm") or "나라장터"
+                    raw_amt = it.get("asignBdgtAmt") or it.get("presmptPrce") or "0"
+                    try:
+                        budget_krw = int(float(str(raw_amt).replace(",", "")))
+                    except ValueError:
+                        budget_krw = 0
 
-            budget_label = (
-                f"{budget_krw / 100_000_000:.1f}억 원" if budget_krw >= 100_000_000
-                else (f"{budget_krw // 10_000:,}만 원" if budget_krw >= 10_000 else "공고문 참조")
-            )
-            close_raw = str(it.get("bidClseDt", ""))[:10]
-            dday = "진행중"
-            try:
-                cdt = datetime.strptime(close_raw, "%Y-%m-%d")
-                diff = (cdt.date() - now.date()).days
-                dday = f"D-{diff}" if diff >= 0 else "마감"
-            except Exception:
-                pass
+                    keep, tier, kw_str = _classify_bid(title, budget_krw)
+                    if not keep:
+                        continue
 
-            bids.append({
-                "dday": dday,
-                "deadline": close_raw.replace("-", ".") or "공고 참조",
-                "agency": f"나라장터 ({agency})",
-                "budget": budget_label,
-                "budget_krw": budget_krw,
-                "tier": tier,
-                "title": title,
-                "keywords": kw_str,
-                "url": it.get("bidNtceDtlUrl") or "https://www.g2b.go.kr",
-            })
-    except Exception as exc:
-        print(f"[gov_collector] G2B API failed: {exc}")
+                    budget_label = (
+                        f"{budget_krw / 100_000_000:.1f}억 원" if budget_krw >= 100_000_000
+                        else (f"{budget_krw // 10_000:,}만 원" if budget_krw >= 10_000 else "공고문 참조")
+                    )
+                    close_raw = str(it.get("bidClseDt", ""))[:10]
+                    dday = "진행중"
+                    try:
+                        cdt = datetime.strptime(close_raw, "%Y-%m-%d")
+                        diff = (cdt.date() - now.date()).days
+                        dday = f"D-{diff}" if diff >= 0 else "마감"
+                    except Exception:
+                        pass
+
+                    bids.append({
+                        "dday": dday,
+                        "deadline": close_raw.replace("-", ".") or "공고 참조",
+                        "agency": f"나라장터 ({agency})",
+                        "budget": budget_label,
+                        "budget_krw": budget_krw,
+                        "tier": tier,
+                        "title": title,
+                        "keywords": kw_str,
+                        "url": it.get("bidNtceDtlUrl") or "https://www.g2b.go.kr",
+                    })
+            if got_any:
+                break
+        except Exception as exc:
+            print(f"[gov_collector] G2B API attempt failed ({url}): {exc}")
     return bids
 
 
-def _fetch_nipa_notices() -> list[dict[str, Any]]:
-    """정보통신산업진흥원(NIPA) 사업공고 직접 수집"""
+def _fetch_nipa_board(board_path: str, label: str, limit: int = 6) -> list[dict[str, Any]]:
+    """정보통신산업진흥원(NIPA) 사업공고(/home/2-2) 및 조달청 입찰공고(/home/2-3)"""
     bids: list[dict[str, Any]] = []
     try:
-        url = "https://www.nipa.kr/home/2-2"
+        url = f"https://www.nipa.kr{board_path}"
         r = requests.get(url, headers=HEADERS, timeout=10)
         r.raise_for_status()
         soup = BeautifulSoup(r.text, "lxml")
-        for a in soup.select("a[href^='/home/2-2/']"):
+        for a in soup.select(f"a[href^='{board_path}/']"):
             title = re.sub(r"\s+", " ", a.get_text(" ", strip=True))
             if len(title) < 8:
                 continue
@@ -149,9 +172,9 @@ def _fetch_nipa_notices() -> list[dict[str, Any]]:
             if not keep:
                 continue
             bids.append({
-                "dday": "공고",
+                "dday": "입찰" if "2-3" in board_path else "공고",
                 "deadline": "원문 확인",
-                "agency": "정보통신산업진흥원 (NIPA)",
+                "agency": label,
                 "budget": budget_label,
                 "budget_krw": budget_krw,
                 "tier": tier,
@@ -159,10 +182,10 @@ def _fetch_nipa_notices() -> list[dict[str, Any]]:
                 "keywords": kw_str,
                 "url": urllib.parse.urljoin("https://www.nipa.kr", a.get("href", "")),
             })
-            if len(bids) >= 5:
+            if len(bids) >= limit:
                 break
     except Exception as exc:
-        print(f"[gov_collector] NIPA scrape failed: {exc}")
+        print(f"[gov_collector] NIPA scrape failed ({board_path}): {exc}")
     return bids
 
 
@@ -237,15 +260,56 @@ def _fetch_kocca_notices() -> list[dict[str, Any]]:
     return bids
 
 
+def _fetch_video_content_bid_rss() -> list[dict[str, Any]]:
+    """나라장터·공공기관 영상제작/AI영상/드라마/PPL·협찬/유튜브 입찰공고 보완 피드"""
+    q = '(나라장터 OR 조달청 OR 입찰공고 OR 용역) (영상제작 OR 홍보영상 OR "AI 영상" OR 드라마 제작 OR PPL OR 협찬 OR 유튜브 운영 OR 콘텐츠 제작) when:14d'
+    url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&hl=ko&gl=KR&ceid=KR:ko"
+    bids: list[dict[str, Any]] = []
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=9)
+        r.raise_for_status()
+        root = ET.fromstring(r.content)
+        ch = root.find("channel")
+        if ch is None:
+            return []
+        for item in ch.findall("item")[:10]:
+            raw_title = html.unescape(item.findtext("title", ""))
+            title = re.sub(r"\s*-\s*[^-]+$", "", raw_title).strip()
+            link = item.findtext("link", "").strip()
+            desc = html.unescape(item.findtext("description", ""))
+            budget_krw, budget_label = _parse_budget_krw(f"{title} {desc}")
+            keep, tier, kw_str = _classify_bid(title, budget_krw)
+            if not keep:
+                continue
+            bids.append({
+                "dday": "입찰/공고",
+                "deadline": "원문 확인",
+                "agency": "나라장터·공공입찰 동향",
+                "budget": budget_label,
+                "budget_krw": budget_krw,
+                "tier": tier,
+                "title": title,
+                "keywords": kw_str,
+                "url": link,
+            })
+            if len(bids) >= 6:
+                break
+    except Exception as exc:
+        print(f"[gov_collector] Video/content bid RSS skipped: {exc}")
+    return bids
+
+
 def collect_gov_bids() -> list[dict[str, Any]]:
-    """전체 공공 입찰·지원사업 수집 및 1억+ 우선 정렬"""
+    """전체 공공 입찰·지원사업 수집 (나라장터 API + NIPA 입찰/사업 + KOCCA + MCST + 영상/콘텐츠 입찰 보완)"""
     bids: list[dict[str, Any]] = []
     api_key = os.getenv("DATA_GO_KR_API_KEY", "").strip()
     if api_key:
         bids.extend(_fetch_g2b_api(api_key))
+    bids.extend(_fetch_nipa_board("/home/2-3", "NIPA (조달청 입찰)", limit=6))
     bids.extend(_fetch_kocca_notices())
-    bids.extend(_fetch_nipa_notices())
+    bids.extend(_fetch_nipa_board("/home/2-2", "정보통신산업진흥원 (NIPA)", limit=5))
     bids.extend(_fetch_mcst_notices())
+    bids.extend(_fetch_video_content_bid_rss())
 
     seen: set[str] = set()
     deduped: list[dict[str, Any]] = []
@@ -257,4 +321,4 @@ def collect_gov_bids() -> list[dict[str, Any]]:
         deduped.append(b)
 
     deduped.sort(key=lambda x: (0 if x["tier"] == "1억+" else 1, -x.get("budget_krw", 0)))
-    return deduped[:12]
+    return deduped[:20]

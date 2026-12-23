@@ -566,12 +566,14 @@ mark {{ background: #FFF2A8; padding: 0 2px; border-radius: 2px; }}
       <section id="govSection">
         <div class="sec-head">
           <h2>🏛️ 공공 입찰 및 지원사업 동향 (1억 원 이상 우선)</h2>
-          <small>KOCCA · 문체부 · RAPA · NIPA · SBA · 나라장터</small>
+          <small>나라장터 · KOCCA · 문체부 · NIPA · RAPA · SBA — 영상제작 · AI 영상 · PPL/협찬 · 드라마·콘텐츠 제작 포함</small>
         </div>
         <div class="filter-bar" id="govFilterBar">
           <button class="pill active" data-gov="all">전체</button>
           <button class="pill" data-gov="1억+">1억 원 이상</button>
           <button class="pill" data-gov="전략추천">전략 추천</button>
+          <button class="pill" data-gov="영상콘텐츠">영상·AI·드라마·PPL</button>
+          <a href="https://www.g2b.go.kr" target="_blank" rel="noopener" class="pill-export" style="text-decoration:none">나라장터 바로가기 ↗</a>
         </div>
         <div class="table-wrap">
           <table class="data-table">
@@ -873,7 +875,13 @@ function renderGov() {{
   const tbody = document.getElementById("govTableBody");
   const q = searchQuery.trim().toLowerCase();
   const filtered = (DATA.govBids || []).filter(item => {{
-    const fOk = govFilter === "all" || item.tier === govFilter;
+    let fOk = true;
+    if (govFilter === "영상콘텐츠") {{
+      const hay = (item.title + item.keywords).toLowerCase();
+      fOk = ["영상","콘텐츠","드라마","유튜브","ppl","협찬","홍보","ai","방송","미디어"].some(k => hay.includes(k));
+    }} else if (govFilter !== "all") {{
+      fOk = item.tier === govFilter;
+    }}
     const text = (item.agency + item.title + item.keywords + item.budget).toLowerCase();
     return fOk && (!q || text.includes(q));
   }});

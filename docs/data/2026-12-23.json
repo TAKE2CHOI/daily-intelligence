@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "weekday": "수",
   "dateLabel": "2026.12.23 (수) · 07:00 업데이트",
-  "generatedAt": "2026-12-23 09:52:40",
+  "generatedAt": "2026-12-23 11:11:29",
   "addedAdsToday": 5,
   "signals": [
     {
@@ -2107,6 +2107,72 @@
   ],
   "govBids": [
     {
+      "dday": "입찰",
+      "deadline": "원문 확인",
+      "agency": "NIPA (조달청 입찰)",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "[등록공고] 2027년 NIPA 평가운영 지원 용역",
+      "keywords": "IP",
+      "url": "https://www.nipa.kr/home/2-3/17038"
+    },
+    {
+      "dday": "입찰",
+      "deadline": "원문 확인",
+      "agency": "NIPA (조달청 입찰)",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "[조달청 입찰재공고] 2027년 오픈소스 통합지원센터(Open UP) 운영 용역",
+      "keywords": "지원 · 용역",
+      "url": "https://www.nipa.kr/home/2-3/17024"
+    },
+    {
+      "dday": "입찰",
+      "deadline": "원문 확인",
+      "agency": "NIPA (조달청 입찰)",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "[입찰공고] 2027년 정보통신방송 해외진출 정보제공 시스템(GIP) 기능개선 및 유지관리 용역",
+      "keywords": "방송 · IP",
+      "url": "https://www.nipa.kr/home/2-3/17001"
+    },
+    {
+      "dday": "입찰",
+      "deadline": "원문 확인",
+      "agency": "NIPA (조달청 입찰)",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "[조달청 긴급입찰공고] 2027년 오픈소스 통합지원센터(Open UP) 운영 용역",
+      "keywords": "지원 · 용역",
+      "url": "https://www.nipa.kr/home/2-3/17000"
+    },
+    {
+      "dday": "입찰",
+      "deadline": "원문 확인",
+      "agency": "NIPA (조달청 입찰)",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "[조달청 입찰공고] 2027년 오픈소스 활용지원 용역",
+      "keywords": "지원 · 용역",
+      "url": "https://www.nipa.kr/home/2-3/16999"
+    },
+    {
+      "dday": "입찰",
+      "deadline": "원문 확인",
+      "agency": "NIPA (조달청 입찰)",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "[조달청 입찰공고] 2027년 SW산업정보 포탈 유지관리 용역",
+      "keywords": "용역",
+      "url": "https://www.nipa.kr/home/2-3/16998"
+    },
+    {
       "dday": "공고",
       "deadline": "원문 확인",
       "agency": "한국콘텐츠진흥원 (KOCCA)",
@@ -2237,6 +2303,28 @@
       "title": "2027년 문화예술교육 국제협력 사업 민간위탁 선정 공모 공고",
       "keywords": "문화",
       "url": "https://www.mcst.go.kr/kor/s_notice/notice/noticeView.jsp?pSeq=19631"
+    },
+    {
+      "dday": "공고",
+      "deadline": "원문 확인",
+      "agency": "문화체육관광부 (MCST)",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "2026년 1,2분기 상업용 음반 방송 보상금 분배 공고",
+      "keywords": "방송",
+      "url": "https://www.mcst.go.kr/kor/s_notice/notice/noticeView.jsp?pSeq=19628"
+    },
+    {
+      "dday": "입찰/공고",
+      "deadline": "원문 확인",
+      "agency": "나라장터·공공입찰 동향",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "하이브미디어코프, VFX 자회사 설립 4년…영화·글로벌 OTT 넘어 AI 제작기술로 경쟁력 확대",
+      "keywords": "미디어 · OTT · AI",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3QjhzblozUjhlOE9oNHdQZDB2S3RueXQwU05Mcjc4V1dwQ3Z6WkpxZUI2WVlQX01LSHNGbmxMWDEyTjk0dlJaMG91US1aQkFTb3BlYl93Y0JxcWpuWjl1U1pHSmQ3Z3ZUMGVNTkdR?oc=5"
     }
   ],
   "market": [
