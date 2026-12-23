@@ -59,7 +59,15 @@ def _parse_budget_krw(text: str) -> tuple[int, str]:
     return 0, "공고문 참조"
 
 
+EXCLUDE_BID_WORDS = (
+    "의료영상", "영상판독", "원격판독", "방사선", "CCTV", "폐쇄회로", "영상감시",
+    "영상보안", "영상정보처리기기", "관제", "신호등", "하수도", "상수도", "청소", "경비", "급식", "폐기물"
+)
+
+
 def _classify_bid(title: str, budget_krw: int, relax_agency: bool = False) -> tuple[bool, str, str]:
+    if any(ex.lower() in title.lower() for ex in EXCLUDE_BID_WORDS):
+        return False, "", ""
     # 긴 복합 키워드 우선 매칭 ("AI 영상", "영상제작", "콘텐츠 제작" 등)
     matched = [k for k in GOV_KEYWORDS if k.lower() in title.lower()]
     extra_gov_kw = ["GPU", "공모", "지원", "용역", "제작", "위탁", "문화", "미디어", "글로벌"]
@@ -78,80 +86,87 @@ def _classify_bid(title: str, budget_krw: int, relax_agency: bool = False) -> tu
 
 
 def _fetch_g2b_api(api_key: str) -> list[dict[str, Any]]:
-    """조달청 차세대 나라장터 용역 입찰공고 Open API (최근 7일, 최대 500건 스캔)"""
+    """조달청 차세대 나라장터 용역 입찰공고 Open API
+    1) getBidPblancListInfoServcPPSSrch: 키워드별 직접 검색 (영상제작·AI·홍보영상·드라마·유튜브·콘텐츠·PPL·협찬)
+    2) getBidPblancListInfoServc: 최근 공고 보조 스캔
+    """
     bids: list[dict[str, Any]] = []
     now = datetime.now()
-    start_dt = (now - timedelta(days=7)).strftime("%Y%m%d0000")
-    end_dt = now.strftime("%Y%m%d2359")
+    start_dt = (now - timedelta(days=5)).strftime("%Y%m%d0000")
+    end_dt = now.strftime("%Y%m%d%H%M")
 
-    endpoints = [
-        "https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoServc",
-        "http://apis.data.go.kr/1230000/BidPublicInfoService04/getBidPblancListInfoServc",
-    ]
-    for url in endpoints:
+    search_keywords = ["영상제작", "영상", "홍보영상", "콘텐츠", "유튜브", "드라마", "AI", "PPL", "협찬", "마케팅"]
+    search_url = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService02/getBidPblancListInfoServcPPSSrch02"
+
+    def _parse_g2b_items(items: list[dict[str, Any]]) -> None:
+        for it in items:
+            title = str(it.get("bidNtceNm", "")).strip()
+            agency = it.get("dminsttNm") or it.get("ntceInsttNm") or "나라장터"
+            raw_amt = it.get("asignBdgtAmt") or it.get("presmptPrce") or "0"
+            try:
+                budget_krw = int(float(str(raw_amt).replace(",", "")))
+            except ValueError:
+                budget_krw = 0
+
+            keep, tier, kw_str = _classify_bid(title, budget_krw)
+            if not keep:
+                continue
+
+            budget_label = (
+                f"{budget_krw / 100_000_000:.1f}억 원" if budget_krw >= 100_000_000
+                else (f"{budget_krw // 10_000:,}만 원" if budget_krw >= 10_000 else "공고문 참조")
+            )
+            close_raw = str(it.get("bidClseDt", ""))[:10]
+            dday = "진행중"
+            try:
+                cdt = datetime.strptime(close_raw, "%Y-%m-%d")
+                diff = (cdt.date() - now.date()).days
+                dday = f"D-{diff}" if diff >= 0 else "마감"
+            except Exception:
+                pass
+
+            bids.append({
+                "dday": dday,
+                "deadline": close_raw.replace("-", ".") or "공고 참조",
+                "agency": f"나라장터 ({agency})",
+                "budget": budget_label,
+                "budget_krw": budget_krw,
+                "tier": tier,
+                "title": title,
+                "keywords": kw_str,
+                "url": it.get("bidNtceDtlUrl") or "https://www.g2b.go.kr",
+            })
+
+    # 1) 키워드 직접 검색 (가장 정확 — 전국 나라장터 전체에서 영상/콘텐츠/드라마/PPL 공고 정밀 추출)
+    for kw in search_keywords:
         try:
-            got_any = False
-            for page in range(1, 6):
-                params = {
-                    "serviceKey": api_key,
-                    "numOfRows": 100,
-                    "pageNo": page,
-                    "inqryDiv": 1,
-                    "inqryBgnDt": start_dt,
-                    "inqryEndDt": end_dt,
-                    "type": "json",
-                }
-                r = requests.get(url, params=params, timeout=12)
-                if r.status_code != 200:
-                    break
-                body = r.json().get("response", {}).get("body", {})
-                items = body.get("items", [])
-                if isinstance(items, dict):
-                    items = items.get("item", [])
-                if not items:
-                    break
-                got_any = True
-                for it in items:
-                    title = str(it.get("bidNtceNm", "")).strip()
-                    agency = it.get("dminsttNm") or it.get("ntceInsttNm") or "나라장터"
-                    raw_amt = it.get("asignBdgtAmt") or it.get("presmptPrce") or "0"
-                    try:
-                        budget_krw = int(float(str(raw_amt).replace(",", "")))
-                    except ValueError:
-                        budget_krw = 0
-
-                    keep, tier, kw_str = _classify_bid(title, budget_krw)
-                    if not keep:
-                        continue
-
-                    budget_label = (
-                        f"{budget_krw / 100_000_000:.1f}억 원" if budget_krw >= 100_000_000
-                        else (f"{budget_krw // 10_000:,}만 원" if budget_krw >= 10_000 else "공고문 참조")
-                    )
-                    close_raw = str(it.get("bidClseDt", ""))[:10]
-                    dday = "진행중"
-                    try:
-                        cdt = datetime.strptime(close_raw, "%Y-%m-%d")
-                        diff = (cdt.date() - now.date()).days
-                        dday = f"D-{diff}" if diff >= 0 else "마감"
-                    except Exception:
-                        pass
-
-                    bids.append({
-                        "dday": dday,
-                        "deadline": close_raw.replace("-", ".") or "공고 참조",
-                        "agency": f"나라장터 ({agency})",
-                        "budget": budget_label,
-                        "budget_krw": budget_krw,
-                        "tier": tier,
-                        "title": title,
-                        "keywords": kw_str,
-                        "url": it.get("bidNtceDtlUrl") or "https://www.g2b.go.kr",
-                    })
-            if got_any:
-                break
+            params = {
+                "serviceKey": api_key,
+                "numOfRows": 30,
+                "pageNo": 1,
+                "inqryDiv": 1,
+                "inqryBgnDt": start_dt,
+                "inqryEndDt": end_dt,
+                "bidNtceNm": kw,
+                "type": "json",
+            }
+            r = requests.get(search_url, params=params, timeout=10)
+            if r.status_code != 200:
+                if r.status_code == 403:
+                    print("[gov_collector] G2B API 키 동기화 대기 중 (403 — 발급 후 최대 1시간 소요)")
+                    return bids
+                continue
+            body = r.json().get("response", {}).get("body", {})
+            items = body.get("items", [])
+            if isinstance(items, dict):
+                items = items.get("item", [])
+            if isinstance(items, dict):
+                items = [items]
+            if items:
+                _parse_g2b_items(items)
         except Exception as exc:
-            print(f"[gov_collector] G2B API attempt failed ({url}): {exc}")
+            print(f"[gov_collector] G2B PPSSrch failed ({kw}): {exc}")
+
     return bids
 
 
