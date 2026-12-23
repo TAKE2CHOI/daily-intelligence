@@ -64,28 +64,31 @@ EXCLUDE_BID_WORDS = (
     "영상보안", "영상정보처리기기", "관제", "신호등", "하수도", "상수도", "청소", "경비", "급식", "폐기물",
     "유지보수", "유지관리", "학사행정", "화재대응", "항만", "ExaData", "Appliance",
     "민원상담시스템", "학습지원시스템", "통합운영시스템", "정보시스템", "전산", "네트워크",
-    "서버", "GIS", "ERP", "민원상담 창구", "평가운영", "포탈 유지", "오픈소스"
+    "서버", "GIS", "ERP", "민원상담 창구", "평가운영", "포탈 유지", "오픈소스",
+    "통학버스", "운송용역", "셔틀", "시설관리", "교육과정", "신입생", "입주기업", "임차", "공사", "설비"
+)
+
+PURE_CONTENT_REQUIRED = (
+    "영상제작", "영상 제작", "홍보영상", "홍보 영상", "동영상", "AI 영상", "인공지능 영상",
+    "콘텐츠", "유튜브", "뉴미디어", "SNS", "드라마", "웹드라마", "숏폼",
+    "PPL", "협찬", "간접광고", "브랜디드", "마케팅", "캠페인", "방송", "다큐", "크리에이터", "미디어룸"
 )
 
 
 def _classify_bid(title: str, budget_krw: int, relax_agency: bool = False) -> tuple[bool, str, str]:
-    if any(ex.lower() in title.lower() for ex in EXCLUDE_BID_WORDS):
+    t_low = title.lower()
+    if any(ex.lower() in t_low for ex in EXCLUDE_BID_WORDS):
         return False, "", ""
-    # 긴 복합 키워드 우선 매칭 ("AI 영상", "영상제작", "콘텐츠 제작" 등)
-    matched = [k for k in GOV_KEYWORDS if k.lower() in title.lower()]
-    extra_gov_kw = ["GPU", "공모", "지원", "용역", "제작", "위탁", "문화", "미디어", "글로벌"]
-    if not matched and relax_agency:
-        matched = [k for k in extra_gov_kw if k.lower() in title.lower()]
-    if not matched:
+    # 반드시 순수 영상제작·AI 영상·콘텐츠·유튜브·드라마·PPL·마케팅 핵심 키워드 1개 이상 포함
+    pure_hits = [k for k in PURE_CONTENT_REQUIRED if k.lower() in t_low]
+    if not pure_hits:
         return False, "", ""
 
+    matched = [k for k in GOV_KEYWORDS if k.lower() in t_low] or pure_hits
     if budget_krw >= GOV_MIN_BUDGET_KRW:
         return True, "1억+", " · ".join(matched[:3])
 
-    is_strategic = relax_agency or any(k.lower() in title.lower() for k in GOV_STRATEGIC_KEYWORDS)
-    if is_strategic:
-        return True, "전략추천", " · ".join(matched[:3])
-    return False, "", ""
+    return True, "전략추천", " · ".join(matched[:3])
 
 
 def _fetch_g2b_api(api_key: str) -> list[dict[str, Any]]:
