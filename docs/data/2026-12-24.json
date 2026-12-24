@@ -2,103 +2,63 @@
   "date": "2026-12-24",
   "weekday": "목",
   "dateLabel": "2026.12.24 (목) · 07:00 업데이트",
-  "generatedAt": "2026-12-24 12:44:32",
-  "addedAdsToday": 4,
+  "generatedAt": "2026-12-24 12:44:34",
+  "addedAdsToday": 0,
   "signals": [
     {
       "badge": "드라마",
       "color": "var(--purple)",
       "href": "#article-1",
       "title": "K콘텐츠 유통 넘어 공동제작·투자로…日 기업 5곳에 한류공로상",
-      "desc": "일본 기업 5곳이 한류 콘텐츠의 유통을 넘어 공동제작과 투자로 한류 확산에 기여해 한류공로상을 수상했다."
+      "desc": "일본 기업 5곳이 한류콘텐츠 유통을 넘어 공동제작·투자 등으로 한류 확산에 기여해 한류공로상을 수상했다."
     },
     {
       "badge": "AI",
       "color": "var(--blue)",
       "href": "#article-5",
       "title": "디에스티인터내셔날, 에임인텔리전스와 손잡고 AI 보안 시장 공략",
-      "desc": "디에스티인터내셔날이 에임인텔리전스와 협력해 AI 보안 시장 진출을 추진하고 있다."
+      "desc": "디에스티인터내셔날이 에임인텔리전스와 협력하여 AI 보안 시장 진출을 추진한다."
     },
     {
       "badge": "YT",
       "color": "var(--rose)",
       "href": "#article-9",
-      "title": "유튜브로 생계 유지 더 어려워진다",
-      "desc": "유튜브 콘텐츠 제작자들의 수익성이 악화되며 플랫폼에서 생계를 유지하기 점점 어려워지고 있다."
+      "title": "유튜브로 먹고 살기 더 힘들어진다",
+      "desc": "유튜브 크리에이터 수익화 정책 강화로 개인 크리에이터들의 실질적 수입 감소가 예상된다."
     },
     {
       "badge": "서울랜드",
       "color": "var(--amber)",
       "href": "#article-13",
-      "title": "서울랜드, 가족이 함께 즐기는 특별한 겨울 프로그램",
-      "desc": "서울랜드가 가족단위 방문객을 위한 겨울 시즌 특별 프로그램을 운영한다."
+      "title": "온 가족이 함께 즐기는 특별한 겨울…서울랜드",
+      "desc": "서울랜드가 가족 단위의 겨울 시즌 특별 프로그램을 준비했다."
     }
   ],
   "dramaMetrics": {
     "tvRatings": [
       {
-        "title": "사랑이온다",
-        "channel": "KBS2",
-        "group": "지상파 주간",
-        "rating": "16.6%",
-        "rating_val": 16.6,
-        "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EB%9E%91%EC%9D%B4%EC%98%A8%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
-        "title": "굿파트너2",
-        "channel": "SBS",
-        "group": "지상파 주간",
-        "rating": "14.9%",
-        "rating_val": 14.9,
-        "url": "https://search.daum.net/search?w=tot&q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
         "title": "엄마가미쳤어요",
         "channel": "KBS1",
-        "group": "지상파 주간",
-        "rating": "11.5%",
-        "rating_val": 11.5,
+        "group": "지상파 일간",
+        "rating": "11.7%",
+        "rating_val": 11.7,
         "url": "https://search.daum.net/search?w=tot&q=%EC%97%84%EB%A7%88%EA%B0%80%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "욕망의덫",
         "channel": "KBS2",
-        "group": "지상파 주간",
-        "rating": "8.9%",
-        "rating_val": 8.9,
+        "group": "지상파 일간",
+        "rating": "9.3%",
+        "rating_val": 9.3,
         "url": "https://search.daum.net/search?w=tot&q=%EC%9A%95%EB%A7%9D%EC%9D%98%EB%8D%AB%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
-        "title": "기프트",
-        "channel": "tvN",
-        "group": "케이블 주간",
-        "rating": "6.54%",
-        "rating_val": 6.54,
-        "url": "https://search.daum.net/search?w=tot&q=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "가족관계증명서",
         "channel": "MBC",
-        "group": "지상파 주간",
-        "rating": "5.5%",
-        "rating_val": 5.5,
+        "group": "지상파 일간",
+        "rating": "5.7%",
+        "rating_val": 5.7,
         "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
-        "title": "두번째시그널",
-        "channel": "tvN",
-        "group": "케이블 주간",
-        "rating": "5.49%",
-        "rating_val": 5.49,
-        "url": "https://search.daum.net/search?w=tot&q=%EB%91%90%EB%B2%88%EC%A7%B8%EC%8B%9C%EA%B7%B8%EB%84%90%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
-        "title": "문무",
-        "channel": "KBS2",
-        "group": "지상파 주간",
-        "rating": "5.3%",
-        "rating_val": 5.3,
-        "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EB%AC%B4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
         "title": "신의구슬",
@@ -109,19 +69,11 @@
         "url": "https://search.daum.net/search?w=tot&q=%EC%8B%A0%EC%9D%98%EA%B5%AC%EC%8A%AC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
-        "title": "크래시2",
-        "channel": "ENA",
-        "group": "케이블 주간",
-        "rating": "4.01%",
-        "rating_val": 4.01,
-        "url": "https://search.daum.net/search?w=tot&q=%ED%81%AC%EB%9E%98%EC%8B%9C2%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
         "title": "나인투식스",
         "channel": "SBS",
-        "group": "지상파 주간",
-        "rating": "3.8%",
-        "rating_val": 3.8,
+        "group": "지상파 일간",
+        "rating": "3.7%",
+        "rating_val": 3.7,
         "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EC%9D%B8%ED%88%AC%EC%8B%9D%EC%8A%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       },
       {
@@ -147,22 +99,6 @@
         "rating": "2.25%",
         "rating_val": 2.25,
         "url": "https://search.daum.net/search?w=tot&q=%ED%83%90%EC%A0%95%EB%93%A4%EC%9D%98%EC%98%81%EC%97%85%EB%B9%84%EB%B0%80%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
-        "title": "사운드트랙",
-        "channel": "KBS2",
-        "group": "지상파 주간",
-        "rating": "1.7%",
-        "rating_val": 1.7,
-        "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EC%9A%B4%EB%93%9C%ED%8A%B8%EB%9E%99%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
-      },
-      {
-        "title": "걸신강림",
-        "channel": "KBS1",
-        "group": "지상파 주간",
-        "rating": "0.4%",
-        "rating_val": 0.4,
-        "url": "https://search.daum.net/search?w=tot&q=%EA%B1%B8%EC%8B%A0%EA%B0%95%EB%A6%BC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
       }
     ],
     "ottDomestic": [
@@ -617,7 +553,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54UlZwc2hOQnpZQXg1bXRpdG5GYTE1dG9Fa1RselZzcDBrN01Zekw5SVhvZWRQRGxIX3pKYVRrQ2REZUwwRENRSGpjelo0VTZLekdMb2I1NDBoSnRGWFBJQ3RWNzI?oc=5",
       "raw_summary": "K콘텐츠 유통 넘어 공동제작·투자로…日 기업 5곳에 한류공로상 디지털데일리",
       "id": 1,
-      "summary": "일본 기업 5곳이 한류 콘텐츠의 유통을 넘어 공동제작과 투자로 한류 확산에 기여해 한류공로상을 수상했다."
+      "summary": "일본 기업 5곳이 한류콘텐츠 유통을 넘어 공동제작·투자 등으로 한류 확산에 기여해 한류공로상을 수상했다."
     },
     {
       "group": "drama",
@@ -631,7 +567,7 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEVPazlTVUxNNGhyVEFDRlk3ZFRLZE91OXowMllJbExrRGdzNW0yZEhRWEt2ODBYSGJRQWZ4a0llZFJPTEpTQ09yTzZkUkdqcEdncEtyS2pwdWhzSUktaXdLVGJQdUYzazZQeHhvZDJQWkMwVUpnNjhKTEZUNkwwVw?oc=5",
       "raw_summary": "김윤석·전도연·한소희… tvN, 내년 안방극장 꽉 채운다 이데일리",
       "id": 2,
-      "summary": "tvN이 김윤석, 전도연, 한소희 등 주요 배우들이 출연하는 드라마로 내년 프로그래밍을 충실히 구성할 예정이다."
+      "summary": "tvN이 김윤석, 전도연, 한소희 등 주연 배우들이 출연한 굵직한 드라마들을 내년에 편성할 예정이다."
     },
     {
       "group": "drama",
@@ -645,7 +581,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HS1BGeDZFUlFJUjFXbEFNLXkxaEZaeDdmdjg0OTRtQ0xZWWJXUTFldURtX01xWm9VLVpDYmZXMGwxbjVzNVlBRWtyRU0xV214RXdHSDdROGtVWEVmc09BV2hNay1ldw?oc=5",
       "raw_summary": "소지섭·최대훈·손나은·서수민, `최고 시청률 23.1%` 김부장 주역들이 한 자리에 마이데일리",
       "id": 3,
-      "summary": "최고 시청률 23.1%를 기록한 드라마 '김부장'의 주역 배우들이 한자리에 모여 성공을 함께 축하했다."
+      "summary": "최고 시청률 23.1%를 기록한 드라마 '김부장'의 소지섭, 최대훈, 손나은, 서수민 주역들이 한자리에 모였다."
     },
     {
       "group": "drama",
@@ -659,7 +595,7 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkSUM1VkRFb3o3emhMb21YbmJ3WU5FeEZTczNWc0tCcjdmbXdrV204bzNRM1I2MXd3VTRzUkpFVTBzZFlTYXhEdGtVSk41WWc?oc=5",
       "raw_summary": "스튜디오쏠쏠, 차입 없이 168억 드라마 제작…본업 수익성 개선 딜사이트",
       "id": 4,
-      "summary": "스튜디오쏠쏠이 차입금 없이 168억 규모 드라마를 제작하며 본업 수익성을 개선하고 있다."
+      "summary": "스튜디오쏠쏠이 차입금 없이 168억 규모의 드라마를 제작하며 본업 수익성을 개선했다."
     },
     {
       "group": "ai",
@@ -673,7 +609,7 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VVk3eGxaSERWbHhEOS1Ld0k1dVdxejNIR3hVSmNsd29xeTNlTW5nOHlaMkc2UllubzZSdTNxOXNydDBIZ2dReks0c3lSUQ?oc=5",
       "raw_summary": "디에스티인터내셔날, 에임인텔리전스와 손잡고 AI 보안 시장 공략 전자신문",
       "id": 5,
-      "summary": "디에스티인터내셔날이 에임인텔리전스와 협력해 AI 보안 시장 진출을 추진하고 있다."
+      "summary": "디에스티인터내셔날이 에임인텔리전스와 협력하여 AI 보안 시장 진출을 추진한다."
     },
     {
       "group": "ai",
@@ -701,7 +637,7 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TZFVXQjdyZE5tTFBnMEp1OVlJZ2lIM200RHB2WmhNWTRfU01zanQ3MlM5S3h2N1VpSmFlQWtYbGt2R3c2ekVFVWZCZUEzZ05uQUxzLTU5d0RyVnpmQnZiTTFMdE5EdmpIVTNGNw?oc=5",
       "raw_summary": "[A I트렌드] EBS '다큐프라임-AI 사피엔스', 초지능 시대의 가능성과 위협 조명하며 5부작 마무리 外 베이비뉴스",
       "id": 7,
-      "summary": "EBS의 다큐멘터리 '다큐프라임-AI 사피엔스'가 초지능 시대의 기회와 위험을 다루며 5부작을 완결했다."
+      "summary": "EBS의 '다큐프라임-AI 사피엔스'가 초지능 시대의 가능성과 위협을 다루며 5부작을 완결했다."
     },
     {
       "group": "ai",
@@ -711,11 +647,11 @@
       "source": "팍스경제TV",
       "trusted": false,
       "date": "2026.12.23",
-      "title": "코스닥 입성한 제논, AI 에이전트 마켓플레이스 추진…내년 개인 비서 서비스 예정",
+      "title": "코스닥 입성 제논, AI 에이전트 마켓플레이스 추진…내년엔 개인 비서도",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4WVhLemNMUl9SYlRSY0NoVDV3XzdGZ2FGNG10UXhnOXZLdDd0QXd1R3JMNTM1ZDhZQWx1YmdtamtrTExUZHotaGJaU0FXRlFuSkoyeV9rQ29IZGtGMWp6RmlsYmlYOGdh?oc=5",
       "raw_summary": "[1분영상] ‘코스닥 입성’ 제논, AI 에이전트 마켓플레이스 추진…내년엔 개인 비서도 팍스경제TV",
       "id": 8,
-      "summary": "제논이 코스닥 상장 후 AI 에이전트 마켓플레이스를 추진하며, 내년에는 개인 비서 기능을 출시할 계획이다."
+      "summary": "제논이 코스닥 상장을 앞두고 AI 에이전트 마켓플레이스 사업을 추진 중이며, 내년에는 개인 비서 서비스 출시를 계획 중이다."
     },
     {
       "group": "youtube",
@@ -725,11 +661,11 @@
       "source": "디지털데일리",
       "trusted": true,
       "date": "2026.12.22",
-      "title": "유튜브로 생계 유지 더 어려워진다",
+      "title": "유튜브로 먹고 살기 더 힘들어진다",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oNTcwQkRPRGkzSWRQQ2s1QzZZdGt2Mld4UFdkMFFXWHZzV2theW1HOVpJVW1CbGREeDJvOW01WjJpOEE1YjRseWpUb2tOTzhfZGhmYTNRLUh0TVQ1czY5am9JMTk?oc=5",
       "raw_summary": "유튜브로 먹고 살기 더 힘들어진다 [IT클로즈업] 디지털데일리",
       "id": 9,
-      "summary": "유튜브 콘텐츠 제작자들의 수익성이 악화되며 플랫폼에서 생계를 유지하기 점점 어려워지고 있다."
+      "summary": "유튜브 크리에이터 수익화 정책 강화로 개인 크리에이터들의 실질적 수입 감소가 예상된다."
     },
     {
       "group": "youtube",
@@ -739,11 +675,11 @@
       "source": "매일경제",
       "trusted": true,
       "date": "2026.12.22",
-      "title": "내년 유튜브에서 달라지는 6가지, 쇼츠 수익화 어려워져",
+      "title": "쇼츠로 돈 벌기 힘들어져요…내년 유튜브서 달라지는 6가지",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTa2h4Z0hHYlNaTFEwMms0ZTVPRzh5TmFEZVNEdDhmUElMX1FJOS1oN1ZQLW80S3hsd0djczRRbTVoUk14X2J4dTF1enlrUQ?oc=5",
       "raw_summary": "“쇼츠로 돈 벌기 힘들어져요”…내년 유튜브서 달라지는 6가지 [더인플루언서] 매일경제",
       "id": 10,
-      "summary": "유튜브가 내년 정책을 변경하면서 쇼츠 수익 창출이 더욱 어려워질 것으로 예상된다."
+      "summary": "유튜브가 내년부터 쇼츠 수익화 조건을 강화하고 플랫폼 정책을 6가지로 변경할 예정이다."
     },
     {
       "group": "youtube",
@@ -753,11 +689,11 @@
       "source": "연합뉴스 한민족센터",
       "trusted": true,
       "date": "2026.12.23",
-      "title": "HD건설기계 통합법인 출범 캠페인, 유튜브 광고대상 최종후보 선정",
+      "title": "HD건설기계 통합법인 출범 캠페인, 유튜브 광고대상 최종후보에",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrSUdGaEtCSklQTmdkTzBaTDJrWlBfc0dZcG1sTFlIaS04ajdJQVN4SnAwLU42bWl5eHQ2RVdoQkxvQlJHNTRkdVZWYW1yMUpvdlV0enA1bXZORmNUTFVpcTBLTFV4Q3M5cGpLbDFUU0k2RE1u?oc=5",
       "raw_summary": "HD건설기계 통합법인 출범 캠페인, 유튜브 광고대상 최종후보에 연합뉴스 한민족센터",
       "id": 11,
-      "summary": "HD건설기계의 통합법인 출범 캠페인이 유튜브 광고대상의 최종후보로 선정되었다."
+      "summary": "HD건설기계의 통합법인 출범 캠페인이 유튜브 광고대상 최종 후보로 선정되었다."
     },
     {
       "group": "youtube",
@@ -767,11 +703,11 @@
       "source": "오픈애즈",
       "trusted": true,
       "date": "2026.12.23",
-      "title": "2027년 전망: AI는 쇼핑 보조, 유튜브·인스타는 TV로 진화",
+      "title": "2027 준비하기 2: 2027 전망, AI는 쇼핑을 돕고 유튜브·인스타는 TV로 간다",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UdWFrT3o2WTBoWHNRQWI4bkZiTFNrbHJkWkpqbFgzdUJSaWZDSzdwZjgzZHNPX3BSblI5TEhUbjFRYWZPN1hxVVI4OWZzYkZkOEs5UXZYVlNpZjJVM0lFd195SS0xUFd5cUJNY3V3?oc=5",
       "raw_summary": "[2027 준비하기 2] 2027 전망, AI는 쇼핑을 돕고 유튜브·인스타는 TV로 간다 오픈애즈",
       "id": 12,
-      "summary": "2027년에는 AI가 쇼핑 보조 역할을 하고, 유튜브와 인스타그램이 TV 플랫폼으로 확대될 것으로 예측된다."
+      "summary": "2027년에는 AI가 쇼핑 보조 역할을 하고, 유튜브와 인스타그램이 TV 플랫폼으로 진화할 것으로 전망된다."
     },
     {
       "group": "etc",
@@ -781,11 +717,11 @@
       "source": "뉴시스",
       "trusted": true,
       "date": "2026.12.19",
-      "title": "서울랜드, 가족이 함께 즐기는 특별한 겨울 프로그램",
+      "title": "온 가족이 함께 즐기는 특별한 겨울…서울랜드",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZSXhnZ1ZONWdqaGgzOW9lVGVMTGJIVDhlZUQxNWR6M0tjRDEyTE9qUzltbktQc0ZiY0UwaE1IclR6aUtDRlNnd1V6RVVsZVFtQTVIdUFxOVNDZFRFQ2txQdIBeEFVX3lxTE55akdjS0ExS1VhT29CR2tiZlBhOGtjdnZfS0l0Vm5qZkFVY1VUY2tQb3FtNnY3Zm9oeHR1aHNjVXRZNGtBNlY4ZnBNSm1SeFlrN2w3MEhKSWo2XzlOR0d6VGIydjZPNGlTbExONFdUV1JXNmJLV3NZdA?oc=5",
       "raw_summary": "온 가족이 함께 즐기는 특별한 겨울…서울랜드 뉴시스",
       "id": 13,
-      "summary": "서울랜드가 가족단위 방문객을 위한 겨울 시즌 특별 프로그램을 운영한다."
+      "summary": "서울랜드가 가족 단위의 겨울 시즌 특별 프로그램을 준비했다."
     },
     {
       "group": "etc",
@@ -795,11 +731,11 @@
       "source": "전자신문",
       "trusted": true,
       "date": "2026.12.21",
-      "title": "서울랜드 17일 크리스마스 마켓 오픈, 할로윈과 이색 조합",
+      "title": "서울랜드, 17일 크리스마스 마켓 오픈…할로윈과 이색 조합",
       "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNQUVUV0RKWHNHQXJmXzhFVlRuOHVfb05xQjFSekN0eDF4RlhkLTBEbjU0elMtclN3dnBoUTNWZ2tqZzVja1FobTlWRm4tc2djQ2psR040QTFrNVZxaEYzMC15dVltRm5NOGxqR1NCc29xVmh0VDVvMUZ0RWc5bU56bWtRVmp4NzJhTk50TWtsTVFZNVdHc1VaUHdVcXpuQURoLXNjXzdlbE5rdjVpejJkclNDckk5Ymptak56RWtETlFibVNrM0loTTAwSk1fLTRtamQyQk14RC1SaGJ2U00tRng3TnFIX3ZTM2NWVEt4alhDZ041a2hpSU5VX2d4M0c3ZjdhY0Ffb3B1R0hQTnB6cXhLVVBUV0RNMW9IdURGMHZZdHphTGl0ZG11VWRELWFldFdvVUdtWlozY1dRbXZDMnRBZkU0b2t6YUJPMW9HbFZGOVlxVUdEN0dLXzU3Um15NjdWX19XQjNnckw5elpmQnI2RmM2T1RBelNHNmlPUk9nbUw2eGg5ejFMcXlId25SR3BtVzI3YkNIbUJJNzI2MXBueFNDVWZ5S1Y1NXdwYXI2dkR6UlhJY2ctam53TUdYLVFvQUdTdjlNSUR0cEpjMF94TmVpZGZsQWNDVE5pTU8zcm1tRFdsemlBVXBIMlJTejA2X21HVll6eGMxZHRjZUF0cWxYZ2lMWVU3VGdIVEcxUFozT3p1OFhmdHJ4R013aV9pQ1NUTTFfczY2YmZ5ZEU0RExvX0U0V2dsRG1EUDlCb3l3OUt5R3BpS3B3MkVSNWV5NE9NNXBCeG1wLWpJNW9HZnV0Yy1RUEJDcWduRVJPcTVKcGRzVDZLM3oyVENZeVQ1WXZhZU1kZVB6VmIxdUdMTi1zWVFKaENxYzlNRm5zUFlvaVRPcXFEZzRnUHlUVEtwbFZ4cnRtV2NXel94WVlrVEVlUl83cXJIVTdDZjk1aUtLS2pFdDlFVlNCZDNjU2dkZlRjUFNWdmFGdXVvY292dlU2cjEzMFZ5MnBMUi1JdnUwejRv?oc=5",
       "raw_summary": "서울랜드, 17일 크리스마스 마켓 오픈…할로윈과 이색 조합 전자신문",
       "id": 14,
-      "summary": "서울랜드가 17일 크리스마스 마켓을 오픈하며 할로윈 테마와 조화시킨 이색 구성을 선보인다."
+      "summary": "서울랜드가 17일 크리스마스 마켓을 개장하며 할로윈과 크리스마스를 이색적으로 조합한다."
     },
     {
       "group": "etc",
@@ -809,7 +745,7 @@
       "source": "여행레저신문",
       "trusted": false,
       "date": "2026.12.17",
-      "title": "서울랜드 크리스마스 축제, 산타 보물찾기·불꽃쇼 개최",
+      "title": "서울랜드 크리스마스 축제, 24~25일 산타 보물찾기와 불꽃쇼 개최",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0tuMHd1SS1CeGFzQnBMV24xdlNuMHJNbEk4UHpMNHJ2U3ZkLUdobXQweDdJb2k2aW9ERDk4TEdocXFXUW9GZm5sWmNIZlQwdzdadVkyRmk5bFRSZ3JSVWgzUXpDU0V5NmJmX3ZfN2thZGlUZm5ZOThvWnQ1Y1NXNjZwZUtJdw?oc=5",
       "raw_summary": "서울랜드 크리스마스 축제, 24~25일 산타 보물찾기와 불꽃쇼…KT 회원 종일권 1만 5천 원 여행레저신문",
       "id": 15,
@@ -823,11 +759,11 @@
       "source": "TechCrunch AI",
       "trusted": true,
       "date": "2026.12.23",
-      "title": "샘 알트만, AI 안전 감시 위한 연방기관 설립 제안",
+      "title": "샘 알트만, AI 안전 감시 위한 연방 기구 신설 제안",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "raw_summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "id": 16,
-      "summary": "OpenAI CEO 샘 알트만이 AI 안전 관리를 위해 연방정부 차원의 새로운 기관 설립을 제안했다. 그는 'AI 모델이 중요한 분야에서 인간을 능가한다'고 주장했다."
+      "summary": "OpenAI CEO 샘 알트만은 AI 모델이 인간보다 뛰어난 영역이 있으므로 AI 안전을 감시할 연방 기구 설립이 필요하다고 주장했다."
     },
     {
       "group": "drama",
@@ -837,11 +773,11 @@
       "source": "Variety Digital",
       "trusted": true,
       "date": "2026.12.23",
-      "title": "매튜 머서, 크리티컬 롤 영화화·워프레임·킹덤하츠 4 참여",
+      "title": "매튜 머서, 크리티컬 롤 영화화 및 워프레임 신작 참여",
       "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/",
       "raw_summary": "Critical Role star Matthew Mercer has had a considerable amount of work going on away from the D&D table this year. From his roles in the recently released “The Legend of Zelda: Ocarina of Time” remake and “Warframe” game update “Tau” to the announcements that he’s joining the upcoming “Kingdom Hearts 4″ and developing a […]",
       "id": 17,
-      "summary": "크리티컬 롤 배우 매튜 머서가 젤다 리메이크, 워프레임 게임, 크리티컬 롤 영화화 등 다양한 프로젝트에 참여 중이다."
+      "summary": "크리티컬 롤의 배우 매튜 머서는 최근 젤다 오카리나 오브 타임 리메이크와 워프레임 신작 '타우'에 참여했으며 추가 프로젝트를 진행 중이다."
     }
   ],
   "channels": [
@@ -857,7 +793,7 @@
       "video_title": "또간집 사상 최초 💥연장전💥 풍자 자존심 걸고 영종도 끝까지 갑니다. | 또간집 EP.115",
       "video_url": "https://www.youtube.com/watch?v=dRCJikQSF2g",
       "guest": "풍자",
-      "feature": "5년 만의 연장전으로 영종도 맛집 최종 검증",
+      "feature": "5년 만의 연장전, 영종도 맛집 재검증으로 최종 1등 찾기",
       "ad_type": "PPL+커머스",
       "ad_brand": "브라운물티슈",
       "ad_industry": "브랜드/소비재",
@@ -869,7 +805,7 @@
       "channel": "채널십오야",
       "channel_url": "https://www.youtube.com/@15ya_egg",
       "subscribers": "구독자 762만명",
-      "views": "조회수 43.3만회",
+      "views": "조회수 43.4만회",
       "published": "스트리밍 시간: 15시간 전",
       "video_id": "FOYdx0ukTg0",
       "video_title": "[라이브] 찰스엔터&고재영과 함께하는 크리스마스 라이브",
@@ -885,15 +821,15 @@
       "tier": "메가",
       "tierLabel": "메가 (수업로드→목리포트)",
       "channel": "Mhz 므흐즈: MBC RADIO",
-      "channel_url": "https://www.youtube.com/@radiombc",
-      "subscribers": "집계중",
+      "channel_url": "https://www.youtube.com/@PaniBottle",
+      "subscribers": "구독자 261만명",
       "views": "조회수 1.6만회",
       "published": "18시간 전",
       "video_id": "CsJOjI0oMM8",
       "video_title": "[하이라이트] 여행 유튜버✈ 3대장 빠니보틀, 원지의하루, 곽튜브는 토크력도 남다름🤩 | #MBCRADIO #빠니보틀 #원지의하루 #곽튜브 | MBC 261217 방송 외",
       "video_url": "https://www.youtube.com/watch?v=CsJOjI0oMM8",
       "guest": "빠니보틀, 원지의하루, 곽튜브",
-      "feature": "여행 유튜버 3인방의 토크 하이라이트 모음",
+      "feature": "여행 유튜버 3인의 토크로 본 여행 콘텐츠 트렌드 분석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -904,14 +840,14 @@
       "tierLabel": "메가 (수업로드→목리포트)",
       "channel": "MMTG 문명특급",
       "channel_url": "https://www.youtube.com/@mmtg_official",
-      "subscribers": "구독자 204만명",
+      "subscribers": "집계중",
       "views": "조회수 71.0만회",
       "published": "2일 전",
       "video_id": "SQLXaS-wptw",
       "video_title": "[독점] 재재의 1:14 출장 인터뷰ㅣ✈️ MMTG SHOW (w. 해리 포터)",
       "video_url": "https://www.youtube.com/watch?v=SQLXaS-wptw",
       "guest": "재재",
-      "feature": "해리 포터 배우와의 독점 1:1 출장 인터뷰",
+      "feature": "해리포터 드라마 출장 인터뷰, 원작 배우들과 1:1 대면",
       "ad_type": "PPL",
       "ad_brand": "쿠팡플레이",
       "ad_industry": "이커머스",
@@ -926,11 +862,11 @@
       "views": "조회수 214.2만회",
       "published": "3일 전",
       "video_id": "Zp5JxbdBj_A",
-      "video_title": "자식은 부모 닮는다더니 곰자도 안정형 꼬순내 스타일이시다..",
+      "video_title": "2년 만에 약속 지키러 곰자랑 왔는데요",
       "video_url": "https://www.youtube.com/watch?v=Zp5JxbdBj_A",
-      "guest": "단독 진행",
-      "feature": "통신요금제 고민 해결 서비스 활용 일상 브이로그",
-      "ad_type": "PPL",
+      "guest": "곰자랑",
+      "feature": "2년 만의 재회, 통신요금제 최적화 서비스 추천",
+      "ad_type": "PPL+커머스",
       "ad_brand": "냅냅(nap nap)",
       "ad_industry": "브랜드/소비재",
       "description": "곰자랑 친해졌을까!?!?!?\n― ― ― ― ― ― ― ― ― ― ― ― ― ― ― ― ― ― ―\n통신 요금제도 골라야 할 것들이 너무 많은데 이제 신경 꺼!\n‘냅냅’ 하나로 요금제 뭘 고를지 고민 말고\n통신비 덜 쓴 만큼 포인트로 돌려받고 OTT 결제부터 기프티쇼 구매까지 원하는 곳에 써요\n \n요정재형 × 냅냅(nap nap) 특별 혜택!\n요정재형 전용 친구 초대코드로 냅냅 플랜 개통하고 최대 8,000P 받아 가세요!\n \n1. 요정재형 전용 친구 초대코드 : FAIRYJ (대문자 6자리)\n2. 냅냅 APP 다운로드 : https://napnap.onelink.me/JktG/oj70qg8h\n(위 링크로 접속하면 요정재형 친구 초대코드가 자동 입력되며, 링크 클릭 후 72시간 동안 자동 입력이 유효합니다.)\n \n📆 요정재형 초대코드 유효 기간: 12/20 00시 ~ 1/2 23시 59분(자정)까지 2주간 유효 (이후 사용 불가)\n🎁 제공 포인트 및 제공 시기\n▷ 회원 가입 : 가입 완료 즉시 3,000 포인트 제공\n▷ 회선 가입 : 개통 완료 15일 지난 후 5,000 포인트 제공\n \n※ 친구 초대 코드는 앱 회원 가입 및 회선 개통 시 사용 가능합니다.\n※ "
@@ -947,7 +883,7 @@
       "video_title": "창코나베 : '일본스모협회 공식 레시피'로 10,000칼로리 도전! (ちゃんこ鍋)",
       "video_url": "https://www.youtube.com/watch?v=8U-LLlNJm3s",
       "guest": "단독 진행",
-      "feature": "일본 스모협회 공식 레시피로 만드는 창코나베",
+      "feature": "일본스모협회 공식 레시피 창코나베 10,000칼로리 도전",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -959,13 +895,13 @@
       "channel": "승빠",
       "channel_url": "https://www.youtube.com/@swab85",
       "subscribers": "구독자 134만명",
-      "views": "조회수 13.1만회",
-      "published": "1일 전",
-      "video_id": "vhoDn2ZlRq0",
-      "video_title": "웨이파 부타노 가쿠니 마이야르 버전",
-      "video_url": "https://www.youtube.com/watch?v=vhoDn2ZlRq0",
+      "views": "조회수 16.1만회",
+      "published": "19시간 전",
+      "video_id": "2ISAQWw8uBE",
+      "video_title": "맘스터치 옛날치킨 & 처갓집 페퍼크런치 신상리뷰",
+      "video_url": "https://www.youtube.com/watch?v=2ISAQWw8uBE",
       "guest": "단독 진행",
-      "feature": "일본식 돼지고기 요리 웨이파 부타노 가쿠니",
+      "feature": "맘스터치·처갓집 신제품(옛날치킨, 페퍼크런치) 리뷰",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -983,9 +919,9 @@
       "video_title": "고기깡패 셰프가 스테이크 굽는법",
       "video_url": "https://www.youtube.com/watch?v=bIkSXRpoqtw",
       "guest": "데이비드 리 셰프",
-      "feature": "흑백요리사 출연 셰프의 스테이크 굽는 노하우",
+      "feature": "흑백요리사 출연 셰프의 스테이크 굽는 법과 노하우 공개",
       "ad_type": "PPL+커머스",
-      "ad_brand": "정육왕, 군몽",
+      "ad_brand": "정육왕 고단백 돼지안심 소세지, 부대찌개",
       "ad_industry": "플랫폼/IT",
       "description": "흑백요리사에 고기깡패로 출연했던 데이비드 리 셰프\n군몽을 운영하며 터득한 스테이크 굽는 노하우와 스토리를\n공유합니다.\n\n✔️ \"데이비드 리 셰프 군몽\" 위치 정보\n네이버 : https://naver.me/FJbXjwaj\n\n✔️본 영상은 협찬&광고 해당사항이 없습니다.\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n\n✔️ \"정육왕XWMM 1KG 부대찌개\" 구매 정보\n네이버 스토어 : https://smartstore.naver.com/wmm_market/category/5ed9d8e0fa1c460c99ae470abbc7e845?cp=1\n\n✔️ \"정육왕 고단백 돼지안심 소세지\" 구매 정보\n네이버 스토어 :  https://smartstore.naver.com/meat183/products/11702262818\n1팩 단백질 함량 35g !! 헬스, 건강, 다이어트, 식단을 위해 만든\n닭가슴살 소세지 보다 훨씬 맛있는 고단백 돼지안심 소세지.\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n✔️인스타그램 - https://www.instagram.com/meat.creator/\n✔️메일 - zzanggem@naver.com"
     },
@@ -994,14 +930,14 @@
       "tierLabel": "vs 뭐먹사 (분식/신상비교)",
       "channel": "떡볶퀸 Tteokbokqueen",
       "channel_url": "https://www.youtube.com/@Tteokbokqueen",
-      "subscribers": "구독자 65.7만명",
+      "subscribers": "집계중",
       "views": "조회수 7.4만회",
       "published": "17시간 전",
       "video_id": "k8oESk7LoA8",
       "video_title": "마라탕집 사장님들이 싫어하는 두끼 근황",
       "video_url": "https://www.youtube.com/watch?v=k8oESk7LoA8",
       "guest": "단독 진행",
-      "feature": "마라탕 무한리필 도전과 마라샹궈 먹방",
+      "feature": "마라탕 무한리필 도전, 사장님들이 싫어하는 고객 근황",
       "ad_type": "PPL",
       "ad_brand": "KB",
       "ad_industry": "금융/카드",
@@ -1018,8 +954,8 @@
       "video_id": "CGxjPJ2Z-aQ",
       "video_title": "\"숨통 틔우는 느낌이었는데\"…리센느 원이, 장기 휴방에 '눈물' [지금이뉴스] / YTN",
       "video_url": "https://www.youtube.com/watch?v=CGxjPJ2Z-aQ",
-      "guest": "원이(리센느)",
-      "feature": "그룹 리센느 유튜브 채널 장기 휴방 이유 공개",
+      "guest": "리센느 원이",
+      "feature": "K팝 그룹의 유튜브 채널 장기 휴방 선언과 근황 토로",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -1037,7 +973,7 @@
       "video_title": "[EN] 제4회 핑계고 시상식ㅣEP.125",
       "video_url": "https://www.youtube.com/watch?v=SgA9TnYXv_k",
       "guest": "단독 진행",
-      "feature": "제4회 핑계고 시상식으로 연말 추억 나누기",
+      "feature": "제4회 핑계고 시상식, 한 해의 추억과 감사 담은 시즌 마무리",
       "ad_type": "PPL",
       "ad_brand": "써브웨이",
       "ad_industry": "브랜드/소비재",
