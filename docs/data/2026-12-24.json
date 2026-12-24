@@ -1,0 +1,2410 @@
+{
+  "date": "2026-12-24",
+  "weekday": "목",
+  "dateLabel": "2026.12.24 (목) · 07:00 업데이트",
+  "generatedAt": "2026-12-24 12:44:32",
+  "addedAdsToday": 4,
+  "signals": [
+    {
+      "badge": "드라마",
+      "color": "var(--purple)",
+      "href": "#article-1",
+      "title": "K콘텐츠 유통 넘어 공동제작·투자로…日 기업 5곳에 한류공로상",
+      "desc": "일본 기업 5곳이 한류 콘텐츠의 유통을 넘어 공동제작과 투자로 한류 확산에 기여해 한류공로상을 수상했다."
+    },
+    {
+      "badge": "AI",
+      "color": "var(--blue)",
+      "href": "#article-5",
+      "title": "디에스티인터내셔날, 에임인텔리전스와 손잡고 AI 보안 시장 공략",
+      "desc": "디에스티인터내셔날이 에임인텔리전스와 협력해 AI 보안 시장 진출을 추진하고 있다."
+    },
+    {
+      "badge": "YT",
+      "color": "var(--rose)",
+      "href": "#article-9",
+      "title": "유튜브로 생계 유지 더 어려워진다",
+      "desc": "유튜브 콘텐츠 제작자들의 수익성이 악화되며 플랫폼에서 생계를 유지하기 점점 어려워지고 있다."
+    },
+    {
+      "badge": "서울랜드",
+      "color": "var(--amber)",
+      "href": "#article-13",
+      "title": "서울랜드, 가족이 함께 즐기는 특별한 겨울 프로그램",
+      "desc": "서울랜드가 가족단위 방문객을 위한 겨울 시즌 특별 프로그램을 운영한다."
+    }
+  ],
+  "dramaMetrics": {
+    "tvRatings": [
+      {
+        "title": "사랑이온다",
+        "channel": "KBS2",
+        "group": "지상파 주간",
+        "rating": "16.6%",
+        "rating_val": 16.6,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EB%9E%91%EC%9D%B4%EC%98%A8%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "굿파트너2",
+        "channel": "SBS",
+        "group": "지상파 주간",
+        "rating": "14.9%",
+        "rating_val": 14.9,
+        "url": "https://search.daum.net/search?w=tot&q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "엄마가미쳤어요",
+        "channel": "KBS1",
+        "group": "지상파 주간",
+        "rating": "11.5%",
+        "rating_val": 11.5,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%97%84%EB%A7%88%EA%B0%80%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "욕망의덫",
+        "channel": "KBS2",
+        "group": "지상파 주간",
+        "rating": "8.9%",
+        "rating_val": 8.9,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%9A%95%EB%A7%9D%EC%9D%98%EB%8D%AB%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "기프트",
+        "channel": "tvN",
+        "group": "케이블 주간",
+        "rating": "6.54%",
+        "rating_val": 6.54,
+        "url": "https://search.daum.net/search?w=tot&q=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "가족관계증명서",
+        "channel": "MBC",
+        "group": "지상파 주간",
+        "rating": "5.5%",
+        "rating_val": 5.5,
+        "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "두번째시그널",
+        "channel": "tvN",
+        "group": "케이블 주간",
+        "rating": "5.49%",
+        "rating_val": 5.49,
+        "url": "https://search.daum.net/search?w=tot&q=%EB%91%90%EB%B2%88%EC%A7%B8%EC%8B%9C%EA%B7%B8%EB%84%90%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "문무",
+        "channel": "KBS2",
+        "group": "지상파 주간",
+        "rating": "5.3%",
+        "rating_val": 5.3,
+        "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EB%AC%B4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "신의구슬",
+        "channel": "JTBC",
+        "group": "종편 주간",
+        "rating": "5%",
+        "rating_val": 5.0,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%8B%A0%EC%9D%98%EA%B5%AC%EC%8A%AC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "크래시2",
+        "channel": "ENA",
+        "group": "케이블 주간",
+        "rating": "4.01%",
+        "rating_val": 4.01,
+        "url": "https://search.daum.net/search?w=tot&q=%ED%81%AC%EB%9E%98%EC%8B%9C2%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "나인투식스",
+        "channel": "SBS",
+        "group": "지상파 주간",
+        "rating": "3.8%",
+        "rating_val": 3.8,
+        "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EC%9D%B8%ED%88%AC%EC%8B%9D%EC%8A%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "강적들",
+        "channel": "TV조선",
+        "group": "종편 주간",
+        "rating": "3.33%",
+        "rating_val": 3.33,
+        "url": "https://search.daum.net/search?w=tot&q=%EA%B0%95%EC%A0%81%EB%93%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "악인취재기",
+        "channel": "JTBC",
+        "group": "종편 주간",
+        "rating": "2.61%",
+        "rating_val": 2.61,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%95%85%EC%9D%B8%EC%B7%A8%EC%9E%AC%EA%B8%B0%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "탐정들의영업비밀",
+        "channel": "채널A",
+        "group": "종편 주간",
+        "rating": "2.25%",
+        "rating_val": 2.25,
+        "url": "https://search.daum.net/search?w=tot&q=%ED%83%90%EC%A0%95%EB%93%A4%EC%9D%98%EC%98%81%EC%97%85%EB%B9%84%EB%B0%80%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "사운드트랙",
+        "channel": "KBS2",
+        "group": "지상파 주간",
+        "rating": "1.7%",
+        "rating_val": 1.7,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EC%9A%B4%EB%93%9C%ED%8A%B8%EB%9E%99%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "걸신강림",
+        "channel": "KBS1",
+        "group": "지상파 주간",
+        "rating": "0.4%",
+        "rating_val": 0.4,
+        "url": "https://search.daum.net/search?w=tot&q=%EA%B1%B8%EC%8B%A0%EA%B0%95%EB%A6%BC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      }
+    ],
+    "ottDomestic": [
+      {
+        "platform": "Netflix (넷플릭스)",
+        "color": "#E50914",
+        "items": [
+          {
+            "rank": 1,
+            "title": "천천히 강렬하게",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 2,
+            "title": "굿파트너2",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 3,
+            "title": "기프트",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 4,
+            "title": "문무",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EB%AC%B4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 5,
+            "title": "100일의 거짓말",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=100%EC%9D%BC%EC%9D%98%20%EA%B1%B0%EC%A7%93%EB%A7%90%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 6,
+            "title": "나인 투 식스",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EC%9D%B8%20%ED%88%AC%20%EC%8B%9D%EC%8A%A4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 7,
+            "title": "계약결혼",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B3%84%EC%95%BD%EA%B2%B0%ED%98%BC%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          }
+        ]
+      },
+      {
+        "platform": "Disney+ (디즈니+)",
+        "color": "#113CCF",
+        "items": [
+          {
+            "rank": 1,
+            "title": "크래시2 : 분노의 도로",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%ED%81%AC%EB%9E%98%EC%8B%9C2%20%3A%20%EB%B6%84%EB%85%B8%EC%9D%98%20%EB%8F%84%EB%A1%9C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 2,
+            "title": "라이어",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%9D%BC%EC%9D%B4%EC%96%B4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 3,
+            "title": "재혼 황후",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EC%9E%AC%ED%98%BC%20%ED%99%A9%ED%9B%84%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 4,
+            "title": "파이널 테이블",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%ED%8C%8C%EC%9D%B4%EB%84%90%20%ED%85%8C%EC%9D%B4%EB%B8%94%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 5,
+            "title": "21세기 대군부인",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=21%EC%84%B8%EA%B8%B0%20%EB%8C%80%EA%B5%B0%EB%B6%80%EC%9D%B8%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 6,
+            "title": "티처스3 : 재수전쟁",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%ED%8B%B0%EC%B2%98%EC%8A%A43%20%3A%20%EC%9E%AC%EC%88%98%EC%A0%84%EC%9F%81%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 7,
+            "title": "전현무계획4",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EC%A0%84%ED%98%84%EB%AC%B4%EA%B3%84%ED%9A%8D4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          }
+        ]
+      },
+      {
+        "platform": "TVING (티빙)",
+        "color": "#FF153C",
+        "items": [
+          {
+            "rank": 1,
+            "title": "두번째 시그널",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%91%90%EB%B2%88%EC%A7%B8%20%EC%8B%9C%EA%B7%B8%EB%84%90%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 2,
+            "title": "기프트",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 3,
+            "title": "문무",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EB%AC%B4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 4,
+            "title": "미스터트롯4",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 5,
+            "title": "100일의 거짓말",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=100%EC%9D%BC%EC%9D%98%20%EA%B1%B0%EC%A7%93%EB%A7%90%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 6,
+            "title": "가족관계증명서",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 7,
+            "title": "그냥 사람 친구",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B7%B8%EB%83%A5%20%EC%82%AC%EB%9E%8C%20%EC%B9%9C%EA%B5%AC%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          }
+        ]
+      }
+    ],
+    "ottGlobal": [
+      {
+        "platform": "Netflix 글로벌 (비영어 · K-드라마)",
+        "color": "#E50914",
+        "items": [
+          {
+            "rank": 1,
+            "title": "Grifters: Season 1",
+            "meta": "조회 7,500,000 · 2주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Grifters%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 2,
+            "title": "Tantara: Limited Series",
+            "meta": "조회 3,000,000 · 2주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Tantara%3A%20Limited%20Series%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 3,
+            "title": "Hide and See!: Limited Series",
+            "meta": "조회 2,500,000 · 1주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Hide%20and%20See%21%3A%20Limited%20Series%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 4,
+            "title": "Million Dollar Secret: Mexico: Season 1",
+            "meta": "조회 2,200,000 · 1주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Million%20Dollar%20Secret%3A%20Mexico%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 5,
+            "title": "The Cage: Season 2",
+            "meta": "조회 1,800,000 · 1주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=The%20Cage%3A%20Season%202%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 6,
+            "title": "Alicia's Law: Season 1",
+            "meta": "조회 1,800,000 · 6주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Alicia%27s%20Law%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 7,
+            "title": "The Riot: Season 1",
+            "meta": "조회 1,600,000 · 2주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=The%20Riot%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          }
+        ]
+      },
+      {
+        "platform": "Netflix 글로벌 (영어권 TV)",
+        "color": "#15171C",
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Murder of JonBenét Ramsey: Limited Series",
+            "meta": "조회 12,000,000 · 2주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=The%20Murder%20of%20JonBen%C3%A9t%20Ramsey%3A%20Limited%20Series%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 2,
+            "title": "Trinity: Season 1",
+            "meta": "조회 3,700,000 · 3주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Trinity%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 3,
+            "title": "From: Season 1",
+            "meta": "조회 3,700,000 · 6주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=From%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 4,
+            "title": "Pride and Prejudice: Limited Series",
+            "meta": "조회 3,400,000 · 3주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Pride%20and%20Prejudice%3A%20Limited%20Series%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 5,
+            "title": "Raising The Cannons: Season 1",
+            "meta": "조회 3,300,000 · 1주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Raising%20The%20Cannons%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 6,
+            "title": "The Hunting Wives: Season 2",
+            "meta": "조회 2,600,000 · 4주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=The%20Hunting%20Wives%3A%20Season%202%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 7,
+            "title": "The Body: Season 1",
+            "meta": "조회 2,200,000 · 6주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=The%20Body%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          }
+        ]
+      }
+    ],
+    "yesterdayBroadcast": {
+      "broadcastLabel": "2026.12.23 (수) 방송분",
+      "updatedAt": "12:43",
+      "dramas": [
+        {
+          "title": "엄마가미쳤어요",
+          "channel": "KBS1",
+          "group": "지상파",
+          "rating": "11.7%",
+          "rating_val": 11.7,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%97%84%EB%A7%88%EA%B0%80%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "욕망의덫",
+          "channel": "KBS2",
+          "group": "지상파",
+          "rating": "9.3%",
+          "rating_val": 9.3,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9A%95%EB%A7%9D%EC%9D%98%EB%8D%AB%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "가족관계증명서",
+          "channel": "MBC",
+          "group": "지상파",
+          "rating": "5.7%",
+          "rating_val": 5.7,
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "나인투식스",
+          "channel": "SBS",
+          "group": "지상파",
+          "rating": "3.7%",
+          "rating_val": 3.7,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EC%9D%B8%ED%88%AC%EC%8B%9D%EC%8A%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "악인취재기",
+          "channel": "JTBC",
+          "group": "종편",
+          "rating": "2.47%",
+          "rating_val": 2.47,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%95%85%EC%9D%B8%EC%B7%A8%EC%9E%AC%EA%B8%B0%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "보도본부핫라인",
+          "channel": "TV조선",
+          "group": "종편",
+          "rating": "2.41%",
+          "rating_val": 2.41,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%B3%B4%EB%8F%84%EB%B3%B8%EB%B6%80%ED%95%AB%EB%9D%BC%EC%9D%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "김진의돌직구쇼",
+          "channel": "채널A",
+          "group": "종편",
+          "rating": "2.27%",
+          "rating_val": 2.27,
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%A7%84%EC%9D%98%EB%8F%8C%EC%A7%81%EA%B5%AC%EC%87%BC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "나는자연인이다여자자연인특집",
+          "channel": "MBN",
+          "group": "종편",
+          "rating": "1.45%",
+          "rating_val": 1.45,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EB%8A%94%EC%9E%90%EC%97%B0%EC%9D%B8%EC%9D%B4%EB%8B%A4%EC%97%AC%EC%9E%90%EC%9E%90%EC%97%B0%EC%9D%B8%ED%8A%B9%EC%A7%91%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "아침엔매일경제",
+          "channel": "MBN",
+          "group": "종편",
+          "rating": "1.42%",
+          "rating_val": 1.42,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%95%84%EC%B9%A8%EC%97%94%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "두번째시그널",
+          "channel": "tvN",
+          "group": "케이블",
+          "rating": "1.15%",
+          "rating_val": 1.15,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%91%90%EB%B2%88%EC%A7%B8%EC%8B%9C%EA%B7%B8%EB%84%90%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        }
+      ],
+      "varieties": [
+        {
+          "title": "아침마당",
+          "channel": "KBS1",
+          "group": "지상파",
+          "rating": "6.9%",
+          "rating_val": 6.9,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%95%84%EC%B9%A8%EB%A7%88%EB%8B%B9%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "유퀴즈온더블럭",
+          "channel": "tvN",
+          "group": "케이블",
+          "rating": "3.97%",
+          "rating_val": 3.97,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9C%A0%ED%80%B4%EC%A6%88%EC%98%A8%EB%8D%94%EB%B8%94%EB%9F%AD%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "황금어장라디오스타",
+          "channel": "MBC",
+          "group": "지상파",
+          "rating": "2.8%",
+          "rating_val": 2.8,
+          "url": "https://search.daum.net/search?w=tot&q=%ED%99%A9%EA%B8%88%EC%96%B4%EC%9E%A5%EB%9D%BC%EB%94%94%EC%98%A4%EC%8A%A4%ED%83%80%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "나는SOLO",
+          "channel": "ENA",
+          "group": "케이블",
+          "rating": "2.44%",
+          "rating_val": 2.44,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EB%8A%94SOLO%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "슈퍼맨이돌아왔다",
+          "channel": "KBS2",
+          "group": "지상파",
+          "rating": "1.9%",
+          "rating_val": 1.9,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%8A%88%ED%8D%BC%EB%A7%A8%EC%9D%B4%EB%8F%8C%EC%95%84%EC%99%94%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "황신혜의같이삽시다",
+          "channel": "KBS1",
+          "group": "지상파",
+          "rating": "1.6%",
+          "rating_val": 1.6,
+          "url": "https://search.daum.net/search?w=tot&q=%ED%99%A9%EC%8B%A0%ED%98%9C%EC%9D%98%EA%B0%99%EC%9D%B4%EC%82%BD%EC%8B%9C%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "개와늑대의시간2",
+          "channel": "채널A",
+          "group": "종편",
+          "rating": "1.31%",
+          "rating_val": 1.31,
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B0%9C%EC%99%80%EB%8A%91%EB%8C%80%EC%9D%98%EC%8B%9C%EA%B0%842%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "판도라",
+          "channel": "MBN",
+          "group": "종편",
+          "rating": "1.3%",
+          "rating_val": 1.3,
+          "url": "https://search.daum.net/search?w=tot&q=%ED%8C%90%EB%8F%84%EB%9D%BC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "영재발굴단더사이언티스트",
+          "channel": "SBS",
+          "group": "지상파",
+          "rating": "1.1%",
+          "rating_val": 1.1,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%98%81%EC%9E%AC%EB%B0%9C%EA%B5%B4%EB%8B%A8%EB%8D%94%EC%82%AC%EC%9D%B4%EC%96%B8%ED%8B%B0%EC%8A%A4%ED%8A%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "2026DANALAPANSTARAWARDS",
+          "channel": "tvN",
+          "group": "케이블",
+          "rating": "0.88%",
+          "rating_val": 0.88,
+          "url": "https://search.daum.net/search?w=tot&q=2026DANALAPANSTARAWARDS%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        }
+      ],
+      "buzzNotis": [
+        {
+          "tag": "화제성 TOP",
+          "title": "박보검, '보검 매직컬2'로 출연자 화제성 1위⋯한지민 2위",
+          "source": "조이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkSWJlei11NWVnMDdLUjNMRHBEWVdud3FKVE9iY3RQLWpYYWRGWWVkY2ZXTEZzUkFJRWM0NDN0bTBoUUNrX1ZlbVY1MGxJeVU?oc=5"
+        },
+        {
+          "tag": "화제성 TOP",
+          "title": "'천천히 강렬하게', '굿파트너2' 제쳤다...TV-OTT 드라마 화제성 1위 [공식]",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWakdrNWp5blBWYmVxdDI1NXlhRVJFYV94MHptcXQ2Nk40bVN1dlFXRUt1cGcxRlNEQ1hZWWhOS3d0cE9wV25uS3VoUHY4Qk1zWjJveFJLUGh2SzROa2h0OFBMSGF5UFNHV2c0WmFtdHM4NVnSAXhBVV95cUxPQ3MyTGh5YTFXRzRIa2hnZmExSkRDeTBad1FDZXp6d3hPT0tVNTFXZ0lQSWY2ZVc1OXNERTFKODNoX3BRS2duVWxreWlUMXVHZzlmVjZDMWpwelN2WkxmUGk4Xy1yWTZDaDhUcVZNYVVtUHJsWVdCYzQ?oc=5"
+        },
+        {
+          "tag": "화제 프로그램",
+          "title": "‘굿파트너2’ 장나라의 더 세진 이혼쇼…2막 관전 포인트3",
+          "source": "스포츠경향",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ndDVHNGlDSzBfM04zZzZnTkowUktfOVFNVUFHanVzbmtNWUdsRWlPNFJqaU9OaGM2aFE1VFBMOGNkeHVZYTlwM2lXTGRDc2tna1ItbzB2Rkt6bVQ2Q0HSAWNBVV95cUxOelZ5dDJuVGF5VURqX0p1UUNQdF9rVU10XzJHTVlpVnpuWExBS3NjcnZLalNUYnJaWi1fbkk0Zklia3c4TEZvR1NWdVNBMm03eXE4VjZpbmk0UFNhWmxMN0E2VFU?oc=5"
+        },
+        {
+          "tag": "화제 프로그램",
+          "title": "영화 개봉 ‘신병’, 노 제대로 젓는다…시즌 1·2, ENA 특별편성 확정 [공식]",
+          "source": "일간스포츠",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JbV9XM08zWGt3OEREWFloa042RTZ0eFBJZ28wcGZRM0hrOXEwbVBSZnVSQXBRbnVidFRuTFE5UTNnWEpZNC1rS3hqV0lnMFhpSDRTSFdrYmlEMVk?oc=5"
+        }
+      ]
+    }
+  },
+  "articles": [
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "디지털데일리",
+      "trusted": true,
+      "date": "2026.12.22",
+      "title": "K콘텐츠 유통 넘어 공동제작·투자로…日 기업 5곳에 한류공로상",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54UlZwc2hOQnpZQXg1bXRpdG5GYTE1dG9Fa1RselZzcDBrN01Zekw5SVhvZWRQRGxIX3pKYVRrQ2REZUwwRENRSGpjelo0VTZLekdMb2I1NDBoSnRGWFBJQ3RWNzI?oc=5",
+      "raw_summary": "K콘텐츠 유통 넘어 공동제작·투자로…日 기업 5곳에 한류공로상 디지털데일리",
+      "id": 1,
+      "summary": "일본 기업 5곳이 한류 콘텐츠의 유통을 넘어 공동제작과 투자로 한류 확산에 기여해 한류공로상을 수상했다."
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "이데일리",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "김윤석·전도연·한소희… tvN, 내년 안방극장 꽉 채운다",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEVPazlTVUxNNGhyVEFDRlk3ZFRLZE91OXowMllJbExrRGdzNW0yZEhRWEt2ODBYSGJRQWZ4a0llZFJPTEpTQ09yTzZkUkdqcEdncEtyS2pwdWhzSUktaXdLVGJQdUYzazZQeHhvZDJQWkMwVUpnNjhKTEZUNkwwVw?oc=5",
+      "raw_summary": "김윤석·전도연·한소희… tvN, 내년 안방극장 꽉 채운다 이데일리",
+      "id": 2,
+      "summary": "tvN이 김윤석, 전도연, 한소희 등 주요 배우들이 출연하는 드라마로 내년 프로그래밍을 충실히 구성할 예정이다."
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "마이데일리",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "소지섭·최대훈·손나은·서수민, '최고 시청률 23.1%' 김부장 주역들이 한 자리에",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HS1BGeDZFUlFJUjFXbEFNLXkxaEZaeDdmdjg0OTRtQ0xZWWJXUTFldURtX01xWm9VLVpDYmZXMGwxbjVzNVlBRWtyRU0xV214RXdHSDdROGtVWEVmc09BV2hNay1ldw?oc=5",
+      "raw_summary": "소지섭·최대훈·손나은·서수민, `최고 시청률 23.1%` 김부장 주역들이 한 자리에 마이데일리",
+      "id": 3,
+      "summary": "최고 시청률 23.1%를 기록한 드라마 '김부장'의 주역 배우들이 한자리에 모여 성공을 함께 축하했다."
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "딜사이트",
+      "trusted": false,
+      "date": "2026.12.21",
+      "title": "스튜디오쏠쏠, 차입 없이 168억 드라마 제작…본업 수익성 개선",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkSUM1VkRFb3o3emhMb21YbmJ3WU5FeEZTczNWc0tCcjdmbXdrV204bzNRM1I2MXd3VTRzUkpFVTBzZFlTYXhEdGtVSk41WWc?oc=5",
+      "raw_summary": "스튜디오쏠쏠, 차입 없이 168억 드라마 제작…본업 수익성 개선 딜사이트",
+      "id": 4,
+      "summary": "스튜디오쏠쏠이 차입금 없이 168억 규모 드라마를 제작하며 본업 수익성을 개선하고 있다."
+    },
+    {
+      "group": "ai",
+      "cat": "AI",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "전자신문",
+      "trusted": true,
+      "date": "2026.12.22",
+      "title": "디에스티인터내셔날, 에임인텔리전스와 손잡고 AI 보안 시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95VVk3eGxaSERWbHhEOS1Ld0k1dVdxejNIR3hVSmNsd29xeTNlTW5nOHlaMkc2UllubzZSdTNxOXNydDBIZ2dReks0c3lSUQ?oc=5",
+      "raw_summary": "디에스티인터내셔날, 에임인텔리전스와 손잡고 AI 보안 시장 공략 전자신문",
+      "id": 5,
+      "summary": "디에스티인터내셔날이 에임인텔리전스와 협력해 AI 보안 시장 진출을 추진하고 있다."
+    },
+    {
+      "group": "ai",
+      "cat": "AI",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "바이오타임즈",
+      "trusted": false,
+      "date": "2026.12.22",
+      "title": "딥노이드, AI 판독 보조 'M4CXR' 클라우드 허가 획득…중소형 병원 공략",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hcFVJNXdaajJsYk80U1dySm5oZXRkREZVSVZDd25pWEhGWXhUYl9vb2FFaVFHWWtrTERnXzdBR2JhOElDeHBMU1RRcTlnZFlMUjJyc09sZzlpS2FRUWw5dlBiQ0N5X2xReXBoZQ?oc=5",
+      "raw_summary": "딥노이드, AI 판독 보조 ‘M4CXR’ 클라우드 허가 획득…중소형 병원 공략 바이오타임즈",
+      "id": 6,
+      "summary": "딥노이드의 AI 판독 보조 솔루션 'M4CXR'이 클라우드 허가를 획득해 중소형 병원 시장을 공략한다."
+    },
+    {
+      "group": "ai",
+      "cat": "AI",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "베이비뉴스",
+      "trusted": false,
+      "date": "2026.12.22",
+      "title": "EBS '다큐프라임-AI 사피엔스', 초지능 시대의 가능성과 위협 조명하며 5부작 마무리",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TZFVXQjdyZE5tTFBnMEp1OVlJZ2lIM200RHB2WmhNWTRfU01zanQ3MlM5S3h2N1VpSmFlQWtYbGt2R3c2ekVFVWZCZUEzZ05uQUxzLTU5d0RyVnpmQnZiTTFMdE5EdmpIVTNGNw?oc=5",
+      "raw_summary": "[A I트렌드] EBS '다큐프라임-AI 사피엔스', 초지능 시대의 가능성과 위협 조명하며 5부작 마무리 外 베이비뉴스",
+      "id": 7,
+      "summary": "EBS의 다큐멘터리 '다큐프라임-AI 사피엔스'가 초지능 시대의 기회와 위험을 다루며 5부작을 완결했다."
+    },
+    {
+      "group": "ai",
+      "cat": "AI",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "팍스경제TV",
+      "trusted": false,
+      "date": "2026.12.23",
+      "title": "코스닥 입성한 제논, AI 에이전트 마켓플레이스 추진…내년 개인 비서 서비스 예정",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4WVhLemNMUl9SYlRSY0NoVDV3XzdGZ2FGNG10UXhnOXZLdDd0QXd1R3JMNTM1ZDhZQWx1YmdtamtrTExUZHotaGJaU0FXRlFuSkoyeV9rQ29IZGtGMWp6RmlsYmlYOGdh?oc=5",
+      "raw_summary": "[1분영상] ‘코스닥 입성’ 제논, AI 에이전트 마켓플레이스 추진…내년엔 개인 비서도 팍스경제TV",
+      "id": 8,
+      "summary": "제논이 코스닥 상장 후 AI 에이전트 마켓플레이스를 추진하며, 내년에는 개인 비서 기능을 출시할 계획이다."
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "디지털데일리",
+      "trusted": true,
+      "date": "2026.12.22",
+      "title": "유튜브로 생계 유지 더 어려워진다",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oNTcwQkRPRGkzSWRQQ2s1QzZZdGt2Mld4UFdkMFFXWHZzV2theW1HOVpJVW1CbGREeDJvOW01WjJpOEE1YjRseWpUb2tOTzhfZGhmYTNRLUh0TVQ1czY5am9JMTk?oc=5",
+      "raw_summary": "유튜브로 먹고 살기 더 힘들어진다 [IT클로즈업] 디지털데일리",
+      "id": 9,
+      "summary": "유튜브 콘텐츠 제작자들의 수익성이 악화되며 플랫폼에서 생계를 유지하기 점점 어려워지고 있다."
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "매일경제",
+      "trusted": true,
+      "date": "2026.12.22",
+      "title": "내년 유튜브에서 달라지는 6가지, 쇼츠 수익화 어려워져",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTa2h4Z0hHYlNaTFEwMms0ZTVPRzh5TmFEZVNEdDhmUElMX1FJOS1oN1ZQLW80S3hsd0djczRRbTVoUk14X2J4dTF1enlrUQ?oc=5",
+      "raw_summary": "“쇼츠로 돈 벌기 힘들어져요”…내년 유튜브서 달라지는 6가지 [더인플루언서] 매일경제",
+      "id": 10,
+      "summary": "유튜브가 내년 정책을 변경하면서 쇼츠 수익 창출이 더욱 어려워질 것으로 예상된다."
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "연합뉴스 한민족센터",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "HD건설기계 통합법인 출범 캠페인, 유튜브 광고대상 최종후보 선정",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrSUdGaEtCSklQTmdkTzBaTDJrWlBfc0dZcG1sTFlIaS04ajdJQVN4SnAwLU42bWl5eHQ2RVdoQkxvQlJHNTRkdVZWYW1yMUpvdlV0enA1bXZORmNUTFVpcTBLTFV4Q3M5cGpLbDFUU0k2RE1u?oc=5",
+      "raw_summary": "HD건설기계 통합법인 출범 캠페인, 유튜브 광고대상 최종후보에 연합뉴스 한민족센터",
+      "id": 11,
+      "summary": "HD건설기계의 통합법인 출범 캠페인이 유튜브 광고대상의 최종후보로 선정되었다."
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "오픈애즈",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "2027년 전망: AI는 쇼핑 보조, 유튜브·인스타는 TV로 진화",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UdWFrT3o2WTBoWHNRQWI4bkZiTFNrbHJkWkpqbFgzdUJSaWZDSzdwZjgzZHNPX3BSblI5TEhUbjFRYWZPN1hxVVI4OWZzYkZkOEs5UXZYVlNpZjJVM0lFd195SS0xUFd5cUJNY3V3?oc=5",
+      "raw_summary": "[2027 준비하기 2] 2027 전망, AI는 쇼핑을 돕고 유튜브·인스타는 TV로 간다 오픈애즈",
+      "id": 12,
+      "summary": "2027년에는 AI가 쇼핑 보조 역할을 하고, 유튜브와 인스타그램이 TV 플랫폼으로 확대될 것으로 예측된다."
+    },
+    {
+      "group": "etc",
+      "cat": "기타 · 서울랜드",
+      "media": "언론기사",
+      "must_include": true,
+      "source": "뉴시스",
+      "trusted": true,
+      "date": "2026.12.19",
+      "title": "서울랜드, 가족이 함께 즐기는 특별한 겨울 프로그램",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZSXhnZ1ZONWdqaGgzOW9lVGVMTGJIVDhlZUQxNWR6M0tjRDEyTE9qUzltbktQc0ZiY0UwaE1IclR6aUtDRlNnd1V6RVVsZVFtQTVIdUFxOVNDZFRFQ2txQdIBeEFVX3lxTE55akdjS0ExS1VhT29CR2tiZlBhOGtjdnZfS0l0Vm5qZkFVY1VUY2tQb3FtNnY3Zm9oeHR1aHNjVXRZNGtBNlY4ZnBNSm1SeFlrN2w3MEhKSWo2XzlOR0d6VGIydjZPNGlTbExONFdUV1JXNmJLV3NZdA?oc=5",
+      "raw_summary": "온 가족이 함께 즐기는 특별한 겨울…서울랜드 뉴시스",
+      "id": 13,
+      "summary": "서울랜드가 가족단위 방문객을 위한 겨울 시즌 특별 프로그램을 운영한다."
+    },
+    {
+      "group": "etc",
+      "cat": "기타 · 서울랜드",
+      "media": "언론기사",
+      "must_include": true,
+      "source": "전자신문",
+      "trusted": true,
+      "date": "2026.12.21",
+      "title": "서울랜드 17일 크리스마스 마켓 오픈, 할로윈과 이색 조합",
+      "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNQUVUV0RKWHNHQXJmXzhFVlRuOHVfb05xQjFSekN0eDF4RlhkLTBEbjU0elMtclN3dnBoUTNWZ2tqZzVja1FobTlWRm4tc2djQ2psR040QTFrNVZxaEYzMC15dVltRm5NOGxqR1NCc29xVmh0VDVvMUZ0RWc5bU56bWtRVmp4NzJhTk50TWtsTVFZNVdHc1VaUHdVcXpuQURoLXNjXzdlbE5rdjVpejJkclNDckk5Ymptak56RWtETlFibVNrM0loTTAwSk1fLTRtamQyQk14RC1SaGJ2U00tRng3TnFIX3ZTM2NWVEt4alhDZ041a2hpSU5VX2d4M0c3ZjdhY0Ffb3B1R0hQTnB6cXhLVVBUV0RNMW9IdURGMHZZdHphTGl0ZG11VWRELWFldFdvVUdtWlozY1dRbXZDMnRBZkU0b2t6YUJPMW9HbFZGOVlxVUdEN0dLXzU3Um15NjdWX19XQjNnckw5elpmQnI2RmM2T1RBelNHNmlPUk9nbUw2eGg5ejFMcXlId25SR3BtVzI3YkNIbUJJNzI2MXBueFNDVWZ5S1Y1NXdwYXI2dkR6UlhJY2ctam53TUdYLVFvQUdTdjlNSUR0cEpjMF94TmVpZGZsQWNDVE5pTU8zcm1tRFdsemlBVXBIMlJTejA2X21HVll6eGMxZHRjZUF0cWxYZ2lMWVU3VGdIVEcxUFozT3p1OFhmdHJ4R013aV9pQ1NUTTFfczY2YmZ5ZEU0RExvX0U0V2dsRG1EUDlCb3l3OUt5R3BpS3B3MkVSNWV5NE9NNXBCeG1wLWpJNW9HZnV0Yy1RUEJDcWduRVJPcTVKcGRzVDZLM3oyVENZeVQ1WXZhZU1kZVB6VmIxdUdMTi1zWVFKaENxYzlNRm5zUFlvaVRPcXFEZzRnUHlUVEtwbFZ4cnRtV2NXel94WVlrVEVlUl83cXJIVTdDZjk1aUtLS2pFdDlFVlNCZDNjU2dkZlRjUFNWdmFGdXVvY292dlU2cjEzMFZ5MnBMUi1JdnUwejRv?oc=5",
+      "raw_summary": "서울랜드, 17일 크리스마스 마켓 오픈…할로윈과 이색 조합 전자신문",
+      "id": 14,
+      "summary": "서울랜드가 17일 크리스마스 마켓을 오픈하며 할로윈 테마와 조화시킨 이색 구성을 선보인다."
+    },
+    {
+      "group": "etc",
+      "cat": "기타 · 서울랜드",
+      "media": "언론기사",
+      "must_include": true,
+      "source": "여행레저신문",
+      "trusted": false,
+      "date": "2026.12.17",
+      "title": "서울랜드 크리스마스 축제, 산타 보물찾기·불꽃쇼 개최",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0tuMHd1SS1CeGFzQnBMV24xdlNuMHJNbEk4UHpMNHJ2U3ZkLUdobXQweDdJb2k2aW9ERDk4TEdocXFXUW9GZm5sWmNIZlQwdzdadVkyRmk5bFRSZ3JSVWgzUXpDU0V5NmJmX3ZfN2thZGlUZm5ZOThvWnQ1Y1NXNjZwZUtJdw?oc=5",
+      "raw_summary": "서울랜드 크리스마스 축제, 24~25일 산타 보물찾기와 불꽃쇼…KT 회원 종일권 1만 5천 원 여행레저신문",
+      "id": 15,
+      "summary": "서울랜드가 24~25일 크리스마스 축제를 개최하며 산타 보물찾기와 불꽃쇼를 진행한다. KT 회원은 종일권을 1만 5천 원에 이용할 수 있다."
+    },
+    {
+      "group": "ai",
+      "cat": "AI · 글로벌",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "TechCrunch AI",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "샘 알트만, AI 안전 감시 위한 연방기관 설립 제안",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "raw_summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "id": 16,
+      "summary": "OpenAI CEO 샘 알트만이 AI 안전 관리를 위해 연방정부 차원의 새로운 기관 설립을 제안했다. 그는 'AI 모델이 중요한 분야에서 인간을 능가한다'고 주장했다."
+    },
+    {
+      "group": "drama",
+      "cat": "드라마 · 글로벌",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "Variety Digital",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "매튜 머서, 크리티컬 롤 영화화·워프레임·킹덤하츠 4 참여",
+      "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/",
+      "raw_summary": "Critical Role star Matthew Mercer has had a considerable amount of work going on away from the D&D table this year. From his roles in the recently released “The Legend of Zelda: Ocarina of Time” remake and “Warframe” game update “Tau” to the announcements that he’s joining the upcoming “Kingdom Hearts 4″ and developing a […]",
+      "id": 17,
+      "summary": "크리티컬 롤 배우 매튜 머서가 젤다 리메이크, 워프레임 게임, 크리티컬 롤 영화화 등 다양한 프로젝트에 참여 중이다."
+    }
+  ],
+  "channels": [
+    {
+      "tier": "메가",
+      "tierLabel": "메가 (수업로드→목리포트)",
+      "channel": "스튜디오 수제",
+      "channel_url": "https://www.youtube.com/@STUDIO_SUZE",
+      "subscribers": "구독자 126만명",
+      "views": "조회수 139.3만회",
+      "published": "5일 전",
+      "video_id": "dRCJikQSF2g",
+      "video_title": "또간집 사상 최초 💥연장전💥 풍자 자존심 걸고 영종도 끝까지 갑니다. | 또간집 EP.115",
+      "video_url": "https://www.youtube.com/watch?v=dRCJikQSF2g",
+      "guest": "풍자",
+      "feature": "5년 만의 연장전으로 영종도 맛집 최종 검증",
+      "ad_type": "PPL+커머스",
+      "ad_brand": "브라운물티슈",
+      "ad_industry": "브랜드/소비재",
+      "description": "또간집 5년 만에 초유의 연장전… 이대로 끝낼 순 없어 영종도 맛집 끝장내러 다시 왔다🔥\n2026년의 대미를 장식할 마지막, 풍자 자존심 걸고 찐맛집을 찾아 영종도 다시 한번 렛츠고\n\n2년 만에 사라지는 가게가 많다는 영종도에서 무려 9년 넘게 자리를 지켜온 찐로컬 맛집부터\n인천공항 입국 후 먹어야 한다는 필수 음식, 월 30 시절 풍자가 갔었다는 추억의 맛집까지 직접 검증합니다.\n\n과연 불굴의 풍자는 1등 맛집 찾았을지 지금 바로 대공개. \n \n#풍자 #또간집 #먹방 #영종도 #맛집 #인천\n다음에 풍자가 먹으러 갈 곳은 어디? (힌트: 영종도 2편 🍪)\n\n또간집 116화 1/8(금) 오후 6시 30분 공개\n\n[ 또간집 선서 ] \n✋🏻맛집 광고✋🏻 \n✋🏻맛집 협찬✋🏻 \n✋🏻맛집 비즈니스✋🏻 \n안 받겠습니다.\n \n하지만.. 풍자가 쫌.. 많이 먹어요.. -\n\n🚀또간집 X 브라운물티슈 여기서만 최저가\n👉https://tr.ee/q2mQW6\n\n 🙆‍♀️맛집 외 광고 / 협찬 / 비즈니스🙆‍♀️\nsuze.official@studiosuze.co.kr\n\n※ English subtitles are available.\n※ 영상 내에 등장하는 모든 출연자에 대한 무분별한 "
+    },
+    {
+      "tier": "메가",
+      "tierLabel": "메가 (수업로드→목리포트)",
+      "channel": "채널십오야",
+      "channel_url": "https://www.youtube.com/@15ya_egg",
+      "subscribers": "구독자 762만명",
+      "views": "조회수 43.3만회",
+      "published": "스트리밍 시간: 15시간 전",
+      "video_id": "FOYdx0ukTg0",
+      "video_title": "[라이브] 찰스엔터&고재영과 함께하는 크리스마스 라이브",
+      "video_url": "https://www.youtube.com/watch?v=FOYdx0ukTg0",
+      "guest": "찰스엔터, 고재영",
+      "feature": "채널십오야와 찰스엔터의 크리스마스 라이브 콜라보",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "#채널십오야 #십오야 #찰스엔터 #고재영 #나영석"
+    },
+    {
+      "tier": "메가",
+      "tierLabel": "메가 (수업로드→목리포트)",
+      "channel": "Mhz 므흐즈: MBC RADIO",
+      "channel_url": "https://www.youtube.com/@radiombc",
+      "subscribers": "집계중",
+      "views": "조회수 1.6만회",
+      "published": "18시간 전",
+      "video_id": "CsJOjI0oMM8",
+      "video_title": "[하이라이트] 여행 유튜버✈ 3대장 빠니보틀, 원지의하루, 곽튜브는 토크력도 남다름🤩 | #MBCRADIO #빠니보틀 #원지의하루 #곽튜브 | MBC 261217 방송 외",
+      "video_url": "https://www.youtube.com/watch?v=CsJOjI0oMM8",
+      "guest": "빠니보틀, 원지의하루, 곽튜브",
+      "feature": "여행 유튜버 3인방의 토크 하이라이트 모음",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "여행 유튜버✈ 3대장 빠니보틀, 원지의하루, 곽튜브는 토크력도 남다름🤩\n\n🎥타임코드\n\n00:00 💗사랑꾼 빠니보틀💗\n22:30 💛기째는 원지꼰주💛\n38:26 💙인기쟁이 곽튜브💙\n\n-\n\n📌Instagram: @radiombc\n\n#MBC #MBCRADIO #Mhz #므흐즈 #오늘도당신편김준상입니다 #김준상 #정오의희망곡김신영입니다 #정희 #김신영 \n#여행 #여행유튜버 #빠니보틀 #원지의하루 #곽튜브"
+    },
+    {
+      "tier": "메가",
+      "tierLabel": "메가 (수업로드→목리포트)",
+      "channel": "MMTG 문명특급",
+      "channel_url": "https://www.youtube.com/@mmtg_official",
+      "subscribers": "구독자 204만명",
+      "views": "조회수 71.0만회",
+      "published": "2일 전",
+      "video_id": "SQLXaS-wptw",
+      "video_title": "[독점] 재재의 1:14 출장 인터뷰ㅣ✈️ MMTG SHOW (w. 해리 포터)",
+      "video_url": "https://www.youtube.com/watch?v=SQLXaS-wptw",
+      "guest": "재재",
+      "feature": "해리 포터 배우와의 독점 1:1 출장 인터뷰",
+      "ad_type": "PPL",
+      "ad_brand": "쿠팡플레이",
+      "ad_industry": "이커머스",
+      "description": "원작과 놀라운 싱크로율을 자랑하는 HBO [해리 포터] 드라마\n\n12월 25일(금) 오후 5시 첫 공개 \n오직 쿠팡플레이에서 시청 가능합니다!\n\n#문명특급 #재재 #해리포터 #해리포터와마법사의돌 #크리스마스\n  \n00:00 오프닝 \n01:24 재재의 첫 혼자 해외 출장\n03:16 재재의 Interesting Point\n16:14 프란체스카 & 마크\n21:41 해리 & 헤르미온느 & 론\n26:20 말포이 & 네빌\n31:56 덤블도어 & 해그리드\n36:55 맥고나걸 & 스네이프 & 퀴럴\n42:35 더즐리 부부\n47:37 인터뷰 종료\n \nCopyright Ⓒ SBS. All rights reserved. 무단 전재, 재배포 및 AI학습 이용 금지\n\n제작지원: 쿠팡플레이"
+    },
+    {
+      "tier": "메가",
+      "tierLabel": "메가 (수업로드→목리포트)",
+      "channel": "요정재형",
+      "channel_url": "https://www.youtube.com/@fairyjaehyung",
+      "subscribers": "구독자 75.8만명",
+      "views": "조회수 214.2만회",
+      "published": "3일 전",
+      "video_id": "Zp5JxbdBj_A",
+      "video_title": "자식은 부모 닮는다더니 곰자도 안정형 꼬순내 스타일이시다..",
+      "video_url": "https://www.youtube.com/watch?v=Zp5JxbdBj_A",
+      "guest": "단독 진행",
+      "feature": "통신요금제 고민 해결 서비스 활용 일상 브이로그",
+      "ad_type": "PPL",
+      "ad_brand": "냅냅(nap nap)",
+      "ad_industry": "브랜드/소비재",
+      "description": "곰자랑 친해졌을까!?!?!?\n― ― ― ― ― ― ― ― ― ― ― ― ― ― ― ― ― ― ―\n통신 요금제도 골라야 할 것들이 너무 많은데 이제 신경 꺼!\n‘냅냅’ 하나로 요금제 뭘 고를지 고민 말고\n통신비 덜 쓴 만큼 포인트로 돌려받고 OTT 결제부터 기프티쇼 구매까지 원하는 곳에 써요\n \n요정재형 × 냅냅(nap nap) 특별 혜택!\n요정재형 전용 친구 초대코드로 냅냅 플랜 개통하고 최대 8,000P 받아 가세요!\n \n1. 요정재형 전용 친구 초대코드 : FAIRYJ (대문자 6자리)\n2. 냅냅 APP 다운로드 : https://napnap.onelink.me/JktG/oj70qg8h\n(위 링크로 접속하면 요정재형 친구 초대코드가 자동 입력되며, 링크 클릭 후 72시간 동안 자동 입력이 유효합니다.)\n \n📆 요정재형 초대코드 유효 기간: 12/20 00시 ~ 1/2 23시 59분(자정)까지 2주간 유효 (이후 사용 불가)\n🎁 제공 포인트 및 제공 시기\n▷ 회원 가입 : 가입 완료 즉시 3,000 포인트 제공\n▷ 회선 가입 : 개통 완료 15일 지난 후 5,000 포인트 제공\n \n※ 친구 초대 코드는 앱 회원 가입 및 회선 개통 시 사용 가능합니다.\n※ "
+    },
+    {
+      "tier": "경쟁",
+      "tierLabel": "vs 살찐삼촌·일루황 (고기/요리)",
+      "channel": "육식맨 YOOXICMAN",
+      "channel_url": "https://www.youtube.com/@YOOXICMAN",
+      "subscribers": "구독자 145만명",
+      "views": "조회수 66.2만회",
+      "published": "1일 전",
+      "video_id": "8U-LLlNJm3s",
+      "video_title": "창코나베 : '일본스모협회 공식 레시피'로 10,000칼로리 도전! (ちゃんこ鍋)",
+      "video_url": "https://www.youtube.com/watch?v=8U-LLlNJm3s",
+      "guest": "단독 진행",
+      "feature": "일본 스모협회 공식 레시피로 만드는 창코나베",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "[재료목록]\n[육수]\n물 6리터  \n말린 표고버섯 20g  \n다시마 60g  \n가쓰오부시 120g  \n소금 50g  \n\n[완자]\n돼지다짐육 1000g  \n부추 1/2단  \n달걀(큰 것) 1개  \n미소 50g  \n설탕 20g  \n간 마늘 1큰술  \n감칠맛 조미료(MSG) 30g  \n감자전분 20g  \n\n[주재료]\n닭다리살 1000g  \n대패삼겹살 1000g  \n양파 3개  \n당근 2개  \n무 1/2개  \n대파 3대  \n만가닥버섯 300g  \n팽이버섯 300g  \n배추(작은 것) 1/2통  \n부추 1/2단  \n유부 10장  \n볶은 참깨 50g\n\n\n\n육식맨 (홈쿠킹&푸드트립) : https://www.youtube.com/@YOOXICMAN\n잡식맨 (일상&리뷰&쇼츠) : https://www.youtube.com/@JOBXICMAN\n인스타그램 : https://www.instagram.com/yooxicman/\n비즈니스 메일 : yooxicman@gmail.com\n\n[육식맨 YOOXICMAN 채널 소개]\n고기 없이 못 사는 육식주의자를 위한 본격 육식 요리 채널!!!\n평범한 아파트 가정집에서 평범하지 않은 고기 요리에 도전합니다!\n\n[육식맨 영상의 4대 목표]\n◇"
+    },
+    {
+      "tier": "경쟁",
+      "tierLabel": "vs 뭐먹사·일루황 (신상/푸드리뷰)",
+      "channel": "승빠",
+      "channel_url": "https://www.youtube.com/@swab85",
+      "subscribers": "구독자 134만명",
+      "views": "조회수 13.1만회",
+      "published": "1일 전",
+      "video_id": "vhoDn2ZlRq0",
+      "video_title": "웨이파 부타노 가쿠니 마이야르 버전",
+      "video_url": "https://www.youtube.com/watch?v=vhoDn2ZlRq0",
+      "guest": "단독 진행",
+      "feature": "일본식 돼지고기 요리 웨이파 부타노 가쿠니",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "#승우아빠 #승빠 \n\n📪 광고/협업문의 mokjinhwa@gmail.com\n🧀 생방송 : https://chzzk.naver.com/4d39d99252f247f06de349ccc0d444a7\n🎁 맴버쉽 : https://www.youtube.com/channel/UC1AbNPOrkzCxtiPP4v712Vg/join"
+    },
+    {
+      "tier": "경쟁",
+      "tierLabel": "vs 살찐삼촌 (육류/맛집리뷰)",
+      "channel": "정육왕 MeatCreator",
+      "channel_url": "https://www.youtube.com/@meatcreator",
+      "subscribers": "구독자 83.2만명",
+      "views": "조회수 13.9만회",
+      "published": "18시간 전",
+      "video_id": "bIkSXRpoqtw",
+      "video_title": "고기깡패 셰프가 스테이크 굽는법",
+      "video_url": "https://www.youtube.com/watch?v=bIkSXRpoqtw",
+      "guest": "데이비드 리 셰프",
+      "feature": "흑백요리사 출연 셰프의 스테이크 굽는 노하우",
+      "ad_type": "PPL+커머스",
+      "ad_brand": "정육왕, 군몽",
+      "ad_industry": "플랫폼/IT",
+      "description": "흑백요리사에 고기깡패로 출연했던 데이비드 리 셰프\n군몽을 운영하며 터득한 스테이크 굽는 노하우와 스토리를\n공유합니다.\n\n✔️ \"데이비드 리 셰프 군몽\" 위치 정보\n네이버 : https://naver.me/FJbXjwaj\n\n✔️본 영상은 협찬&광고 해당사항이 없습니다.\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n\n✔️ \"정육왕XWMM 1KG 부대찌개\" 구매 정보\n네이버 스토어 : https://smartstore.naver.com/wmm_market/category/5ed9d8e0fa1c460c99ae470abbc7e845?cp=1\n\n✔️ \"정육왕 고단백 돼지안심 소세지\" 구매 정보\n네이버 스토어 :  https://smartstore.naver.com/meat183/products/11702262818\n1팩 단백질 함량 35g !! 헬스, 건강, 다이어트, 식단을 위해 만든\n닭가슴살 소세지 보다 훨씬 맛있는 고단백 돼지안심 소세지.\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n✔️인스타그램 - https://www.instagram.com/meat.creator/\n✔️메일 - zzanggem@naver.com"
+    },
+    {
+      "tier": "경쟁",
+      "tierLabel": "vs 뭐먹사 (분식/신상비교)",
+      "channel": "떡볶퀸 Tteokbokqueen",
+      "channel_url": "https://www.youtube.com/@Tteokbokqueen",
+      "subscribers": "구독자 65.7만명",
+      "views": "조회수 7.4만회",
+      "published": "17시간 전",
+      "video_id": "k8oESk7LoA8",
+      "video_title": "마라탕집 사장님들이 싫어하는 두끼 근황",
+      "video_url": "https://www.youtube.com/watch?v=k8oESk7LoA8",
+      "guest": "단독 진행",
+      "feature": "마라탕 무한리필 도전과 마라샹궈 먹방",
+      "ad_type": "PPL",
+      "ad_brand": "KB",
+      "ad_industry": "금융/카드",
+      "description": "마라 무한리필은 못 참지!!\n\n📌타임라인\n00:00 두끼 마라레인저 출동!!\n01:51 마라탕 첫 입\n04:04 2차전은 마라샹궈\n04:55 마무리 디저트🍨\n\n\n-유료광고 미포함 영상은 모두 제돈제산입니다:)\n\n-본 채널의 모든 콘텐츠 (초상권,성명권,영상 녹화,영상 일부 캡쳐 등)에 대한 무단 도용과 협의되지 않은 상업적 목적의 사용을 금합니다. \n\n-음식에 대한 평가는 개인적인 기준이니 참고만 해주시고, 자신의 입맛에 맞는 다양한 정보를 탐색한 후 방문하시는걸 추천드립니다.\n\n💫INSTAGRAM \n @tteokbokqueen  \n\n💌E-MAIL\ntteokqueen@naver.com"
+    },
+    {
+      "tier": "급상승",
+      "tierLabel": "화제/역주행 채널",
+      "channel": " YTN",
+      "channel_url": "https://www.youtube.com/@ytnnews24",
+      "subscribers": "집계중",
+      "views": "조회수 8.0만회",
+      "published": "3일 전",
+      "video_id": "CGxjPJ2Z-aQ",
+      "video_title": "\"숨통 틔우는 느낌이었는데\"…리센느 원이, 장기 휴방에 '눈물' [지금이뉴스] / YTN",
+      "video_url": "https://www.youtube.com/watch?v=CGxjPJ2Z-aQ",
+      "guest": "원이(리센느)",
+      "feature": "그룹 리센느 유튜브 채널 장기 휴방 이유 공개",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "그룹 리센느가 유튜브 채널 '안녕하세요원이입니다잘부탁드립니다'의 장기 휴재를 선언한 뒤 소속사를 향한 비판이 쏟아지고 있습니다.\n\n리센느 리더 원이는 지난 20일 채널에 영상을 올리고 바쁜 스케줄로 인해 당분간 유튜브 활동을 쉬어가겠다고 밝혔습니다.\n\n원이는 PD와 대화를 나누며 \"더 열심히 하기 위해 잠시 쉬어갈 시간이 필요하다. (팬들이) 기다리는데 유튜브 영상을 안 찍을 수도 없다. 조금만 기다려 달라\"며 멤버 모두 정신없이 바쁜 상황이라고 설명했습니다.\n\n이어 채널에 대한 애정을 드러내며 \"우리도 너무 갑자기 잘 돼서 혼란스럽다. 내가 (이 채널에) 더 집착하는 이유가 있다. 내가 아이돌인데 잠시 정원이로 살 수 있는 게 이 채널이었다. 숨통을 틔우는 느낌이었다\"고 말했습니다.\n\n이 과정에서 눈물을 보이기도 했습니다.\n\n그러나 팬들과 구독자들은 리센느의 인기를 끌어올린 핵심 요인인 유튜브 활동을 중단하는 것은 이해하기 어렵다며 소속사를 비판했습니다.\n\n21일 오전 8시 기준 해당 영상에는 3만5000개가 넘는 댓글이 달렸으며, 대부분 소속사의 결정을 비판하는 내용이었습니다.\n\n일부 구독자는 \"팬은 기다리겠지만 대중은 기다리지 않는다\", \"유튜브로 인기"
+    },
+    {
+      "tier": "급상승",
+      "tierLabel": "급상승 신규 채널",
+      "channel": "뜬뜬 DdeunDdeun",
+      "channel_url": "https://www.youtube.com/@ddeunddeun",
+      "subscribers": "집계중",
+      "views": "조회수 2167.2만회",
+      "published": "4일 전",
+      "video_id": "SgA9TnYXv_k",
+      "video_title": "[EN] 제4회 핑계고 시상식ㅣEP.125",
+      "video_url": "https://www.youtube.com/watch?v=SgA9TnYXv_k",
+      "guest": "단독 진행",
+      "feature": "제4회 핑계고 시상식으로 연말 추억 나누기",
+      "ad_type": "PPL",
+      "ad_brand": "써브웨이",
+      "ad_industry": "브랜드/소비재",
+      "description": "2026년 마지막 페이지를 장식할 '제4회 핑계고 시상식'을 찾아 주신 계원 여러분 환영합니다.\n\n각자의 자리에서 핑계고와 함께 웃어 주셨던 계원들이 오늘만큼은 한자리에 모이는 날인데요. 흥겨운 오프닝 축하 무대부터 새롭게 마련된 시상 부문, 장내를 후끈 달아오르게 한 럭키 드로우까지!\n\n사실 시상식은 핑계고~🐓\n연말 분위기 내면서 한 해의 추억도 나누고 실컷 떠들어제껴보려고요.\n\n한 해 동안 핑계고에 보내 주신 응원과 사랑에 감사드리며 흐뭇하고 즐거운 마음으로 함께해 주시길 바랍니다.\n\n[식순]\n00:00 오프닝\n02:38 축하 무대 ①\n13:39 근황 보고는 핑계고\n1:13:59 신인상\n1:17:14 써브웨이 프레시&헬시 인기스타상\n1:21:29 럭키 드로우\n1:37:23 우수상\n1:41:28 핑계고 에피소드 작품상\n1:47:10 스핀오프 작품상\n1:55:16 유재석의 정\n2:05:00 축하 무대 ②\n2:18:52 최우수상\n2:24:53 대상\n2:40:05 엔딩\n\n───\n유선배 복지 콘텐츠 🐓핑계고🐓\n우리도 언제 올릴지 몰라요 ⚠불시 업로드⚠\n☁구독 & 좋아요 & 알림설정 필수☁\n\n───\n[채널 '뜬뜬' of 안테나플러스]\n연출 | 조은진 조수빈 김다윤 "
+    }
+  ],
+  "week1Tracking": {
+    "completed": [
+      {
+        "channel": "채널십오야",
+        "tier": "메가",
+        "video_title": "[2화] 팥떡 한쪽은 나눠먹지만 에너지드링크는 못 마시는 미식여행 | 🛫우리지금떠Na",
+        "video_url": "https://www.youtube.com/watch?v=vTbdr7zMEOg",
+        "tracked_date": "2026-12-17",
+        "checked_date": "2026-12-24",
+        "initial_text": "302.6만회",
+        "week1_text": "408.2만회",
+        "delta_text": "+105.6만회 (1.3배)"
+      },
+      {
+        "channel": "아무거나보틀 Anything Bottle 및 빠니보틀 Pani Bottle",
+        "tier": "메가",
+        "video_title": "폴란드 정통 가정식 식당 'Stary Dom'【미슐랭 탐방기】",
+        "video_url": "https://www.youtube.com/watch?v=cnyuKiI1x7s",
+        "tracked_date": "2026-12-17",
+        "checked_date": "2026-12-24",
+        "initial_text": "62.5만회",
+        "week1_text": "67.9만회",
+        "delta_text": "+5.4만회 (1.1배)"
+      },
+      {
+        "channel": "MMTG 문명특급",
+        "tier": "메가",
+        "video_title": "둠스데이 보러 가기 전 꼭 봐야 할 영상ㅣ✈️ MMTG SHOW (w. 크리스 헴스워스, 크리스 에반스)",
+        "video_url": "https://www.youtube.com/watch?v=BZQZvDk54nY",
+        "tracked_date": "2026-12-17",
+        "checked_date": "2026-12-24",
+        "initial_text": "11.8만회",
+        "week1_text": "68.3만회",
+        "delta_text": "+56.5만회 (5.8배)"
+      },
+      {
+        "channel": "요정재형",
+        "tier": "메가",
+        "video_title": "요정식탁 최초로 식사를 가져온 그녀",
+        "video_url": "https://www.youtube.com/watch?v=YyZRQEnbvY0",
+        "tracked_date": "2026-12-17",
+        "checked_date": "2026-12-24",
+        "initial_text": "66.2만회",
+        "week1_text": "75.9만회",
+        "delta_text": "+9.7만회 (1.1배)"
+      },
+      {
+        "channel": "육식맨 YOOXICMAN",
+        "tier": "경쟁",
+        "video_title": "스테이크 한 장에 40분을 쓸 가치가 있을까? (그릴수비드 vs 팬프라잉 비교 검증)",
+        "video_url": "https://www.youtube.com/watch?v=tZZtm5wi1Xo",
+        "tracked_date": "2026-12-17",
+        "checked_date": "2026-12-24",
+        "initial_text": "78.8만회",
+        "week1_text": "111.9만회",
+        "delta_text": "+33.1만회 (1.4배)"
+      },
+      {
+        "channel": "떡볶퀸 Tteokbokqueen",
+        "tier": "경쟁",
+        "video_title": "정말 마라엽떡이 제일 맛있을까?",
+        "video_url": "https://www.youtube.com/watch?v=iu-TQHNU14s",
+        "tracked_date": "2026-12-17",
+        "checked_date": "2026-12-24",
+        "initial_text": "6.8만회",
+        "week1_text": "16.1만회",
+        "delta_text": "+9.3만회 (2.4배)"
+      },
+      {
+        "channel": "빡다혜dahye",
+        "tier": "급상승",
+        "video_title": "머무르 - 꿈꾸던 어른이 되었나요? 원곡자 등장?! 노래 한 소절에 난리 난 주변 반응ㄷㄷ",
+        "video_url": "https://www.youtube.com/watch?v=AdY4Py_RwtM",
+        "tracked_date": "2026-12-17",
+        "checked_date": "2026-12-24",
+        "initial_text": "134.2만회",
+        "week1_text": "179.6만회",
+        "delta_text": "+45.4만회 (1.3배)"
+      },
+      {
+        "channel": "ootb STUDIO",
+        "tier": "메가",
+        "video_title": "핫플 성수동에 숨은 진짜 현지인 1등 맛집(feat. 미미미누) | 인기 맛집 | 곽범 [EN]",
+        "video_url": "https://www.youtube.com/watch?v=QcyCvOEscvg",
+        "tracked_date": "2026-12-17",
+        "checked_date": "2026-12-24",
+        "initial_text": "99.5만회",
+        "week1_text": "115.4만회",
+        "delta_text": "+15.9만회 (1.2배)"
+      },
+      {
+        "channel": "ENA 이엔에이",
+        "tier": "메가",
+        "video_title": "[9회 예고] 4라운드 여행 시작! 누구도 예상하지 못한 파트너의 정체는? #지구마불세계여행",
+        "video_url": "https://www.youtube.com/watch?v=l0K0vU6Q7os",
+        "tracked_date": "2026-12-17",
+        "checked_date": "2026-12-24",
+        "initial_text": "10.9만회",
+        "week1_text": "12.8만회",
+        "delta_text": "+1.9만회 (1.2배)"
+      },
+      {
+        "channel": "노빠꾸탁재훈",
+        "tier": "메가",
+        "video_title": "탁재훈 콘서트 일정 전격 공개 │ 노빠꾸탁재훈 시즌4",
+        "video_url": "https://www.youtube.com/watch?v=9H-fIlebwUM",
+        "tracked_date": "2026-12-16",
+        "checked_date": "2026-12-23",
+        "initial_text": "11.0만회",
+        "week1_text": "12.3만회",
+        "delta_text": "+1.3만회 (1.1배)"
+      },
+      {
+        "channel": "뜬뜬 DdeunDdeun",
+        "tier": "메가",
+        "video_title": "[EN] 🌧️비에 젖고 마술에 홀리는 깡촌 가족들의 낭만 실현기💫｜깡촌캉스2 EP.4 #유재석 #이동욱 #남창희 #이상이",
+        "video_url": "https://www.youtube.com/watch?v=Cx_IbOXCeJA",
+        "tracked_date": "2026-12-16",
+        "checked_date": "2026-12-23",
+        "initial_text": "486.6만회",
+        "week1_text": "631.1만회",
+        "delta_text": "+144.5만회 (1.3배)"
+      },
+      {
+        "channel": "슈카월드",
+        "tier": "메가",
+        "video_title": "나도 65세까지 다닐 수 있을까?",
+        "video_url": "https://www.youtube.com/watch?v=Q1WH_V74n24",
+        "tracked_date": "2026-12-16",
+        "checked_date": "2026-12-23",
+        "initial_text": "82.7만회",
+        "week1_text": "87.1만회",
+        "delta_text": "+4.4만회 (1.1배)"
+      }
+    ],
+    "upcoming": [
+      {
+        "channel": "집대성",
+        "tier": "메가",
+        "video_title": "[SUB] 음악 취향이라는 게 숨긴다고 숨겨지는 것도 아니고…🎧 음악으로 대동단결🤝| 빈집대성 ep.13 코드 쿤스트",
+        "video_url": "https://www.youtube.com/watch?v=hmF8U9s0JLc",
+        "tracked_date": "2026-12-18",
+        "due_date": "2026-12-25",
+        "days_left": "D-1",
+        "initial_text": "조회수 54.5만회"
+      },
+      {
+        "channel": "곽튜브",
+        "tier": "메가",
+        "video_title": "모든것이 처음인 우즈벡 형님들의 여행가이드 - 두바이(下)",
+        "video_url": "https://www.youtube.com/watch?v=OlgIUsBLyuo",
+        "tracked_date": "2026-12-18",
+        "due_date": "2026-12-25",
+        "days_left": "D-1",
+        "initial_text": "조회수 183.6만회"
+      },
+      {
+        "channel": "안녕하세요 최화정이에요",
+        "tier": "메가",
+        "video_title": "붕어빵 한마리 천원시대! 결국 비싸서 붕어빵 기계 구매한 최화정 겨울간식 리뷰(+어묵탕, 코코아)",
+        "video_url": "https://www.youtube.com/watch?v=taKUxHScVjo",
+        "tracked_date": "2026-12-18",
+        "due_date": "2026-12-25",
+        "days_left": "D-1",
+        "initial_text": "조회수 22.5만회"
+      },
+      {
+        "channel": "JUNYOUNG ARCHIVE",
+        "tier": "메가",
+        "video_title": "[VIETSUB] Hong Seok Cheon's Jewel Box EP.04 – Lee Jun Young",
+        "video_url": "https://www.youtube.com/watch?v=H20Q1vNsTUw",
+        "tracked_date": "2026-12-18",
+        "due_date": "2026-12-25",
+        "days_left": "D-1",
+        "initial_text": "조회수 34회"
+      },
+      {
+        "channel": "조현아의 평범한 목요일 밤",
+        "tier": "메가",
+        "video_title": "연말 정주행 드라마 찾는다고? 난 여기서 이런 선택을 해버려 | EP.82 | 대리수능 | 조현아의 평범한 목요일 밤",
+        "video_url": "https://www.youtube.com/watch?v=yVxZy51YClo",
+        "tracked_date": "2026-12-18",
+        "due_date": "2026-12-25",
+        "days_left": "D-1",
+        "initial_text": "조회수 2.5만회"
+      },
+      {
+        "channel": "EBSDocumentary (EBS 다큐)",
+        "tier": "경쟁",
+        "video_title": "하루 숙박하면 식사 세 끼에 맥주까지 무한리필로 주는 찜질방, 밥이 너무 맛있어서 식사하러 간다｜극한직업｜#골라듄다큐",
+        "video_url": "https://www.youtube.com/watch?v=-hEGnVJYALE",
+        "tracked_date": "2026-12-18",
+        "due_date": "2026-12-25",
+        "days_left": "D-1",
+        "initial_text": "조회수 177.3만회"
+      },
+      {
+        "channel": "입짧은햇님",
+        "tier": "경쟁",
+        "video_title": "[ENG] 통곱창과 통대창 그리고 K 디저트 볶음밥(+파김치)까지!! 먹방편/20220706방송",
+        "video_url": "https://www.youtube.com/watch?v=Zk3xhSIrz6Q",
+        "tracked_date": "2026-12-18",
+        "due_date": "2026-12-25",
+        "days_left": "D-1",
+        "initial_text": "조회수 80.2만회"
+      },
+      {
+        "channel": "tzuyang쯔양",
+        "tier": "메가",
+        "video_title": "\"우리 음식 맛없는데...\" 전메뉴 5900원 식당은 어떨까?🤔 서울 한복판 10년째 같은가격?! 제육 돈까스 라면",
+        "video_url": "https://www.youtube.com/watch?v=F2UmjCxjmvg",
+        "tracked_date": "2026-12-19",
+        "due_date": "2026-12-26",
+        "days_left": "D-2",
+        "initial_text": "조회수 51.5만회"
+      }
+    ],
+    "totalTracked": 142
+  },
+  "advertisers": [
+    {
+      "key": "떡볶퀸 Tteokbokqueen::KB",
+      "program": "떡볶퀸 Tteokbokqueen",
+      "channel_url": "https://www.youtube.com/@Tteokbokqueen",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "KB",
+      "industry": "금융/카드",
+      "guest": "단독 진행",
+      "count": 3,
+      "date": "2026.12.24",
+      "video": "마라탕집 사장님들이 싫어하는 두끼 근황",
+      "url": "https://www.youtube.com/watch?v=k8oESk7LoA8"
+    },
+    {
+      "key": "MMTG 문명특급::쿠팡플레이",
+      "program": "MMTG 문명특급",
+      "channel_url": "https://www.youtube.com/@mmtg_official",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "쿠팡플레이",
+      "industry": "이커머스",
+      "guest": "재재",
+      "count": 1,
+      "date": "2026.12.24",
+      "video": "[독점] 재재의 1:14 출장 인터뷰ㅣ✈️ MMTG SHOW (w. 해리 포터)",
+      "url": "https://www.youtube.com/watch?v=SQLXaS-wptw"
+    },
+    {
+      "key": "요정재형::냅냅(nap nap)",
+      "program": "요정재형",
+      "channel_url": "https://www.youtube.com/@fairyjaehyung",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "냅냅(nap nap)",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.24",
+      "video": "자식은 부모 닮는다더니 곰자도 안정형 꼬순내 스타일이시다..",
+      "url": "https://www.youtube.com/watch?v=Zp5JxbdBj_A"
+    },
+    {
+      "key": "정육왕 MeatCreator::정육왕, 군몽",
+      "program": "정육왕 MeatCreator",
+      "channel_url": "https://www.youtube.com/@meatcreator",
+      "tier": "경쟁",
+      "ad_type": "PPL+커머스",
+      "brand": "정육왕, 군몽",
+      "industry": "플랫폼/IT",
+      "guest": "데이비드 리 셰프",
+      "count": 1,
+      "date": "2026.12.24",
+      "video": "고기깡패 셰프가 스테이크 굽는법",
+      "url": "https://www.youtube.com/watch?v=bIkSXRpoqtw"
+    },
+    {
+      "key": "맛객리우A foodie::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "맛객리우A foodie",
+      "channel_url": "https://www.youtube.com/@Liwoo_foodie",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 5,
+      "date": "2026.12.23",
+      "video": "[맛객리우] 원하는 스시만 골라 먹는 심야 스시바🍣 & 이자카야 (소주도 있음)",
+      "url": "https://www.youtube.com/watch?v=59nDOcgd2Sw"
+    },
+    {
+      "key": "노빠꾸탁재훈::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "노빠꾸탁재훈",
+      "channel_url": "https://www.youtube.com/@nobacktak",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "아이칠린 주니",
+      "count": 3,
+      "date": "2026.12.23",
+      "video": "아이칠린 주니, 씨범이 형 어깨 루틴만큼 궁금한 그녀의 복근 루틴 │ 노빠꾸탁재훈 시즌4 EP.57",
+      "url": "https://www.youtube.com/watch?v=b6VM6ZtI9xI"
+    },
+    {
+      "key": "뜬뜬 DdeunDdeun::써브웨이",
+      "program": "뜬뜬 DdeunDdeun",
+      "channel_url": "https://www.youtube.com/@ddeunddeun",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "써브웨이",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.23",
+      "video": "[EN] 제4회 핑계고 시상식ㅣEP.125",
+      "url": "https://www.youtube.com/watch?v=SgA9TnYXv_k"
+    },
+    {
+      "key": "숏박스::아정당",
+      "program": "숏박스",
+      "channel_url": "https://www.youtube.com/@shortbox",
+      "tier": "메가",
+      "ad_type": "PPL+커머스",
+      "brand": "아정당",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.23",
+      "video": "이 가격에 이만한 매물 없어요",
+      "url": "https://www.youtube.com/watch?v=lgeQB44dPCg"
+    },
+    {
+      "key": "비밀이야 bimirya::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "비밀이야 bimirya",
+      "channel_url": "https://www.youtube.com/@bimirya",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.23",
+      "video": "예약 난이도 극악🔥손종원 셰프의 한식 다이닝  | 이타닉가든",
+      "url": "https://www.youtube.com/watch?v=mow4N3Yzuew"
+    },
+    {
+      "key": "짠한형 신동엽::아이엠샵",
+      "program": "짠한형 신동엽",
+      "channel_url": "https://www.youtube.com/@zzanbro",
+      "tier": "메가",
+      "ad_type": "커머스",
+      "brand": "아이엠샵",
+      "industry": "브랜드/소비재",
+      "guest": "이현, 송해나, 김진경, 고소현",
+      "count": 1,
+      "date": "2026.12.22",
+      "video": "이현이 송해나 김진경 고소현 [짠한형 EP.176] 골때리는 모델들! 줴줴이야~😎",
+      "url": "https://www.youtube.com/watch?v=86mk8jBVbTI"
+    },
+    {
+      "key": "삼프로TV 3PROTV::VIPS, 삼성, Deepp, 여행사",
+      "program": "삼프로TV 3PROTV",
+      "channel_url": "https://www.youtube.com/@3protv",
+      "tier": "메가",
+      "ad_type": "커머스",
+      "brand": "VIPS, 삼성, Deepp, 여행사",
+      "industry": "브랜드/소비재",
+      "guest": "빈센트, 정프로, 문서진, 김경환, 편다송, 손수연",
+      "count": 1,
+      "date": "2026.12.22",
+      "video": "[12월 22일 개장시황] 빈센트, 정프로, 문서진, 김경환, 편다송, 손수연 [더블 밸류업]",
+      "url": "https://www.youtube.com/watch?v=gXGpylZ0ufc"
+    },
+    {
+      "key": "피식대학Psick Univ::모두닥",
+      "program": "피식대학Psick Univ",
+      "channel_url": "https://www.youtube.com/@%ED%94%BC%EC%8B%9D%EB%8C%80%ED%95%99",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "모두닥",
+      "industry": "브랜드/소비재",
+      "guest": "권인하",
+      "count": 1,
+      "date": "2026.12.22",
+      "video": "권인하 콘서트에 올라갈 최종 1인 | 추구미가권인하 10화",
+      "url": "https://www.youtube.com/watch?v=P-jazRdoKEY"
+    },
+    {
+      "key": "워크맨-Workman::카카오 T 퀵·배송",
+      "program": "워크맨-Workman",
+      "channel_url": "https://www.youtube.com/@workman",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "카카오 T 퀵·배송",
+      "industry": "금융/카드",
+      "guest": "이준",
+      "count": 1,
+      "date": "2026.12.22",
+      "video": "[EN/JP] 한남동 유엔빌리지까지 배송 가는 퀵 기사의 하루 📦🏘️ㅣ카카오 T 퀵·배송ㅣ워크맨ㅣ이준",
+      "url": "https://www.youtube.com/watch?v=Iai8-eULb28"
+    },
+    {
+      "key": "취미로 요리하는 남자 Yonam::쏘카 블랙라벨",
+      "program": "취미로 요리하는 남자 Yonam",
+      "channel_url": "https://www.youtube.com/@%EC%B7%A8%EC%9A%94%EB%82%A8",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "쏘카 블랙라벨",
+      "industry": "금융/카드",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.22",
+      "video": "냉동실 털어서 떠난 차박 글램핑",
+      "url": "https://www.youtube.com/watch?v=Gkhoh5XPb0M"
+    },
+    {
+      "key": "히밥heebab::다이클로",
+      "program": "히밥heebab",
+      "channel_url": "https://www.youtube.com/@heebab",
+      "tier": "경쟁",
+      "ad_type": "커머스",
+      "brand": "다이클로",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.22",
+      "video": "60만원 어치 장보고 매니저님한테 요리해달라고 해봤습니다",
+      "url": "https://www.youtube.com/watch?v=_ct8DnjBtbc"
+    },
+    {
+      "key": "안될과학 Unrealscience::다큐멘터리",
+      "program": "안될과학 Unrealscience",
+      "channel_url": "https://www.youtube.com/@Unrealscience",
+      "tier": "메가",
+      "ad_type": "커머스",
+      "brand": "다큐멘터리",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.21",
+      "video": "[한글자막] 스타십 다큐멘터리 Don't Panic! 스타십 타워 캐치의 생생한 뒷 이야기! 16차 시험발사를 앞두고 꼭 봐야하는 영상!",
+      "url": "https://www.youtube.com/watch?v=HwIF-ht-AqM"
+    },
+    {
+      "key": "너덜트::Google Gemini",
+      "program": "너덜트",
+      "channel_url": "https://www.youtube.com/@NERDULT",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "Google Gemini",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.21",
+      "video": "꿈꾸던 인턴",
+      "url": "https://www.youtube.com/watch?v=7cLanQralrs"
+    },
+    {
+      "key": "정육왕 MeatCreator::청주 삼미원",
+      "program": "정육왕 MeatCreator",
+      "channel_url": "https://www.youtube.com/@meatcreator",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "청주 삼미원",
+      "industry": "플랫폼/IT",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.21",
+      "video": "청주에서 여기보다 잘하는 짝갈비집 있나요..? 정육왕 픽 청주 1등 미친원육!!",
+      "url": "https://www.youtube.com/watch?v=d1aHsEQjW7o"
+    },
+    {
+      "key": "놀면 뭐하니?::EQL",
+      "program": "놀면 뭐하니?",
+      "channel_url": "https://www.youtube.com/@Hangoutwith_Yoo",
+      "tier": "메가",
+      "ad_type": "커머스",
+      "brand": "EQL",
+      "industry": "브랜드/소비재",
+      "guest": "유재석, 하하, 주우재, 허경환",
+      "count": 2,
+      "date": "2026.12.20",
+      "video": "[놀면 뭐하니] 뜨거운 열기 속에 이어지는 본선무대 2부!! 생각도 못한 히든게스트의 등장..?!",
+      "url": "https://www.youtube.com/watch?v=yL0w-waaW0k"
+    },
+    {
+      "key": "미미미누::제이스(XEIIS), 쌤소나이트 레드",
+      "program": "미미미누",
+      "channel_url": "https://www.youtube.com/@mimiminu_official",
+      "tier": "메가",
+      "ad_type": "커머스",
+      "brand": "제이스(XEIIS), 쌤소나이트 레드",
+      "industry": "플랫폼/IT",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.20",
+      "video": "“한국외대 편에 나온 여학생 분 제 이상형이에요” 서울시립대학교 가서 대학생들 학점 판독하고 왔습니다 | 허수판독기 38화",
+      "url": "https://www.youtube.com/watch?v=d8lEI6-cGxI"
+    },
+    {
+      "key": "tzuyang쯔양::굿쯔, 가든즈",
+      "program": "tzuyang쯔양",
+      "channel_url": "https://www.youtube.com/@tzuyang6145",
+      "tier": "메가",
+      "ad_type": "커머스",
+      "brand": "굿쯔, 가든즈",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 3,
+      "date": "2026.12.19",
+      "video": "\"우리 음식 맛없는데...\" 전메뉴 5900원 식당은 어떨까?🤔 서울 한복판 10년째 같은가격?! 제육 돈까스 라면",
+      "url": "https://www.youtube.com/watch?v=F2UmjCxjmvg"
+    },
+    {
+      "key": "백종원 PAIK JONG WON::더본코리아",
+      "program": "백종원 PAIK JONG WON",
+      "channel_url": "https://www.youtube.com/@paik_jongwon",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "더본코리아",
+      "industry": "주류/음료",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.19",
+      "video": "'새마을식당'의 가장 '새마을식당'다운 도전",
+      "url": "https://www.youtube.com/watch?v=w-AHBXMm8Sg"
+    },
+    {
+      "key": "디글 클래식 :Diggle Classic::티빙",
+      "program": "디글 클래식 :Diggle Classic",
+      "channel_url": "https://www.youtube.com/@DiggleClassic",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "티빙",
+      "industry": "브랜드/소비재",
+      "guest": "정신과 전문의",
+      "count": 1,
+      "date": "2026.12.19",
+      "video": "[#유퀴즈온더블럭] 주말에 푹 쉬면 좀 나아지겠지😓 휴식 전문 정신과 전문의가 알려주는 쉬어도 쉬어도 피곤한 이유⁉️ | #티비빅",
+      "url": "https://www.youtube.com/watch?v=TX5GmQsIiCE"
+    },
+    {
+      "key": "스튜디오 수제::브라운물티슈",
+      "program": "스튜디오 수제",
+      "channel_url": "https://www.youtube.com/@STUDIO_SUZE",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "브라운물티슈",
+      "industry": "브랜드/소비재",
+      "guest": "풍자",
+      "count": 1,
+      "date": "2026.12.19",
+      "video": "또간집 사상 최초 💥연장전💥 풍자 자존심 걸고 영종도 끝까지 갑니다. | 또간집 EP.115",
+      "url": "https://www.youtube.com/watch?v=dRCJikQSF2g"
+    },
+    {
+      "key": "1분요리 뚝딱이형::뚝딱이형 푸드몰",
+      "program": "1분요리 뚝딱이형",
+      "channel_url": "https://www.youtube.com/@1mincook",
+      "tier": "경쟁",
+      "ad_type": "커머스",
+      "brand": "뚝딱이형 푸드몰",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.19",
+      "video": "나는 배고플 때 이렇게 해버려!",
+      "url": "https://www.youtube.com/watch?v=Fx3wm5ZAfAk"
+    },
+    {
+      "key": "비밀이야 bimirya::삼성",
+      "program": "비밀이야 bimirya",
+      "channel_url": "https://www.youtube.com/@bimirya",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "삼성",
+      "industry": "가전/테크",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.19",
+      "video": "방어 이전엔 참치가 있었다🐟 다시 찾은 레전드 한국식 일식집 | 선릉역 몰타참치",
+      "url": "https://www.youtube.com/watch?v=18rs7A0U9Jw"
+    },
+    {
+      "key": "집대성::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "집대성",
+      "channel_url": "https://www.youtube.com/@ZIP_DS",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "코드 쿤스트",
+      "count": 2,
+      "date": "2026.12.18",
+      "video": "[SUB] 음악 취향이라는 게 숨긴다고 숨겨지는 것도 아니고…🎧 음악으로 대동단결🤝| 빈집대성 ep.13 코드 쿤스트",
+      "url": "https://www.youtube.com/watch?v=hmF8U9s0JLc"
+    },
+    {
+      "key": "곽튜브::두바이 관광청, 러너블",
+      "program": "곽튜브",
+      "channel_url": "https://www.youtube.com/@JBKWAK",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "두바이 관광청, 러너블",
+      "industry": "브랜드/소비재",
+      "guest": "우즈벡 형님들",
+      "count": 1,
+      "date": "2026.12.18",
+      "video": "모든것이 처음인 우즈벡 형님들의 여행가이드 - 두바이(下)",
+      "url": "https://www.youtube.com/watch?v=OlgIUsBLyuo"
+    },
+    {
+      "key": "안녕하세요 최화정이에요::아누아",
+      "program": "안녕하세요 최화정이에요",
+      "channel_url": "https://www.youtube.com/@hellochoihwajung",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "아누아",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.18",
+      "video": "붕어빵 한마리 천원시대! 결국 비싸서 붕어빵 기계 구매한 최화정 겨울간식 리뷰(+어묵탕, 코코아)",
+      "url": "https://www.youtube.com/watch?v=taKUxHScVjo"
+    },
+    {
+      "key": "EBSDocumentary (EBS 다큐)::골라듄몰",
+      "program": "EBSDocumentary (EBS 다큐)",
+      "channel_url": "https://www.youtube.com/@huntaetv",
+      "tier": "경쟁",
+      "ad_type": "PPL+커머스",
+      "brand": "골라듄몰",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.18",
+      "video": "하루 숙박하면 식사 세 끼에 맥주까지 무한리필로 주는 찜질방, 밥이 너무 맛있어서 식사하러 간다｜극한직업｜#골라듄다큐",
+      "url": "https://www.youtube.com/watch?v=-hEGnVJYALE"
+    },
+    {
+      "key": "채널십오야::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "채널십오야",
+      "channel_url": "https://www.youtube.com/@15ya_egg",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "이광수, 도경수, 나영석",
+      "count": 1,
+      "date": "2026.12.17",
+      "video": "[2화] 팥떡 한쪽은 나눠먹지만 에너지드링크는 못 마시는 미식여행 | 🛫우리지금떠Na",
+      "url": "https://www.youtube.com/watch?v=vTbdr7zMEOg"
+    },
+    {
+      "key": "MMTG 문명특급::월트디즈니, 어벤져스: 둠스데이",
+      "program": "MMTG 문명특급",
+      "channel_url": "https://www.youtube.com/@mmtg_official",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "월트디즈니, 어벤져스: 둠스데이",
+      "industry": "브랜드/소비재",
+      "guest": "크리스 헴스워스, 크리스 에반스",
+      "count": 1,
+      "date": "2026.12.17",
+      "video": "둠스데이 보러 가기 전 꼭 봐야 할 영상ㅣ✈️ MMTG SHOW (w. 크리스 헴스워스, 크리스 에반스)",
+      "url": "https://www.youtube.com/watch?v=BZQZvDk54nY"
+    },
+    {
+      "key": "요정재형::배민B마트, 배민클럽",
+      "program": "요정재형",
+      "channel_url": "https://www.youtube.com/@fairyjaehyung",
+      "tier": "메가",
+      "ad_type": "PPL+커머스",
+      "brand": "배민B마트, 배민클럽",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.17",
+      "video": "요정식탁 최초로 식사를 가져온 그녀",
+      "url": "https://www.youtube.com/watch?v=YyZRQEnbvY0"
+    },
+    {
+      "key": "육식맨 YOOXICMAN::카비아 티타늄 프라이팬",
+      "program": "육식맨 YOOXICMAN",
+      "channel_url": "https://www.youtube.com/@YOOXICMAN",
+      "tier": "경쟁",
+      "ad_type": "PPL+커머스",
+      "brand": "카비아 티타늄 프라이팬",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.17",
+      "video": "스테이크 한 장에 40분을 쓸 가치가 있을까? (그릴수비드 vs 팬프라잉 비교 검증)",
+      "url": "https://www.youtube.com/watch?v=tZZtm5wi1Xo"
+    },
+    {
+      "key": "ootb STUDIO::메디테라피",
+      "program": "ootb STUDIO",
+      "channel_url": "https://www.youtube.com/@STUDIO_SUZE",
+      "tier": "메가",
+      "ad_type": "커머스",
+      "brand": "메디테라피",
+      "industry": "식품/HMR",
+      "guest": "미미미누",
+      "count": 1,
+      "date": "2026.12.17",
+      "video": "핫플 성수동에 숨은 진짜 현지인 1등 맛집(feat. 미미미누) | 인기 맛집 | 곽범 [EN]",
+      "url": "https://www.youtube.com/watch?v=QcyCvOEscvg"
+    },
+    {
+      "key": "뜬뜬 DdeunDdeun::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "뜬뜬 DdeunDdeun",
+      "channel_url": "https://www.youtube.com/@ddeunddeun",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "유재석, 이동욱, 남창희, 이상이",
+      "count": 1,
+      "date": "2026.12.16",
+      "video": "[EN] 🌧️비에 젖고 마술에 홀리는 깡촌 가족들의 낭만 실현기💫｜깡촌캉스2 EP.4 #유재석 #이동욱 #남창희 #이상이",
+      "url": "https://www.youtube.com/watch?v=Cx_IbOXCeJA"
+    },
+    {
+      "key": "이상한 과자가게  weird sweets shop::나랑드사이다",
+      "program": "이상한 과자가게  weird sweets shop",
+      "channel_url": "https://www.youtube.com/@sweetshop_s2",
+      "tier": "경쟁",
+      "ad_type": "PPL+커머스",
+      "brand": "나랑드사이다",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.16",
+      "video": "사이다 20캔 들어간 어항젤리",
+      "url": "https://www.youtube.com/watch?v=xG7R9Kl8Y2g"
+    },
+    {
+      "key": "비밀이야 bimirya::0UPe9TE",
+      "program": "비밀이야 bimirya",
+      "channel_url": "https://www.youtube.com/@bimirya",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "0UPe9TE",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.16",
+      "video": "20년 전부터 다닌, 목포 맛집 대방출⭐ | 이대로만 가면 실패 없음!! | 덕인홍어집, 조선쫄복탕, 영란횟집, 성식당",
+      "url": "https://www.youtube.com/watch?v=4ZN2ZLE55j8"
+    },
+    {
+      "key": "삼프로TV 3PROTV::리싱크몰, 에듀플렉스",
+      "program": "삼프로TV 3PROTV",
+      "channel_url": "https://www.youtube.com/@3protv",
+      "tier": "메가",
+      "ad_type": "커머스",
+      "brand": "리싱크몰, 에듀플렉스",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.15",
+      "video": "[26.12.14 오후 방송 전체보기] 코스닥 중심의 반등, 오늘 시장 다시 회복….이번주 물가·반도체 실적이 산타 불러올까?",
+      "url": "https://www.youtube.com/watch?v=R_02YdRlM-Y"
+    },
+    {
+      "key": "워크맨-Workman::비플레인",
+      "program": "워크맨-Workman",
+      "channel_url": "https://www.youtube.com/@workman",
+      "tier": "메가",
+      "ad_type": "PPL+커머스",
+      "brand": "비플레인",
+      "industry": "가전/테크",
+      "guest": "이준",
+      "count": 1,
+      "date": "2026.12.15",
+      "video": "[EN/JP] 손님~ 이달의 아트 어떤 걸로 해드릴까요? 🎀 ㅣ네일아트ㅣ워크맨ㅣ이준",
+      "url": "https://www.youtube.com/watch?v=gULPNElLRFs"
+    },
+    {
+      "key": "취미로 요리하는 남자 Yonam::하다나",
+      "program": "취미로 요리하는 남자 Yonam",
+      "channel_url": "https://www.youtube.com/@%EC%B7%A8%EC%9A%94%EB%82%A8",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "하다나",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.15",
+      "video": "아내를 위한 한식 밀프랩 30끼",
+      "url": "https://www.youtube.com/watch?v=tJpYfFB9X_4"
+    },
+    {
+      "key": "히밥heebab::한국쌀산업연합회",
+      "program": "히밥heebab",
+      "channel_url": "https://www.youtube.com/@heebab",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "한국쌀산업연합회",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.15",
+      "video": "갓 지은 밥에 배부를 때까지 계속 무한리필되는 게장+계란 먹방",
+      "url": "https://www.youtube.com/watch?v=052OdJkVCFw"
+    },
+    {
+      "key": "iMBC연예::히밥",
+      "program": "iMBC연예",
+      "channel_url": "https://www.youtube.com/@short_mouth_sun",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "히밥",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.15",
+      "video": "174만 유튜버 히밥, 광고비 5천만 원 요구 의혹 해명 \"터무니없는 사칭\" [투데이 '픽'/iMBC연예뉴스]",
+      "url": "https://www.youtube.com/watch?v=c901BsMyAyE"
+    },
+    {
+      "key": "안될과학 Unrealscience::안될과학-모어사이언스 스마트스토어",
+      "program": "안될과학 Unrealscience",
+      "channel_url": "https://www.youtube.com/@Unrealscience",
+      "tier": "메가",
+      "ad_type": "커머스",
+      "brand": "안될과학-모어사이언스 스마트스토어",
+      "industry": "브랜드/소비재",
+      "guest": "강민구 교수",
+      "count": 1,
+      "date": "2026.12.14",
+      "video": "전자의 질량이 무한대? 한국 연구진이 만든 놀라운 신물질 ‘카고민’으로 상온 양자컴퓨터 가능해진다 (서울대 강민구 교수)",
+      "url": "https://www.youtube.com/watch?v=KYnCJn6R2mU"
+    },
+    {
+      "key": "너덜트::로보락 F25 Ultra Steam Gen 2",
+      "program": "너덜트",
+      "channel_url": "https://www.youtube.com/@NERDULT",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "로보락 F25 Ultra Steam Gen 2",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.14",
+      "video": "어느 날 더러운 남자와 살게 되었다",
+      "url": "https://www.youtube.com/watch?v=gzyKacRPut0"
+    },
+    {
+      "key": "너덜트::밥풀릭스",
+      "program": "너덜트",
+      "channel_url": "https://www.youtube.com/@NERDULT",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "밥풀릭스",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.14",
+      "video": "만나면 지능 낮아짐",
+      "url": "https://www.youtube.com/watch?v=PLpZqrveDvs"
+    },
+    {
+      "key": "잡식맨 JOBXICMAN::굽네",
+      "program": "잡식맨 JOBXICMAN",
+      "channel_url": "https://www.youtube.com/@YOOXICMAN",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "굽네",
+      "industry": "자동차/모빌리티",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.13",
+      "video": "굽네 1황 고추바사삭의 자리를 위협한다는 신메뉴 먹어봤습니다. (굽네 신메뉴 '파떡치')",
+      "url": "https://www.youtube.com/watch?v=P9HsgFVgjkQ"
+    },
+    {
+      "key": "정육왕 MeatCreator::정육왕 고단백 돼지안심 소세지",
+      "program": "정육왕 MeatCreator",
+      "channel_url": "https://www.youtube.com/@meatcreator",
+      "tier": "경쟁",
+      "ad_type": "PPL+커머스",
+      "brand": "정육왕 고단백 돼지안심 소세지",
+      "industry": "플랫폼/IT",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.13",
+      "video": "현지 홍소육은 진짜 맛있을까? / 상해 원조 게살비빔면, 홍소육, 야식 맛집",
+      "url": "https://www.youtube.com/watch?v=Xt0UscuOjfE"
+    },
+    {
+      "key": "떡볶퀸 Tteokbokqueen::라볶퀸, GS25",
+      "program": "떡볶퀸 Tteokbokqueen",
+      "channel_url": "https://www.youtube.com/@Tteokbokqueen",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "라볶퀸, GS25",
+      "industry": "금융/카드",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.13",
+      "video": "2+1 터졌다! 3,333원으로 도파민 꽉 껴;;",
+      "url": "https://www.youtube.com/watch?v=iid0Okor244"
+    },
+    {
+      "key": "유노-Yuno::보물섬",
+      "program": "유노-Yuno",
+      "channel_url": "https://www.youtube.com/@%EC%9C%A0%EB%85%B8-Yuno",
+      "tier": "급상승",
+      "ad_type": "PPL",
+      "brand": "보물섬",
+      "industry": "금융/카드",
+      "guest": "보물섬-현석, 재넌",
+      "count": 1,
+      "date": "2026.12.13",
+      "video": "200만 유튜버가 구독자들 몰래 차린 식당에서 최고 매출 내드리고 왔습니다🔥 (with.보물섬-현석님, 재넌)",
+      "url": "https://www.youtube.com/watch?v=sJyH4FGT0Wg"
+    },
+    {
+      "key": "채널십오야::tvN 십오야",
+      "program": "채널십오야",
+      "channel_url": "https://www.youtube.com/@15ya_egg",
+      "tier": "급상승",
+      "ad_type": "PPL",
+      "brand": "tvN 십오야",
+      "industry": "브랜드/소비재",
+      "guest": "유튜버 다수 출연",
+      "count": 1,
+      "date": "2026.12.13",
+      "video": "🔔EP.1 FULL | 대한민국 유튜버 역사상 이런 날도 옵니다 | 🔔유튜버 골든벨",
+      "url": "https://www.youtube.com/watch?v=Mwncl5gTHFQ"
+    },
+    {
+      "key": "육식맨 YOOXICMAN::디아지오코리아",
+      "program": "육식맨 YOOXICMAN",
+      "channel_url": "https://www.youtube.com/@YOOXICMAN",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "디아지오코리아",
+      "industry": "유통/편의점",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.13",
+      "video": "스코틀랜드 위스키 증류소 탐방기 : 오직 위스키 한 잔을 위한 3일간의 800km 로드 트립",
+      "url": "https://www.youtube.com/watch?v=sfuLdXKBQtA"
+    },
+    {
+      "key": "정육왕 MeatCreator::정육왕 제품",
+      "program": "정육왕 MeatCreator",
+      "channel_url": "https://www.youtube.com/@meatcreator",
+      "tier": "경쟁",
+      "ad_type": "PPL+커머스",
+      "brand": "정육왕 제품",
+      "industry": "플랫폼/IT",
+      "guest": "이상근",
+      "count": 1,
+      "date": "2026.12.13",
+      "video": "미슐랭 1스타 셰프가 스테이크 굽는법",
+      "url": "https://www.youtube.com/watch?v=uZ5DyDwMsaQ"
+    },
+    {
+      "key": "백종원 PAIK JONG WON::(주)더본코리아",
+      "program": "백종원 PAIK JONG WON",
+      "channel_url": "https://www.youtube.com/@paik_jongwon",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "(주)더본코리아",
+      "industry": "브랜드/소비재",
+      "guest": "구독자",
+      "count": 1,
+      "date": "2026.12.12",
+      "video": "이번 팔도 홍콩반점 짬뽕은 구독자분들과 함께 먹어봤습니다",
+      "url": "https://www.youtube.com/watch?v=9Un93gHYypM"
+    },
+    {
+      "key": "1분요리 뚝딱이형::1분요리 뚝딱이형 푸드몰",
+      "program": "1분요리 뚝딱이형",
+      "channel_url": "https://www.youtube.com/@1mincook",
+      "tier": "경쟁",
+      "ad_type": "커머스",
+      "brand": "1분요리 뚝딱이형 푸드몰",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.12",
+      "video": "이렇게 쉬운데 여태껏 왜 사 먹었죠?",
+      "url": "https://www.youtube.com/watch?v=_raJZCEGVGw"
+    },
+    {
+      "key": "비밀이야 bimirya::유로까브",
+      "program": "비밀이야 bimirya",
+      "channel_url": "https://www.youtube.com/@bimirya",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "유로까브",
+      "industry": "브랜드/소비재",
+      "guest": "소믈리에",
+      "count": 1,
+      "date": "2026.12.12",
+      "video": "(최신ver.) 비밀이야 셀러를 본 소믈리에들의 반응은? | with 유로까브",
+      "url": "https://www.youtube.com/watch?v=rLGrnGev8Mg"
+    },
+    {
+      "key": "오씨네학교::미분류 광고주 (영상 확인 필요)",
+      "program": "오씨네학교",
+      "channel_url": "https://www.youtube.com/@oc_school",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "미분류 광고주 (영상 확인 필요)",
+      "industry": "기타/확인필요",
+      "guest": "-",
+      "count": 5,
+      "date": "2026.12.11",
+      "video": "[최신] 유튜브 유료광고 표시 방법 가이드라인",
+      "url": "https://www.youtube.com/watch?v=ZN25F9byTE4"
+    },
+    {
+      "key": "짠한형 신동엽::해시박스 몬스터",
+      "program": "짠한형 신동엽",
+      "channel_url": "https://www.youtube.com/@zzanbro",
+      "tier": "메가",
+      "ad_type": "커머스",
+      "brand": "해시박스 몬스터",
+      "industry": "브랜드/소비재",
+      "guest": "성시경",
+      "count": 1,
+      "date": "2026.12.11",
+      "video": "[ENG SUB] 성시경 [짠한형 EP.151] 👑 이윽고 등장한 고막 남친 👂",
+      "url": "https://www.youtube.com/watch?v=flVWnlf6tZ4"
+    },
+    {
+      "key": "스튜디오 수제::잇더핏",
+      "program": "스튜디오 수제",
+      "channel_url": "https://www.youtube.com/@STUDIO_SUZE",
+      "tier": "메가",
+      "ad_type": "PPL+커머스",
+      "brand": "잇더핏",
+      "industry": "브랜드/소비재",
+      "guest": "풍자",
+      "count": 1,
+      "date": "2026.12.11",
+      "video": "🔥풍자 홈타운 영종도 상륙🔥 풍자가 숨겨왔던 또간집 털림..? | 또간집 EP.114",
+      "url": "https://www.youtube.com/watch?v=UNAu-mPGVIU"
+    },
+    {
+      "key": "집대성::지용이",
+      "program": "집대성",
+      "channel_url": "https://www.youtube.com/@ZIP_DS",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "지용이",
+      "industry": "브랜드/소비재",
+      "guest": "지용이 형, 영배 형",
+      "count": 1,
+      "date": "2026.12.11",
+      "video": "[SUB] 빈집 잘 지키고 있나?👀 집주인의 생존 신고 with 지용이 형, 영배 형",
+      "url": "https://www.youtube.com/watch?v=yye3P7cAduM"
+    },
+    {
+      "key": "1분만::1분만 책",
+      "program": "1분만",
+      "channel_url": "https://www.youtube.com/@JUST1MIN",
+      "tier": "급상승",
+      "ad_type": "커머스",
+      "brand": "1분만 책",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.11",
+      "video": "리센느가 요즘 대세가 된 이유",
+      "url": "https://www.youtube.com/watch?v=unkEczO8hp8"
+    },
+    {
+      "key": "연예 기록부::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "연예 기록부",
+      "channel_url": "https://www.youtube.com/@%EC%97%B0%EC%98%88%EA%B8%B0%EB%A1%9D%EB%B6%80TV",
+      "tier": "급상승",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.11",
+      "video": "2026 먹방 유튜버 월수입 TOP 10｜쯔양·햄지·히밥, 누가 1위?",
+      "url": "https://www.youtube.com/watch?v=Q-nKi0fYNJc"
+    },
+    {
+      "key": "조현아의 평범한 목요일 밤::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "조현아의 평범한 목요일 밤",
+      "channel_url": "https://www.youtube.com/@commonthursday_official",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "현아 외 5명",
+      "count": 1,
+      "date": "2026.12.11",
+      "video": "원투쓰리포파이브식세븐~🎶 (feat. 현아) 그 쓰리가 불참해서 식스지만 현아 포함하면 원래 세븐이긴 함. l EP.82 l 식스 더 뮤지컬 l 조현아의 평범한 목요일 밤",
+      "url": "https://www.youtube.com/watch?v=8qWumCqZp6E"
+    }
+  ],
+  "govBids": [
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (경상북도)",
+      "budget": "12.0억 원",
+      "budget_krw": 1199998000,
+      "tier": "1억+",
+      "title": "2027년 경상북도 뉴미디어 채널 운영 및 홍보콘텐츠 제작 용역",
+      "keywords": "콘텐츠 제작 · 미디어 · 뉴미디어",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922545&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-7",
+      "deadline": "2026.12.31",
+      "agency": "나라장터 ((주)굿먼데이)",
+      "budget": "6.6억 원",
+      "budget_krw": 660000000,
+      "tier": "1억+",
+      "title": "2026년 해외 온라인 플랫폼 활용지원 사업 - 인플루언서 마케팅",
+      "keywords": "마케팅 · 플랫폼",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922243&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (한국에너지정보문화재단)",
+      "budget": "2.7억 원",
+      "budget_krw": 272362000,
+      "tier": "1억+",
+      "title": "2027년 한국에너지정보문화재단 유튜브·인스타그램 제작 및 운영 용역",
+      "keywords": "유튜브 · 문화",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916179&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (주식회사 스튜디오셰퍼드)",
+      "budget": "2.2억 원",
+      "budget_krw": 220000000,
+      "tier": "1억+",
+      "title": "드라마 쓰리세컨즈 무술 용역",
+      "keywords": "드라마",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919158&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (충청남도 보령시)",
+      "budget": "2.0억 원",
+      "budget_krw": 202013000,
+      "tier": "1억+",
+      "title": "2027년 보령시 SNS  동영상 콘텐츠 제작",
+      "keywords": "동영상 · 콘텐츠 제작 · SNS",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919067&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (국방기술품질원)",
+      "budget": "2.0억 원",
+      "budget_krw": 196000000,
+      "tier": "1억+",
+      "title": "2027-2028년 국방기술품질원  미디어룸 콘텐츠 제작 및 운영",
+      "keywords": "콘텐츠 제작 · 미디어 · 콘텐츠",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920596&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (경상남도교육청)",
+      "budget": "1.6억 원",
+      "budget_krw": 157839000,
+      "tier": "1억+",
+      "title": "2027. 경남교육 소설미디어(SNS) 운영 용역(새로운 공고)",
+      "keywords": "SNS · 미디어",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921873&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (문화체육관광부 국립중앙박물관 청주박물관)",
+      "budget": "1.5억 원",
+      "budget_krw": 151450000,
+      "tier": "1억+",
+      "title": "2027년 국립청주박물관 특별전「시대를 바꾸는 힘」전시영상 제작 및 설치",
+      "keywords": "영상 제작 · 영상",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910625&bidPbancOrd=000"
+    },
+    {
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (주식회사 케이티스포츠)",
+      "budget": "1.3억 원",
+      "budget_krw": 132000000,
+      "tier": "1억+",
+      "title": "2027시즌 kt wiz 홈경기 마케팅영상(전광판) 제작 용역",
+      "keywords": "영상 · 마케팅",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920184&bidPbancOrd=000"
+    },
+    {
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (재단법인 화성에프씨)",
+      "budget": "1.1억 원",
+      "budget_krw": 114999999,
+      "tier": "1억+",
+      "title": "2027 화성FC 뉴미디어 콘텐츠 제작 용역",
+      "keywords": "콘텐츠 제작 · 미디어 · 뉴미디어",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917751&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (방송미디어통신위원회)",
+      "budget": "1.1억 원",
+      "budget_krw": 111146000,
+      "tier": "1억+",
+      "title": "2027년 방송미디어통신위원회 사이버보안 수준제고 위탁 용역사업",
+      "keywords": "방송 · 미디어",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921495&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (한국의료분쟁조정중재원)",
+      "budget": "1.1억 원",
+      "budget_krw": 108700000,
+      "tier": "1억+",
+      "title": "2027년 의료중재원 SNS 홍보 및 홍보부스 용역",
+      "keywords": "SNS · 홍보",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921504&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (한국의료분쟁조정중재원)",
+      "budget": "1.1억 원",
+      "budget_krw": 108700000,
+      "tier": "1억+",
+      "title": "2027년 의료중재원 SNS 홍보 및 홍보부스 용역 조달계약 추진",
+      "keywords": "SNS · 홍보",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921504&bidPbancOrd=001"
+    },
+    {
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (재단법인 안양시민프로축구단)",
+      "budget": "1.0억 원",
+      "budget_krw": 104500000,
+      "tier": "1억+",
+      "title": "2027년 FC안양 유튜브 영상 제작 용역",
+      "keywords": "영상 제작 · 유튜브 · 영상",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919960&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-4",
+      "deadline": "2026.12.28",
+      "agency": "나라장터 (가톨릭대학교 산학협력단)",
+      "budget": "1.0억 원",
+      "budget_krw": 100000000,
+      "tier": "1억+",
+      "title": "스타트업 연계 AI 마케팅 컨설팅 프로젝트 운영 용역",
+      "keywords": "AI · 마케팅",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910577&bidPbancOrd=001"
+    },
+    {
+      "dday": "입찰/공고",
+      "deadline": "원문 확인",
+      "agency": "나라장터·공공입찰 동향",
+      "budget": "1.0억 원",
+      "budget_krw": 100000000,
+      "tier": "1억+",
+      "title": "공정위, 광고영상 제작 분야의 불공정하도급거래행위 , 시정과 과징금 1억 9,300만원 부과",
+      "keywords": "영상 제작 · 영상",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vcVVxMmhkSV83enNERFZzaEdMVE90SzRqeXlnMnZCd3lfbXBkZWJUVVpHYWNhckpVeDNnVjM5WHlzZmUxWUVOYk9aQmlXSVFMVFhueFhvb1YtM0hyN0lEU3pmWC1GVnhlNmcxU0dB?oc=5"
+    },
+    {
+      "dday": "D-14",
+      "deadline": "2027.01.07",
+      "agency": "나라장터 (인천광역시 부평구)",
+      "budget": "9,000만 원",
+      "budget_krw": 90000000,
+      "tier": "전략추천",
+      "title": "2027년 부평구 온라인 홍보 영상 제작 및 실시간 중계 용역",
+      "keywords": "영상 제작 · 홍보 영상 · 영상",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920076&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-12",
+      "deadline": "2027.01.05",
+      "agency": "나라장터 (방송미디어통신위원회)",
+      "budget": "8,800만 원",
+      "budget_krw": 88000000,
+      "tier": "전략추천",
+      "title": "2026년도 방송미디어통신위원회 연차보고서 발간",
+      "keywords": "방송 · 미디어",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919053&bidPbancOrd=000"
+    },
+    {
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (수협중앙회)",
+      "budget": "8,538만 원",
+      "budget_krw": 85387500,
+      "tier": "전략추천",
+      "title": "홈쇼핑 방송 DP 및 판넬(소품) 제작 용역업체 선정(재공고)",
+      "keywords": "방송",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920089&bidPbancOrd=000"
+    },
+    {
+      "dday": "D-11",
+      "deadline": "2027.01.04",
+      "agency": "나라장터 (연암대학교 산학협력단)",
+      "budget": "8,000만 원",
+      "budget_krw": 80000000,
+      "tier": "전략추천",
+      "title": "연암대학교 충청남도 지역성장 인재양성체계(앵커) 사업 충남형 공유대학 온라인 교육 콘텐츠 제작업체 선정",
+      "keywords": "콘텐츠 제작 · 콘텐츠",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918838&bidPbancOrd=000"
+    }
+  ],
+  "market": [
+    {
+      "name": "KOSPI",
+      "value": "5,254.86",
+      "change": "+1.96%",
+      "dir": "up"
+    },
+    {
+      "name": "KOSDAQ",
+      "value": "736.21",
+      "change": "-0.98%",
+      "dir": "down"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,378.44",
+      "change": "+5.80%",
+      "dir": "up"
+    },
+    {
+      "name": "NASDAQ",
+      "value": "25,028.96",
+      "change": "+6.74%",
+      "dir": "up"
+    },
+    {
+      "name": "원/달러",
+      "value": "1,336.7원",
+      "change": "-0.16%",
+      "dir": "down"
+    },
+    {
+      "name": "원/100엔",
+      "value": "824.5원",
+      "change": "-0.55%",
+      "dir": "down"
+    }
+  ]
+}
