@@ -1,0 +1,1219 @@
+{
+  "date": "2026-12-26",
+  "weekday": "토",
+  "dateLabel": "2026.12.26 (토) · 07:00 업데이트",
+  "generatedAt": "2026-12-26 01:11:36",
+  "addedAdsToday": 1,
+  "signals": [
+    {
+      "badge": "드라마",
+      "color": "var(--purple)",
+      "href": "#article-1",
+      "title": "김윤석·전도연·한소희… tvN, 내년 안방극장 꽉 채운다",
+      "desc": "김윤석·전도연·한소희… tvN, 내년 안방극장 꽉 채운다 이데일리"
+    },
+    {
+      "badge": "AI",
+      "color": "var(--blue)",
+      "href": "#article-5",
+      "title": "제논 “멀티·퍼스널 에이전트, 기업 AI 시장 주도할 것”",
+      "desc": "제논 “멀티·퍼스널 에이전트, 기업 AI 시장 주도할 것” 전자신문"
+    },
+    {
+      "badge": "YT",
+      "color": "var(--rose)",
+      "href": "#article-9",
+      "title": "유튜브로 먹고 살기 더 힘들어진다 [IT클로즈업]",
+      "desc": "유튜브로 먹고 살기 더 힘들어진다 [IT클로즈업] 디지털데일리"
+    },
+    {
+      "badge": "서울랜드",
+      "color": "var(--amber)",
+      "href": "#article-13",
+      "title": "온 가족이 함께 즐기는 특별한 겨울…서울랜드",
+      "desc": "온 가족이 함께 즐기는 특별한 겨울…서울랜드 뉴시스"
+    }
+  ],
+  "dramaMetrics": {
+    "tvRatings": [
+      {
+        "title": "사랑이온다",
+        "channel": "KBS2",
+        "group": "지상파 주간",
+        "rating": "16.6%",
+        "rating_val": 16.6,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EB%9E%91%EC%9D%B4%EC%98%A8%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "굿파트너2",
+        "channel": "SBS",
+        "group": "지상파 주간",
+        "rating": "14.9%",
+        "rating_val": 14.9,
+        "url": "https://search.daum.net/search?w=tot&q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "엄마가미쳤어요",
+        "channel": "KBS1",
+        "group": "지상파 주간",
+        "rating": "11.5%",
+        "rating_val": 11.5,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%97%84%EB%A7%88%EA%B0%80%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "욕망의덫",
+        "channel": "KBS2",
+        "group": "지상파 주간",
+        "rating": "8.9%",
+        "rating_val": 8.9,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%9A%95%EB%A7%9D%EC%9D%98%EB%8D%AB%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "기프트",
+        "channel": "tvN",
+        "group": "케이블 주간",
+        "rating": "6.54%",
+        "rating_val": 6.54,
+        "url": "https://search.daum.net/search?w=tot&q=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "가족관계증명서",
+        "channel": "MBC",
+        "group": "지상파 주간",
+        "rating": "5.5%",
+        "rating_val": 5.5,
+        "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "두번째시그널",
+        "channel": "tvN",
+        "group": "케이블 주간",
+        "rating": "5.49%",
+        "rating_val": 5.49,
+        "url": "https://search.daum.net/search?w=tot&q=%EB%91%90%EB%B2%88%EC%A7%B8%EC%8B%9C%EA%B7%B8%EB%84%90%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "문무",
+        "channel": "KBS2",
+        "group": "지상파 주간",
+        "rating": "5.3%",
+        "rating_val": 5.3,
+        "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EB%AC%B4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "신의구슬",
+        "channel": "JTBC",
+        "group": "종편 주간",
+        "rating": "5%",
+        "rating_val": 5.0,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%8B%A0%EC%9D%98%EA%B5%AC%EC%8A%AC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "크래시2",
+        "channel": "ENA",
+        "group": "케이블 주간",
+        "rating": "4.01%",
+        "rating_val": 4.01,
+        "url": "https://search.daum.net/search?w=tot&q=%ED%81%AC%EB%9E%98%EC%8B%9C2%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "나인투식스",
+        "channel": "SBS",
+        "group": "지상파 주간",
+        "rating": "3.8%",
+        "rating_val": 3.8,
+        "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EC%9D%B8%ED%88%AC%EC%8B%9D%EC%8A%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "강적들",
+        "channel": "TV조선",
+        "group": "종편 주간",
+        "rating": "3.33%",
+        "rating_val": 3.33,
+        "url": "https://search.daum.net/search?w=tot&q=%EA%B0%95%EC%A0%81%EB%93%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "악인취재기",
+        "channel": "JTBC",
+        "group": "종편 주간",
+        "rating": "2.61%",
+        "rating_val": 2.61,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%95%85%EC%9D%B8%EC%B7%A8%EC%9E%AC%EA%B8%B0%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "탐정들의영업비밀",
+        "channel": "채널A",
+        "group": "종편 주간",
+        "rating": "2.25%",
+        "rating_val": 2.25,
+        "url": "https://search.daum.net/search?w=tot&q=%ED%83%90%EC%A0%95%EB%93%A4%EC%9D%98%EC%98%81%EC%97%85%EB%B9%84%EB%B0%80%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "사운드트랙",
+        "channel": "KBS2",
+        "group": "지상파 주간",
+        "rating": "1.7%",
+        "rating_val": 1.7,
+        "url": "https://search.daum.net/search?w=tot&q=%EC%82%AC%EC%9A%B4%EB%93%9C%ED%8A%B8%EB%9E%99%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      },
+      {
+        "title": "너의그라운드",
+        "channel": "MBC",
+        "group": "지상파 일간",
+        "rating": "1.6%",
+        "rating_val": 1.6,
+        "url": "https://search.daum.net/search?w=tot&q=%EB%84%88%EC%9D%98%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+      }
+    ],
+    "ottDomestic": [
+      {
+        "platform": "Netflix (넷플릭스)",
+        "color": "#E50914",
+        "items": [
+          {
+            "rank": 1,
+            "title": "천천히 강렬하게",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 2,
+            "title": "굿파트너2",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 3,
+            "title": "기프트",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 4,
+            "title": "문무",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EB%AC%B4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 5,
+            "title": "나인 투 식스",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%EC%9D%B8%20%ED%88%AC%20%EC%8B%9D%EC%8A%A4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 6,
+            "title": "100일의 거짓말",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=100%EC%9D%BC%EC%9D%98%20%EA%B1%B0%EC%A7%93%EB%A7%90%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 7,
+            "title": "계약결혼",
+            "meta": "넷플릭스 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B3%84%EC%95%BD%EA%B2%B0%ED%98%BC%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          }
+        ]
+      },
+      {
+        "platform": "Disney+ (디즈니+)",
+        "color": "#113CCF",
+        "items": [
+          {
+            "rank": 1,
+            "title": "크래시2 : 분노의 도로",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%ED%81%AC%EB%9E%98%EC%8B%9C2%20%3A%20%EB%B6%84%EB%85%B8%EC%9D%98%20%EB%8F%84%EB%A1%9C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 2,
+            "title": "라이어",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%9D%BC%EC%9D%B4%EC%96%B4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 3,
+            "title": "재혼 황후",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EC%9E%AC%ED%98%BC%20%ED%99%A9%ED%9B%84%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 4,
+            "title": "파이널 테이블",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%ED%8C%8C%EC%9D%B4%EB%84%90%20%ED%85%8C%EC%9D%B4%EB%B8%94%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 5,
+            "title": "티처스3 : 재수전쟁",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%ED%8B%B0%EC%B2%98%EC%8A%A43%20%3A%20%EC%9E%AC%EC%88%98%EC%A0%84%EC%9F%81%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 6,
+            "title": "21세기 대군부인",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=21%EC%84%B8%EA%B8%B0%20%EB%8C%80%EA%B5%B0%EB%B6%80%EC%9D%B8%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 7,
+            "title": "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
+            "meta": "디즈니+ 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EC%B9%B4%EB%93%9C%20%ED%95%9C%20%EC%9E%A5%EC%97%90%20%EC%9A%B0%EC%A0%95%EC%9D%B4%20%ED%9D%94%EB%93%A4%EB%A6%AC%EB%8A%94%20%EC%A4%84%EC%9D%80%20%EB%AA%B0%EB%9E%90%EC%8A%B5%EB%8B%88%EB%8B%A4%EB%A7%8C%3F%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          }
+        ]
+      },
+      {
+        "platform": "TVING (티빙)",
+        "color": "#FF153C",
+        "items": [
+          {
+            "rank": 1,
+            "title": "두번째 시그널",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%91%90%EB%B2%88%EC%A7%B8%20%EC%8B%9C%EA%B7%B8%EB%84%90%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 2,
+            "title": "미스터트롯4",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 3,
+            "title": "기프트",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B8%B0%ED%94%84%ED%8A%B8%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 4,
+            "title": "문무",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B8%EB%AC%B4%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 5,
+            "title": "100일의 거짓말",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=100%EC%9D%BC%EC%9D%98%20%EA%B1%B0%EC%A7%93%EB%A7%90%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 6,
+            "title": "너의 그라운드",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EB%84%88%EC%9D%98%20%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          },
+          {
+            "rank": 7,
+            "title": "가족관계증명서",
+            "meta": "티빙 국내",
+            "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%20%EB%93%9C%EB%9D%BC%EB%A7%88"
+          }
+        ]
+      }
+    ],
+    "ottGlobal": [
+      {
+        "platform": "Netflix 글로벌 (비영어 · K-드라마)",
+        "color": "#E50914",
+        "items": [
+          {
+            "rank": 1,
+            "title": "Grifters: Season 1",
+            "meta": "조회 7,500,000 · 2주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Grifters%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 2,
+            "title": "Tantara: Limited Series",
+            "meta": "조회 3,000,000 · 2주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Tantara%3A%20Limited%20Series%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 3,
+            "title": "Hide and See!: Limited Series",
+            "meta": "조회 2,500,000 · 1주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Hide%20and%20See%21%3A%20Limited%20Series%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 4,
+            "title": "Million Dollar Secret: Mexico: Season 1",
+            "meta": "조회 2,200,000 · 1주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Million%20Dollar%20Secret%3A%20Mexico%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 5,
+            "title": "The Cage: Season 2",
+            "meta": "조회 1,800,000 · 1주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=The%20Cage%3A%20Season%202%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 6,
+            "title": "Alicia's Law: Season 1",
+            "meta": "조회 1,800,000 · 6주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Alicia%27s%20Law%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 7,
+            "title": "The Riot: Season 1",
+            "meta": "조회 1,600,000 · 2주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=The%20Riot%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          }
+        ]
+      },
+      {
+        "platform": "Netflix 글로벌 (영어권 TV)",
+        "color": "#15171C",
+        "items": [
+          {
+            "rank": 1,
+            "title": "The Murder of JonBenét Ramsey: Limited Series",
+            "meta": "조회 12,000,000 · 2주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=The%20Murder%20of%20JonBen%C3%A9t%20Ramsey%3A%20Limited%20Series%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 2,
+            "title": "Trinity: Season 1",
+            "meta": "조회 3,700,000 · 3주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Trinity%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 3,
+            "title": "From: Season 1",
+            "meta": "조회 3,700,000 · 6주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=From%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 4,
+            "title": "Pride and Prejudice: Limited Series",
+            "meta": "조회 3,400,000 · 3주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Pride%20and%20Prejudice%3A%20Limited%20Series%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 5,
+            "title": "Raising The Cannons: Season 1",
+            "meta": "조회 3,300,000 · 1주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=Raising%20The%20Cannons%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 6,
+            "title": "The Hunting Wives: Season 2",
+            "meta": "조회 2,600,000 · 4주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=The%20Hunting%20Wives%3A%20Season%202%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          },
+          {
+            "rank": 7,
+            "title": "The Body: Season 1",
+            "meta": "조회 2,200,000 · 6주 연속",
+            "url": "https://search.daum.net/search?w=tot&q=The%20Body%3A%20Season%201%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          }
+        ]
+      }
+    ],
+    "yesterdayBroadcast": {
+      "broadcastLabel": "2026.12.25 (금) 방송분",
+      "updatedAt": "01:11",
+      "dramas": [
+        {
+          "title": "굿파트너2",
+          "channel": "SBS",
+          "group": "지상파",
+          "rating": "14.3%",
+          "rating_val": 14.3,
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "엄마가미쳤어요",
+          "channel": "KBS1",
+          "group": "지상파",
+          "rating": "11.6%",
+          "rating_val": 11.6,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%97%84%EB%A7%88%EA%B0%80%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "욕망의덫",
+          "channel": "KBS2",
+          "group": "지상파",
+          "rating": "8.3%",
+          "rating_val": 8.3,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%9A%95%EB%A7%9D%EC%9D%98%EB%8D%AB%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "가족관계증명서",
+          "channel": "MBC",
+          "group": "지상파",
+          "rating": "5.1%",
+          "rating_val": 5.1,
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "보도본부핫라인",
+          "channel": "TV조선",
+          "group": "종편",
+          "rating": "2.33%",
+          "rating_val": 2.33,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%B3%B4%EB%8F%84%EB%B3%B8%EB%B6%80%ED%95%AB%EB%9D%BC%EC%9D%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "김진의돌직구쇼",
+          "channel": "채널A",
+          "group": "종편",
+          "rating": "1.91%",
+          "rating_val": 1.91,
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B9%80%EC%A7%84%EC%9D%98%EB%8F%8C%EC%A7%81%EA%B5%AC%EC%87%BC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "아침엔매일경제",
+          "channel": "MBN",
+          "group": "종편",
+          "rating": "1.82%",
+          "rating_val": 1.82,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%95%84%EC%B9%A8%EC%97%94%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "너의그라운드",
+          "channel": "MBC",
+          "group": "지상파",
+          "rating": "1.6%",
+          "rating_val": 1.6,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%84%88%EC%9D%98%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "THE펀치더펀하고더치열하게",
+          "channel": "MBN",
+          "group": "종편",
+          "rating": "1.43%",
+          "rating_val": 1.43,
+          "url": "https://search.daum.net/search?w=tot&q=THE%ED%8E%80%EC%B9%98%EB%8D%94%ED%8E%80%ED%95%98%EA%B3%A0%EB%8D%94%EC%B9%98%EC%97%B4%ED%95%98%EA%B2%8C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "신통방통",
+          "channel": "TV조선",
+          "group": "종편",
+          "rating": "1.32%",
+          "rating_val": 1.32,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%8B%A0%ED%86%B5%EB%B0%A9%ED%86%B5%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        }
+      ],
+      "varieties": [
+        {
+          "title": "아침마당",
+          "channel": "KBS1",
+          "group": "지상파",
+          "rating": "4.9%",
+          "rating_val": 4.9,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%95%84%EC%B9%A8%EB%A7%88%EB%8B%B9%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "나혼자산다",
+          "channel": "MBC",
+          "group": "지상파",
+          "rating": "4.7%",
+          "rating_val": 4.7,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%82%98%ED%98%BC%EC%9E%90%EC%82%B0%EB%8B%A4%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "미스앤미스터불타는금요일",
+          "channel": "TV조선",
+          "group": "종편",
+          "rating": "3.7%",
+          "rating_val": 3.7,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%AF%B8%EC%8A%A4%EC%95%A4%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%B6%88%ED%83%80%EB%8A%94%EA%B8%88%EC%9A%94%EC%9D%BC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "무엇이든해줄지니비서진",
+          "channel": "SBS",
+          "group": "지상파",
+          "rating": "3.3%",
+          "rating_val": 3.3,
+          "url": "https://search.daum.net/search?w=tot&q=%EB%AC%B4%EC%97%87%EC%9D%B4%EB%93%A0%ED%95%B4%EC%A4%84%EC%A7%80%EB%8B%88%EB%B9%84%EC%84%9C%EC%A7%84%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "2027서울세계청년대회THEWAY함께걷는길",
+          "channel": "KBS1",
+          "group": "지상파",
+          "rating": "2.3%",
+          "rating_val": 2.3,
+          "url": "https://search.daum.net/search?w=tot&q=2027%EC%84%9C%EC%9A%B8%EC%84%B8%EA%B3%84%EC%B2%AD%EB%85%84%EB%8C%80%ED%9A%8CTHEWAY%ED%95%A8%EA%BB%98%EA%B1%B7%EB%8A%94%EA%B8%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "SBS2026가요대전",
+          "channel": "SBS",
+          "group": "지상파",
+          "rating": "2%",
+          "rating_val": 2.0,
+          "url": "https://search.daum.net/search?w=tot&q=SBS2026%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "연말특선예능담합대회",
+          "channel": "tvN",
+          "group": "케이블",
+          "rating": "1.77%",
+          "rating_val": 1.77,
+          "url": "https://search.daum.net/search?w=tot&q=%EC%97%B0%EB%A7%90%ED%8A%B9%EC%84%A0%EC%98%88%EB%8A%A5%EB%8B%B4%ED%95%A9%EB%8C%80%ED%9A%8C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "THE시즌즈성시경의고막남친",
+          "channel": "KBS2",
+          "group": "지상파",
+          "rating": "1.6%",
+          "rating_val": 1.6,
+          "url": "https://search.daum.net/search?w=tot&q=THE%EC%8B%9C%EC%A6%8C%EC%A6%88%EC%84%B1%EC%8B%9C%EA%B2%BD%EC%9D%98%EA%B3%A0%EB%A7%89%EB%82%A8%EC%B9%9C%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "그냥사람친구",
+          "channel": "tvN",
+          "group": "케이블",
+          "rating": "1.56%",
+          "rating_val": 1.56,
+          "url": "https://search.daum.net/search?w=tot&q=%EA%B7%B8%EB%83%A5%EC%82%AC%EB%9E%8C%EC%B9%9C%EA%B5%AC%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        },
+        {
+          "title": "2026KBS성탄특집K입소리콘서트",
+          "channel": "KBS1",
+          "group": "지상파",
+          "rating": "1.5%",
+          "rating_val": 1.5,
+          "url": "https://search.daum.net/search?w=tot&q=2026KBS%EC%84%B1%ED%83%84%ED%8A%B9%EC%A7%91K%EC%9E%85%EC%86%8C%EB%A6%AC%EC%BD%98%EC%84%9C%ED%8A%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0"
+        }
+      ],
+      "buzzNotis": []
+    }
+  },
+  "articles": [
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "이데일리",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "김윤석·전도연·한소희… tvN, 내년 안방극장 꽉 채운다",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEVPazlTVUxNNGhyVEFDRlk3ZFRLZE91OXowMllJbExrRGdzNW0yZEhRWEt2ODBYSGJRQWZ4a0llZFJPTEpTQ09yTzZkUkdqcEdncEtyS2pwdWhzSUktaXdLVGJQdUYzazZQeHhvZDJQWkMwVUpnNjhKTEZUNkwwVw?oc=5",
+      "raw_summary": "김윤석·전도연·한소희… tvN, 내년 안방극장 꽉 채운다 이데일리",
+      "id": 1,
+      "summary": "김윤석·전도연·한소희… tvN, 내년 안방극장 꽉 채운다 이데일리"
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "마이데일리",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "소지섭·최대훈·손나은·서수민, `최고 시청률 23.1%` 김부장 주역들이 한 자리에",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKUC0tbnFSNDdyakZ5dm5VVF9yZVJRSG1JRXNzUEZFZVlKZWVFRF9QVkJoQi1peXAybWFIeUptRUtTQXNPYmFRdVRYcHJxNE93Z2cxcnJtczNBQi1QWTdjMw?oc=5",
+      "raw_summary": "소지섭·최대훈·손나은·서수민, `최고 시청률 23.1%` 김부장 주역들이 한 자리에 마이데일리",
+      "id": 2,
+      "summary": "소지섭·최대훈·손나은·서수민, `최고 시청률 23.1%` 김부장 주역들이 한 자리에 마이데일리"
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "헤럴드경제",
+      "trusted": true,
+      "date": "2026.12.25",
+      "title": "방송사에서 유튜브·인스타로…日 사회가 한국 드라마 발견하는 방법",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6YjlialBJS2NsZGpxV2JZeGVEbVhxTTBQOW1VWHBCMFg2ZEtBcG5Mb0FWMHlFclVSbHJkVXRyb3hBS3ZCY1JoNXpSSGJTRVNJLU9TZy1B?oc=5",
+      "raw_summary": "방송사에서 유튜브·인스타로…日 사회가 한국 드라마 발견하는 방법 헤럴드경제",
+      "id": 3,
+      "summary": "방송사에서 유튜브·인스타로…日 사회가 한국 드라마 발견하는 방법 헤럴드경제"
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "뉴스엔",
+      "trusted": false,
+      "date": "2026.12.23",
+      "title": "지상파·OTT 아우르는 ‘에이판 스타 어워즈’ 오늘(23일) 막 오른다",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00ekl0eTZzUDJwd1JoRVB2dlVjd1ZXUUF3cEpBNEZjRjYzOXQ4bnFpazFENGE0eU5QN3ZsbjdMZ0xBMUNhYkpWLTJhLUo5Q2U0dGt4dE1wa1QzX1Yza3J3U1o1NG1QLXQtTHVz?oc=5",
+      "raw_summary": "지상파·OTT 아우르는 ‘에이판 스타 어워즈’ 오늘(23일) 막 오른다 뉴스엔",
+      "id": 4,
+      "summary": "지상파·OTT 아우르는 ‘에이판 스타 어워즈’ 오늘(23일) 막 오른다 뉴스엔"
+    },
+    {
+      "group": "ai",
+      "cat": "AI",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "전자신문",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "제논 “멀티·퍼스널 에이전트, 기업 AI 시장 주도할 것”",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fdTBoWHlDMWZaMkJuTXhLbTBWVmtjVzNBM0tnb2JQcUJDeEVlZjVLTHlna2JDaFR5RTU1aXY1QXpLcGFHNVNXSmJNMDB0Zw?oc=5",
+      "raw_summary": "제논 “멀티·퍼스널 에이전트, 기업 AI 시장 주도할 것” 전자신문",
+      "id": 5,
+      "summary": "제논 “멀티·퍼스널 에이전트, 기업 AI 시장 주도할 것” 전자신문"
+    },
+    {
+      "group": "ai",
+      "cat": "AI",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "디지털데일리",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "‘모두의 AI’로 세금·부동산 문제도 해결…배경훈 부총리 “국세청 등 연동 협의”",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tNVNwdkFUVHpxUm95bEp4MXE2ZllPRVo4NE4xcFI4ZmdhR3ZvaGdIeFpxMWNhZFE1MnE5b2VQRVY5VE5MRjk3Rm1pLWpUcGJlMjlpTWpMUE1LTVk0TkZqUXdBYnI?oc=5",
+      "raw_summary": "‘모두의 AI’로 세금·부동산 문제도 해결…배경훈 부총리 “국세청 등 연동 협의” 디지털데일리",
+      "id": 6,
+      "summary": "‘모두의 AI’로 세금·부동산 문제도 해결…배경훈 부총리 “국세청 등 연동 협의” 디지털데일리"
+    },
+    {
+      "group": "ai",
+      "cat": "AI",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "한국경제",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "\"피지컬 AI 이제 시작…로봇發 메모리 수요 폭발한다\" [2027 증시를 묻다]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KVW9BZ2Q5dkZmOVI3VEJ1S3RLUVNpZFdaWl9uRmRSTkVYYmhWMC1CRXJBdFN5czdxdHhfSURQVXczMlBmUldjU3FQTGRuTGFkckR2ZVU3T1QxQQ?oc=5",
+      "raw_summary": "\"피지컬 AI 이제 시작…로봇發 메모리 수요 폭발한다\" [2027 증시를 묻다] 한국경제",
+      "id": 7,
+      "summary": "\"피지컬 AI 이제 시작…로봇發 메모리 수요 폭발한다\" [2027 증시를 묻다] 한국경제"
+    },
+    {
+      "group": "ai",
+      "cat": "AI",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "서울경제",
+      "trusted": true,
+      "date": "2026.12.24",
+      "title": "위버스브레인, 자체 음성 엔진 개발…교육기업서 AI 기업으로 변신",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OSFNNZ1Jxa284SmhlMlNkb0FJUE94dEdlM2g5dWJIYVhkNkxmME5WQzl6UTF5bUJHYXF1WERMOWZVdXZNVEtZaE1CMHZZZ3lqbWfSAVNBVV95cUxOd0lpcHg3NGFkMVd2azhlT1UzSGpmd2szTkRQT2ZvNGh5TUt0ZjZhYWVQRkpZZ1hDcElySFZDbEJndTMzV1ZyTGw1RllxRkZxZ1M0NA?oc=5",
+      "raw_summary": "위버스브레인, 자체 음성 엔진 개발…교육기업서 AI 기업으로 변신 서울경제",
+      "id": 8,
+      "summary": "위버스브레인, 자체 음성 엔진 개발…교육기업서 AI 기업으로 변신 서울경제"
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "디지털데일리",
+      "trusted": true,
+      "date": "2026.12.22",
+      "title": "유튜브로 먹고 살기 더 힘들어진다 [IT클로즈업]",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5raW9ueS15dGFaaHc3TG95U0U1U3dqYk91RnZNeVRlLUVtUm1aVklnMEFJY1YtTWtBYU1Bck1oOUEyV3FzVnZtTC1wWVRZNUlVRFFvdzRyaHJWYTl2dHNsWXpR?oc=5",
+      "raw_summary": "유튜브로 먹고 살기 더 힘들어진다 [IT클로즈업] 디지털데일리",
+      "id": 9,
+      "summary": "유튜브로 먹고 살기 더 힘들어진다 [IT클로즈업] 디지털데일리"
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "매일경제",
+      "trusted": true,
+      "date": "2026.12.22",
+      "title": "“쇼츠로 돈 벌기 힘들어져요”…내년 유튜브서 달라지는 6가지 [더인플루언서]",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTa2h4Z0hHYlNaTFEwMms0ZTVPRzh5TmFEZVNEdDhmUElMX1FJOS1oN1ZQLW80S3hsd0djczRRbTVoUk14X2J4dTF1enlrUQ?oc=5",
+      "raw_summary": "“쇼츠로 돈 벌기 힘들어져요”…내년 유튜브서 달라지는 6가지 [더인플루언서] 매일경제",
+      "id": 10,
+      "summary": "“쇼츠로 돈 벌기 힘들어져요”…내년 유튜브서 달라지는 6가지 [더인플루언서] 매일경제"
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "아이보스",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "유튜브 쇼츠 수익화 기준 강화, 창작자 전략 변화 예고",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BTk11WTN3RWp5ck9zNE5kcGRfRXZNRHJKZkxvUEJJVUc4blpxbmR5b1VlbFhxQXpmbEV4Rk5FU19yc1JBU29ZMUNyN09Vc0k?oc=5",
+      "raw_summary": "유튜브 쇼츠 수익화 기준 강화, 창작자 전략 변화 예고 아이보스",
+      "id": 11,
+      "summary": "유튜브 쇼츠 수익화 기준 강화, 창작자 전략 변화 예고 아이보스"
+    },
+    {
+      "group": "youtube",
+      "cat": "YOUTUBE",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "연합뉴스",
+      "trusted": true,
+      "date": "2026.12.24",
+      "title": "방미통위 \"中·베트남 OTT 시장, 현지 사업자와 협력 진출해야\"",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GRmhSUFZNUUxSZmh1V3JURTlzM1V5azFXMlppbkwxLVVnUlhZQVZpb0FWUVJTQlpocllCWjFQLUhfbl9lNndpaF9rR3U1R1FTcmpQOU1EVW9CU1JSdWNvddIBYEFVX3lxTE5GRmhSUFZNUUxSZmh1V3JURTlzM1V5azFXMlppbkwxLVVnUlhZQVZpb0FWUVJTQlpocllCWjFQLUhfbl9lNndpaF9rR3U1R1FTcmpQOU1EVW9CU1JSdWNvdQ?oc=5",
+      "raw_summary": "방미통위 \"中·베트남 OTT 시장, 현지 사업자와 협력 진출해야\" 연합뉴스",
+      "id": 12,
+      "summary": "방미통위 \"中·베트남 OTT 시장, 현지 사업자와 협력 진출해야\" 연합뉴스"
+    },
+    {
+      "group": "etc",
+      "cat": "기타 · 서울랜드",
+      "media": "언론기사",
+      "must_include": true,
+      "source": "뉴시스",
+      "trusted": true,
+      "date": "2026.12.19",
+      "title": "온 가족이 함께 즐기는 특별한 겨울…서울랜드",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZSXhnZ1ZONWdqaGgzOW9lVGVMTGJIVDhlZUQxNWR6M0tjRDEyTE9qUzltbktQc0ZiY0UwaE1IclR6aUtDRlNnd1V6RVVsZVFtQTVIdUFxOVNDZFRFQ2txQdIBeEFVX3lxTE55akdjS0ExS1VhT29CR2tiZlBhOGtjdnZfS0l0Vm5qZkFVY1VUY2tQb3FtNnY3Zm9oeHR1aHNjVXRZNGtBNlY4ZnBNSm1SeFlrN2w3MEhKSWo2XzlOR0d6VGIydjZPNGlTbExONFdUV1JXNmJLV3NZdA?oc=5",
+      "raw_summary": "온 가족이 함께 즐기는 특별한 겨울…서울랜드 뉴시스",
+      "id": 13,
+      "summary": "온 가족이 함께 즐기는 특별한 겨울…서울랜드 뉴시스"
+    },
+    {
+      "group": "etc",
+      "cat": "기타 · 서울랜드",
+      "media": "언론기사",
+      "must_include": true,
+      "source": "전자신문",
+      "trusted": true,
+      "date": "2026.12.21",
+      "title": "서울랜드, 17일 크리스마스 마켓 오픈…할로윈과 이색 조합",
+      "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNQUVUV0RKWHNHQXJmXzhFVlRuOHVfb05xQjFSekN0eDF4RlhkLTBEbjU0elMtclN3dnBoUTNWZ2tqZzVja1FobTlWRm4tc2djQ2psR040QTFrNVZxaEYzMC15dVltRm5NOGxqR1NCc29xVmh0VDVvMUZ0RWc5bU56bWtRVmp4NzJhTk50TWtsTVFZNVdHc1VaUHdVcXpuQURoLXNjXzdlbE5rdjVpejJkclNDckk5Ymptak56RWtETlFibVNrM0loTTAwSk1fLTRtamQyQk14RC1SaGJ2U00tRng3TnFIX3ZTM2NWVEt4alhDZ041a2hpSU5VX2d4M0c3ZjdhY0Ffb3B1R0hQTnB6cXhLVVBUV0RNMW9IdURGMHZZdHphTGl0ZG11VWRELWFldFdvVUdtWlozY1dRbXZDMnRBZkU0b2t6YUJPMW9HbFZGOVlxVUdEN0dLXzU3Um15NjdWX19XQjNnckw5elpmQnI2RmM2T1RBelNHNmlPUk9nbUw2eGg5ejFMcXlId25SR3BtVzI3YkNIbUJJNzI2MXBueFNDVWZ5S1Y1NXdwYXI2dkR6UlhJY2ctam53TUdYLVFvQUdTdjlNSUR0cEpjMF94TmVpZGZsQWNDVE5pTU8zcm1tRFdsemlBVXBIMlJTejA2X21HVll6eGMxZHRjZUF0cWxYZ2lMWVU3VGdIVEcxUFozT3p1OFhmdHJ4R013aV9pQ1NUTTFfczY2YmZ5ZEU0RExvX0U0V2dsRG1EUDlCb3l3OUt5R3BpS3B3MkVSNWV5NE9NNXBCeG1wLWpJNW9HZnV0Yy1RUEJDcWduRVJPcTVKcGRzVDZLM3oyVENZeVQ1WXZhZU1kZVB6VmIxdUdMTi1zWVFKaENxYzlNRm5zUFlvaVRPcXFEZzRnUHlUVEtwbFZ4cnRtV2NXel94WVlrVEVlUl83cXJIVTdDZjk1aUtLS2pFdDlFVlNCZDNjU2dkZlRjUFNWdmFGdXVvY292dlU2cjEzMFZ5MnBMUi1JdnUwejRv?oc=5",
+      "raw_summary": "서울랜드, 17일 크리스마스 마켓 오픈…할로윈과 이색 조합 전자신문",
+      "id": 14,
+      "summary": "서울랜드, 17일 크리스마스 마켓 오픈…할로윈과 이색 조합 전자신문"
+    },
+    {
+      "group": "etc",
+      "cat": "기타 · 서울랜드",
+      "media": "언론기사",
+      "must_include": true,
+      "source": "여행레저신문",
+      "trusted": false,
+      "date": "2026.12.17",
+      "title": "서울랜드 크리스마스 축제, 24~25일 산타 보물찾기와 불꽃쇼…KT 회원 종일권 1만 5천 원",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0tuMHd1SS1CeGFzQnBMV24xdlNuMHJNbEk4UHpMNHJ2U3ZkLUdobXQweDdJb2k2aW9ERDk4TEdocXFXUW9GZm5sWmNIZlQwdzdadVkyRmk5bFRSZ3JSVWgzUXpDU0V5NmJmX3ZfN2thZGlUZm5ZOThvWnQ1Y1NXNjZwZUtJdw?oc=5",
+      "raw_summary": "서울랜드 크리스마스 축제, 24~25일 산타 보물찾기와 불꽃쇼…KT 회원 종일권 1만 5천 원 여행레저신문",
+      "id": 15,
+      "summary": "서울랜드 크리스마스 축제, 24~25일 산타 보물찾기와 불꽃쇼…KT 회원 종일권 1만 5천 원 여행레저신문"
+    },
+    {
+      "group": "ai",
+      "cat": "AI · 글로벌",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "TechCrunch AI",
+      "trusted": true,
+      "date": "2026.12.25",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "raw_summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "id": 16,
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling…"
+    },
+    {
+      "group": "drama",
+      "cat": "드라마 · 글로벌",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "Variety Digital",
+      "trusted": true,
+      "date": "2026.12.23",
+      "title": "Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
+      "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/",
+      "raw_summary": "Critical Role star Matthew Mercer has had a considerable amount of work going on away from the D&D table this year. From his roles in the recently released “The Legend of Zelda: Ocarina of Time” remake and “Warframe” game update “Tau” to the announcements that he’s joining the upcoming “Kingdom Hearts 4″ and developing a […]",
+      "id": 17,
+      "summary": "Critical Role star Matthew Mercer has had a considerable amount of work going on away from the D&D table this year.…"
+    }
+  ],
+  "channels": [
+    {
+      "tier": "메가",
+      "tierLabel": "메가 (금업로드→토리포트)",
+      "channel": "tzuyang쯔양",
+      "channel_url": "https://www.youtube.com/@tzuyang6145",
+      "subscribers": "구독자 1360만명",
+      "views": "조회수 956,283회",
+      "published": "1일 전",
+      "video_id": "QcfMxdITDEw",
+      "video_title": "시골마을 경로당에 김장김치와 수육 먹으러 갔더니..🤣",
+      "video_url": "https://www.youtube.com/watch?v=QcfMxdITDEw",
+      "guest": "단독 진행",
+      "feature": "굿쯔 — 쯔양의 식품몰 https://www.goodtzu.co.kr 가든즈 — 쯔양의 의류몰 https://gardens.it.kr 비지니스 메일: ...",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "굿쯔 — 쯔양의 식품몰 https://www.goodtzu.co.kr 가든즈 — 쯔양의 의류몰 https://gardens.it.kr 비지니스 메일: ..."
+    },
+    {
+      "tier": "메가",
+      "tierLabel": "메가 (금업로드→토리포트)",
+      "channel": "백종원 PAIK JONG WON",
+      "channel_url": "https://www.youtube.com/@paik_jongwon",
+      "subscribers": "구독자 579만명",
+      "views": "조회수 271,571회",
+      "published": "2일 전",
+      "video_id": "3oIrmdUaXoY",
+      "video_title": "[출장 중 배고파_뉴욕] 빵보다 고기가 더 많습니다! 뉴욕 명물 파스트라미 샌드위치",
+      "video_url": "https://www.youtube.com/watch?v=3oIrmdUaXoY",
+      "guest": "단독 진행",
+      "feature": "토론토에 이어 이번엔 뉴욕에서 고기 가득한 샌드위치를 만났습니다! 1888년부터 이어온 뉴욕의 명물, 캇치스 델리커테슨! 북적이 ...",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "토론토에 이어 이번엔 뉴욕에서 고기 가득한 샌드위치를 만났습니다! 1888년부터 이어온 뉴욕의 명물, 캇치스 델리커테슨! 북적이 ..."
+    },
+    {
+      "tier": "메가",
+      "tierLabel": "메가 (금업로드→토리포트)",
+      "channel": "디글 :Diggle",
+      "channel_url": "https://www.youtube.com/@youquizontheblock_official",
+      "subscribers": "구독자 121만명",
+      "views": "조회수 5,213회",
+      "published": "23시간 전",
+      "video_id": "qF2HQIhqeJM",
+      "video_title": "[#유퀴즈온더블럭] 오히려 끼니 걱정을..💦 보이스피싱 범죄자에게 훈수 두는 한국인들🤣_겨울체크인",
+      "video_url": "https://www.youtube.com/watch?v=qF2HQIhqeJM",
+      "guest": "단독 진행",
+      "feature": "티빙에서 스트리밍 : https://tving.onelink.me/xHqC/9zc1k980 12월엔 tvN과 놀고 보자! ♥️ 스무 번째 홀리데이, 계속되는 즐거움 ...",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "티빙에서 스트리밍 : https://tving.onelink.me/xHqC/9zc1k980 12월엔 tvN과 놀고 보자! ♥️ 스무 번째 홀리데이, 계속되는 즐거움 ..."
+    },
+    {
+      "tier": "메가",
+      "tierLabel": "메가 (금업로드→토리포트)",
+      "channel": "Mhz 므흐즈: MBC RADIO",
+      "channel_url": "https://www.youtube.com/@Chef_SungAnh",
+      "subscribers": "구독자 115만명",
+      "views": "조회수 3,774회",
+      "published": "1일 전",
+      "video_id": "eUgpwTLUrMM",
+      "video_title": "[하이라이트] 안성재X이연복X이원일 셰프들의 사생활 탐구🔎 | #MBCRADIO #굿모닝FM #두시의데이트 #완벽한하루 #이연복 #이원일 #안성재 | MBC 2601008 방송 외",
+      "video_url": "https://www.youtube.com/watch?v=eUgpwTLUrMM",
+      "guest": "단독 진행",
+      "feature": "안성재X이연복X이원일 셰프들의 사생활 탐구   타임코드 ‍  이연복  ‍   00:00 이연복 등장 & 근황 토크 01:58 [스트릿 ...",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "안성재X이연복X이원일 셰프들의 사생활 탐구   타임코드 ‍  이연복  ‍   00:00 이연복 등장 & 근황 토크 01:58 [스트릿 ..."
+    },
+    {
+      "tier": "메가",
+      "tierLabel": "메가 (금업로드→토리포트)",
+      "channel": "풍자테레비",
+      "channel_url": "https://www.youtube.com/@STUDIO_SUZE",
+      "subscribers": "구독자 126만명",
+      "views": "조회수 386,198회",
+      "published": "4일 전",
+      "video_id": "dDMbeNpQ36U",
+      "video_title": "강원도영월 산꼭대기 오지에서 2박3일 ",
+      "video_url": "https://www.youtube.com/watch?v=dDMbeNpQ36U",
+      "guest": "단독 진행",
+      "feature": "12/21 ~ 12/27까지!⭐ EVENT 1 : 단 7일만! 풍댕이 전용 할인 이벤트 바로 가기: https://m.site.naver.com/2nr7q 눈멍냥이 앤모드 ...",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "12/21 ~ 12/27까지!⭐ EVENT 1 : 단 7일만! 풍댕이 전용 할인 이벤트 바로 가기: https://m.site.naver.com/2nr7q 눈멍냥이 앤모드 ..."
+    },
+    {
+      "tier": "경쟁",
+      "tierLabel": "vs 일루황 (맛집/가성비검증)",
+      "channel": "맛객리우A foodie",
+      "channel_url": "https://www.youtube.com/@Liwoo_foodie",
+      "subscribers": "집계중",
+      "views": "조회수 499,810회",
+      "published": "4년 전",
+      "video_id": "OekDfJsRRgk",
+      "video_title": "[맛객리우] 마스터셰프코리아2 우승자 최강록 셰프의 음식점은 어떨까? (삼전동 이자카야 식당네오)",
+      "video_url": "https://www.youtube.com/watch?v=OekDfJsRRgk",
+      "guest": "단독 진행",
+      "feature": "맛있는 식당! 🔸️가성비 좋은 식당! 🔸️궁금한 식당! 🔸️신상 식당! 🔸️추천 받은 식당! 등을 리뷰 합니다. ✓본 영상은 유료광고 ...",
+      "ad_type": "PPL",
+      "ad_brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "ad_industry": "브랜드/소비재",
+      "description": "맛있는 식당! 🔸️가성비 좋은 식당! 🔸️궁금한 식당! 🔸️신상 식당! 🔸️추천 받은 식당! 등을 리뷰 합니다. ✓본 영상은 유료광고 ..."
+    },
+    {
+      "tier": "경쟁",
+      "tierLabel": "vs 살찐삼촌 (간편요리/숏폼)",
+      "channel": "1분요리 뚝딱이형",
+      "channel_url": "https://www.youtube.com/@1mincook",
+      "subscribers": "구독자 305만명",
+      "views": "조회수 45,937회",
+      "published": "17시간 전",
+      "video_id": "DEbB5gS_fuM",
+      "video_title": "제일 맛있는 부분만 잔뜩 만들었습니다!",
+      "video_url": "https://www.youtube.com/watch?v=DEbB5gS_fuM",
+      "guest": "단독 진행",
+      "feature": "마늘빵 크런치 레시피입니다. 블로그와 뚝딱이형 푸드몰은 아래 링크에서 확인하실 수 있습니다. https://litt.ly/1mincook 시청해 주셔서 ...",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "마늘빵 크런치 레시피입니다. 블로그와 뚝딱이형 푸드몰은 아래 링크에서 확인하실 수 있습니다. https://litt.ly/1mincook 시청해 주셔서 ..."
+    },
+    {
+      "tier": "경쟁",
+      "tierLabel": "vs 뭐먹사 (디저트/신상)",
+      "channel": "이상한 과자가게  weird sweets shop",
+      "channel_url": "https://www.youtube.com/@sweetshop_s2",
+      "subscribers": "구독자 166만명",
+      "views": "조회수 62,161회",
+      "published": "16시간 전",
+      "video_id": "-toKSY2woCI",
+      "video_title": "인터넷 유명 총각김치..정말 다 맛있을까요? 내돈 날려서 탈탈 털어봤습니다.",
+      "video_url": "https://www.youtube.com/watch?v=-toKSY2woCI",
+      "guest": "단독 진행",
+      "feature": "총각김치 #리뷰.",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "총각김치 #리뷰."
+    },
+    {
+      "tier": "경쟁",
+      "tierLabel": "vs 일루황 (미식/맛집탐방)",
+      "channel": "비밀이야 bimirya",
+      "channel_url": "https://www.youtube.com/@bimirya",
+      "subscribers": "구독자 61.8만명",
+      "views": "조회수 271,535회",
+      "published": "5일 전",
+      "video_id": "mow4N3Yzuew",
+      "video_title": "예약 난이도 극악🔥손종원 셰프의 한식 다이닝  | 이타닉가든",
+      "video_url": "https://www.youtube.com/watch?v=mow4N3Yzuew",
+      "guest": "단독 진행",
+      "feature": "비밀이야 #맛집 #와인 #미슐랭 먹자! 마시자! 놀러 다니자! * 가게 정보 이타닉 가든 주소: 조선 팰리스(센터필드 웨스트 타워) 231, ...",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "비밀이야 #맛집 #와인 #미슐랭 먹자! 마시자! 놀러 다니자! * 가게 정보 이타닉 가든 주소: 조선 팰리스(센터필드 웨스트 타워) 231, ..."
+    },
+    {
+      "tier": "급상승",
+      "tierLabel": "화제/역주행 채널",
+      "channel": "플리차트",
+      "channel_url": "https://www.youtube.com/@%ED%94%8C%EB%A6%AC%EC%B0%A8%ED%8A%B8",
+      "subscribers": "집계중",
+      "views": "조회수 366회",
+      "published": "4일 전",
+      "video_id": "yIKLUt9EynI",
+      "video_title": "[최신가요 TOP100] 🎧 2026년 12월 4주차 인기차트 | 요즘 듣는 노래 100곡 연속듣기",
+      "video_url": "https://www.youtube.com/watch?v=yIKLUt9EynI",
+      "guest": "단독 진행",
+      "feature": "요즘 인기 있는 신곡부터 다시 사랑받는 역주행 명곡까지! 지금 듣기 좋은 인기 가요 100곡을 모았습니다. 일할 때, 공부할 때, 드라이브 ...",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "요즘 인기 있는 신곡부터 다시 사랑받는 역주행 명곡까지! 지금 듣기 좋은 인기 가요 100곡을 모았습니다. 일할 때, 공부할 때, 드라이브 ..."
+    },
+    {
+      "tier": "급상승",
+      "tierLabel": "급상승 신규 채널",
+      "channel": "뜬뜬 DdeunDdeun",
+      "channel_url": "https://www.youtube.com/@ddeunddeun",
+      "subscribers": "집계중",
+      "views": "조회수 24,957,316회",
+      "published": "6일 전",
+      "video_id": "SgA9TnYXv_k",
+      "video_title": "[EN] 제4회 핑계고 시상식ㅣEP.125",
+      "video_url": "https://www.youtube.com/watch?v=SgA9TnYXv_k",
+      "guest": "단독 진행",
+      "feature": "2026년 마지막 페이지를 장식할 '제4회 핑계고 시상식'을 찾아 주신 계원 여러분 환영합니다. 각자의 자리에서 핑계고와 함께 웃어 ...",
+      "ad_type": "없음",
+      "ad_brand": "",
+      "ad_industry": "브랜드/소비재",
+      "description": "2026년 마지막 페이지를 장식할 '제4회 핑계고 시상식'을 찾아 주신 계원 여러분 환영합니다. 각자의 자리에서 핑계고와 함께 웃어 ..."
+    }
+  ],
+  "week1Tracking": {
+    "completed": [],
+    "upcoming": [
+      {
+        "channel": "tzuyang쯔양",
+        "tier": "메가",
+        "video_title": "시골마을 경로당에 김장김치와 수육 먹으러 갔더니..🤣",
+        "video_url": "https://www.youtube.com/watch?v=QcfMxdITDEw",
+        "tracked_date": "2026-12-26",
+        "due_date": "2027-01-02",
+        "days_left": "D-7",
+        "initial_text": "조회수 956,283회"
+      },
+      {
+        "channel": "백종원 PAIK JONG WON",
+        "tier": "메가",
+        "video_title": "[출장 중 배고파_뉴욕] 빵보다 고기가 더 많습니다! 뉴욕 명물 파스트라미 샌드위치",
+        "video_url": "https://www.youtube.com/watch?v=3oIrmdUaXoY",
+        "tracked_date": "2026-12-26",
+        "due_date": "2027-01-02",
+        "days_left": "D-7",
+        "initial_text": "조회수 271,571회"
+      },
+      {
+        "channel": "디글 :Diggle",
+        "tier": "메가",
+        "video_title": "[#유퀴즈온더블럭] 오히려 끼니 걱정을..💦 보이스피싱 범죄자에게 훈수 두는 한국인들🤣_겨울체크인",
+        "video_url": "https://www.youtube.com/watch?v=qF2HQIhqeJM",
+        "tracked_date": "2026-12-26",
+        "due_date": "2027-01-02",
+        "days_left": "D-7",
+        "initial_text": "조회수 5,213회"
+      },
+      {
+        "channel": "Mhz 므흐즈: MBC RADIO",
+        "tier": "메가",
+        "video_title": "[하이라이트] 안성재X이연복X이원일 셰프들의 사생활 탐구🔎 | #MBCRADIO #굿모닝FM #두시의데이트 #완벽한하루 #이연복 #이원일 #안성재 | MBC 2601008 방송 외",
+        "video_url": "https://www.youtube.com/watch?v=eUgpwTLUrMM",
+        "tracked_date": "2026-12-26",
+        "due_date": "2027-01-02",
+        "days_left": "D-7",
+        "initial_text": "조회수 3,774회"
+      },
+      {
+        "channel": "풍자테레비",
+        "tier": "메가",
+        "video_title": "강원도영월 산꼭대기 오지에서 2박3일 ",
+        "video_url": "https://www.youtube.com/watch?v=dDMbeNpQ36U",
+        "tracked_date": "2026-12-26",
+        "due_date": "2027-01-02",
+        "days_left": "D-7",
+        "initial_text": "조회수 386,198회"
+      },
+      {
+        "channel": "맛객리우A foodie",
+        "tier": "경쟁",
+        "video_title": "[맛객리우] 마스터셰프코리아2 우승자 최강록 셰프의 음식점은 어떨까? (삼전동 이자카야 식당네오)",
+        "video_url": "https://www.youtube.com/watch?v=OekDfJsRRgk",
+        "tracked_date": "2026-12-26",
+        "due_date": "2027-01-02",
+        "days_left": "D-7",
+        "initial_text": "조회수 499,810회"
+      },
+      {
+        "channel": "1분요리 뚝딱이형",
+        "tier": "경쟁",
+        "video_title": "제일 맛있는 부분만 잔뜩 만들었습니다!",
+        "video_url": "https://www.youtube.com/watch?v=DEbB5gS_fuM",
+        "tracked_date": "2026-12-26",
+        "due_date": "2027-01-02",
+        "days_left": "D-7",
+        "initial_text": "조회수 45,937회"
+      },
+      {
+        "channel": "이상한 과자가게  weird sweets shop",
+        "tier": "경쟁",
+        "video_title": "인터넷 유명 총각김치..정말 다 맛있을까요? 내돈 날려서 탈탈 털어봤습니다.",
+        "video_url": "https://www.youtube.com/watch?v=-toKSY2woCI",
+        "tracked_date": "2026-12-26",
+        "due_date": "2027-01-02",
+        "days_left": "D-7",
+        "initial_text": "조회수 62,161회"
+      }
+    ],
+    "totalTracked": 11
+  },
+  "advertisers": [
+    {
+      "key": "맛객리우A foodie::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "맛객리우A foodie",
+      "channel_url": "https://www.youtube.com/@Liwoo_foodie",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.26",
+      "video": "[맛객리우] 마스터셰프코리아2 우승자 최강록 셰프의 음식점은 어떨까? (삼전동 이자카야 식당네오)",
+      "url": "https://www.youtube.com/watch?v=OekDfJsRRgk"
+    }
+  ],
+  "govBids": [
+    {
+      "dday": "공고",
+      "deadline": "원문 확인",
+      "agency": "정보통신산업진흥원 (NIPA)",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "2027년 디지털콘텐츠기업 성장지원센터 운영 사업수행기관 모집 공고",
+      "keywords": "콘텐츠 · 디지털",
+      "url": "https://www.nipa.kr/home/2-2/17036"
+    },
+    {
+      "dday": "공고",
+      "deadline": "원문 확인",
+      "agency": "문화체육관광부 (MCST)",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "2026년 1,2분기 상업용 음반 방송 보상금 분배 공고",
+      "keywords": "방송",
+      "url": "https://www.mcst.go.kr/kor/s_notice/notice/noticeView.jsp?pSeq=19628"
+    },
+    {
+      "dday": "입찰/공고",
+      "deadline": "원문 확인",
+      "agency": "나라장터·공공입찰 동향",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "광고 영상 제작 때 서면 계약서 뒤늦게 발급한 대행사 5곳 제재받아",
+      "keywords": "영상 제작 · 영상",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0tFcC0zdlQ5aE1wZGN4Qm45MlFxSW5MYlhQTDVQQzhCUC1SSVlRZU5lVGpNWWJTUTU2U3liaGNFakZJSmd5YTh2d2U3U0U3bzdFd0RPWHFOemVJUno4UmI5VUJxTXBseERESjRhTHFhMTdKYWNaUkt5N3hIYW1mTm9YaGJJNDNoNERON2dQMnNQWWM?oc=5"
+    },
+    {
+      "dday": "입찰/공고",
+      "deadline": "원문 확인",
+      "agency": "나라장터·공공입찰 동향",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "공정위, 광고영상 제작 분야 불공정 하도급거래 제재",
+      "keywords": "영상 제작 · 영상",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xOTRHalAxT3F1THNqOGhyM1djZEpPRkxzQy1xTktJM0RWYnN4ZHJLTGNsY0UtUnhza29iUHNDc28wLXYxMzBZWFFFOUMzVVlPY3lDVVI1SnYxYmtmOGdsLTZXSFFhTTVH?oc=5"
+    },
+    {
+      "dday": "입찰/공고",
+      "deadline": "원문 확인",
+      "agency": "나라장터·공공입찰 동향",
+      "budget": "공고문 참조",
+      "budget_krw": 0,
+      "tier": "전략추천",
+      "title": "공정거래위원회, 광고영상 제작 분야의 불공정하도급거래행위 제재",
+      "keywords": "영상 제작 · 영상",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fTHRBMnJ3dTRKeGJPWFJLUG54dGlTNXFVUDFucy1rWU93YTF4cFE0N0NCNHM3Q0NvMXZ0YXQtcmd5Mm5JYm5xNVZMUGM?oc=5"
+    }
+  ],
+  "market": [
+    {
+      "name": "KOSPI",
+      "value": "5,246.43",
+      "change": "+1.80%",
+      "dir": "up"
+    },
+    {
+      "name": "KOSDAQ",
+      "value": "737.23",
+      "change": "-0.84%",
+      "dir": "down"
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,430.93",
+      "change": "+3.26%",
+      "dir": "up"
+    },
+    {
+      "name": "NASDAQ",
+      "value": "25,187.15",
+      "change": "+3.14%",
+      "dir": "up"
+    },
+    {
+      "name": "원/달러",
+      "value": "1,332.8원",
+      "change": "-0.72%",
+      "dir": "down"
+    },
+    {
+      "name": "원/100엔",
+      "value": "821.0원",
+      "change": "-1.14%",
+      "dir": "down"
+    }
+  ]
+}

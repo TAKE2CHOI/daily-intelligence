@@ -1,0 +1,21 @@
+{
+  "records": [
+    {
+      "key": "맛객리우A foodie::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "맛객리우A foodie",
+      "channel_url": "https://www.youtube.com/@Liwoo_foodie",
+      "tier": "경쟁",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.26",
+      "video": "[맛객리우] 마스터셰프코리아2 우승자 최강록 셰프의 음식점은 어떨까? (삼전동 이자카야 식당네오)",
+      "url": "https://www.youtube.com/watch?v=OekDfJsRRgk"
+    }
+  ],
+  "seen_video_ids": [
+    "OekDfJsRRgk"
+  ]
+}
