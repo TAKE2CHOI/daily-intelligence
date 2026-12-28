@@ -2,36 +2,36 @@
   "date": "2026-12-28",
   "weekday": "월",
   "dateLabel": "2026.12.28 (월) · 07:00 업데이트",
-  "generatedAt": "2026-12-28 09:05:18",
-  "addedAdsToday": 2,
+  "generatedAt": "2026-12-28 09:09:25",
+  "addedAdsToday": 1,
   "signals": [
     {
       "badge": "드라마",
       "color": "var(--purple)",
       "href": "#article-1",
-      "title": "일본 사회가 한국 드라마를 발견하는 방법, 방송사에서 유튜브·인스타로 확대",
-      "desc": "일본에서 한국 드라마가 유튜브, 인스타그램 등 소셜 미디어를 통해 확산되고 있으며, 방송사도 이러한 채널을 활용한 콘텐츠 배포를 강화하고 있다."
+      "title": "일본, 유튜브·인스타로 한국 드라마 발견",
+      "desc": "일본 사회가 방송사의 유튜브·인스타그램 채널을 통해 한국 드라마를 접하는 새로운 경로가 형성되고 있다."
     },
     {
       "badge": "AI",
       "color": "var(--blue)",
       "href": "#article-5",
-      "title": "오픈AI, ChatGPT·코덱스에 음향 생성 AI 도입",
-      "desc": "오픈AI가 ChatGPT와 코덱스에 자연언어 명령으로 음향 콘텐츠를 생성하는 AI 기능을 추가했다."
+      "title": "오픈AI, ChatGPT에 음향 생성 AI 도입",
+      "desc": "오픈AI가 ChatGPT와 Codex에 음성·음향 생성 기능을 추가해 사용자가 원하는 소리를 생성할 수 있게 했다."
     },
     {
       "badge": "YT",
       "color": "var(--rose)",
       "href": "#article-9",
       "title": "유튜브·소셜미디어, 도달률에서 스트리밍 앞서…미디어 경쟁은 관심의 질로",
-      "desc": "유튜브와 소셜미디어가 스트리밍 서비스보다 도달률에서 우위를 점하고 있으며, 향후 미디어 산업의 경쟁력은 콘텐츠의 양보다 관심의 질에 좌우될 것이다."
+      "desc": "유튜브와 소셜미디어가 스트리밍 서비스보다 더 많은 사용자에게 도달하고 있으며, 향후 미디어 경쟁은 도달률보다 콘텐츠 품질과 관심도 확보가 핵심이 될 것으로 분석된다."
     },
     {
       "badge": "서울랜드",
       "color": "var(--amber)",
       "href": "#article-13",
-      "title": "서울랜드, 가족 함께 즐기는 특별한 겨울 프로그램 운영",
-      "desc": "서울랜드가 온 가족이 함께 즐길 수 있는 겨울 시즌 특별 프로그램을 선보이고 있다."
+      "title": "온 가족이 함께 즐기는 특별한 겨울…서울랜드",
+      "desc": "서울랜드가 가족 단위 방문객을 위한 겨울 시즌 특별 프로그램을 운영 중이다."
     }
   ],
   "dramaMetrics": {
@@ -411,7 +411,7 @@
     ],
     "yesterdayBroadcast": {
       "broadcastLabel": "2026.12.27 (일) 방송분",
-      "updatedAt": "09:05",
+      "updatedAt": "09:08",
       "dramas": [
         {
           "title": "사랑이온다",
@@ -573,11 +573,11 @@
       "source": "헤럴드경제",
       "trusted": true,
       "date": "2026.12.25",
-      "title": "일본 사회가 한국 드라마를 발견하는 방법, 방송사에서 유튜브·인스타로 확대",
+      "title": "일본, 유튜브·인스타로 한국 드라마 발견",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6YjlialBJS2NsZGpxV2JZeGVEbVhxTTBQOW1VWHBCMFg2ZEtBcG5Mb0FWMHlFclVSbHJkVXRyb3hBS3ZCY1JoNXpSSGJTRVNJLU9TZy1B?oc=5",
       "raw_summary": "방송사에서 유튜브·인스타로…日 사회가 한국 드라마 발견하는 방법 헤럴드경제",
       "id": 1,
-      "summary": "일본에서 한국 드라마가 유튜브, 인스타그램 등 소셜 미디어를 통해 확산되고 있으며, 방송사도 이러한 채널을 활용한 콘텐츠 배포를 강화하고 있다."
+      "summary": "일본 사회가 방송사의 유튜브·인스타그램 채널을 통해 한국 드라마를 접하는 새로운 경로가 형성되고 있다."
     },
     {
       "group": "drama",
@@ -587,25 +587,11 @@
       "source": "매일경제 마켓",
       "trusted": true,
       "date": "2026.12.25",
-      "title": "방송광고 규제 풀었지만 방송시장 회복 여부는 불확실",
+      "title": "방송광고 규제 풀렸지만 방송시장 회복은 불확실",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4VTlJRnlwbXpCMFVMeWNPbU9oNy1maGlOYzJjUTVNa3JQdDBia1l5amEzR0liWXp1QlMwRXZ2RDBNSlZHZFFuWUY5UnB5bE9pZlE?oc=5",
       "raw_summary": "방송광고 규제 풀었지만…방송시장 회복 여부는 '안갯속' 매일경제 마켓",
       "id": 2,
-      "summary": "정부가 방송광고 규제를 완화했으나 광고 시장의 실질적 회복 가능성은 아직 불투명한 상황이다."
-    },
-    {
-      "group": "drama",
-      "cat": "드라마",
-      "media": "언론기사",
-      "must_include": false,
-      "source": "bnt뉴스",
-      "trusted": false,
-      "date": "2026.12.24",
-      "title": "드라마 '너의 그라운드' 등장인물 관계도 및 편성 정보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SX18tdks5ZmtwSl85RklfNGZfUFZqNkFKVWRpcU9jRnA3OGo1MDI1bGNTV3FwbU5QOGpEaXc4aGk1dzNGd3RBcF9ZUGJkeE05empkdDExTEVsdHQyVHpVdEFPZzA?oc=5",
-      "raw_summary": "너의 그라운드, 등장인물 관계도…몇부작? bnt뉴스",
-      "id": 3,
-      "summary": "신작 드라마 '너의 그라운드'의 등장인물 관계와 편성 편수 등 기본 정보를 정리했다."
+      "summary": "규제 완화에도 불구하고 방송시장의 실질적 회복 가능성이 여전히 불투명한 상황이다."
     },
     {
       "group": "drama",
@@ -615,11 +601,25 @@
       "source": "핀포인트뉴스",
       "trusted": false,
       "date": "2026.12.25",
-      "title": "광고 편성 20% 확대로 SBS·iMBC 실적 반등 기대",
+      "title": "광고 편성 20%로 확대, SBS·iMBC 실적 개선 기대",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GVTdQY1V1WGNpQmpIc3NmcS01SkhoSTVZRHF5ZkFUYUhweHZxUGNEMVRnTEZTRnhjZDVLZ0tsUzNvZWtUT2VFakN3ZmdJUE96ZWdESnV5cEEtN2tleVJGNFB5WU5PRDhXT2pfRXJWZUN4QlnSAXdBVV95cUxPUWZkU0tBQ084UjZ6UUZtZzg5OFk5elZwcE4wa3dFaFZ2bzBLMFk2V3hKSmoycDh4R1g0dzJUdjdteDdnMUVnTzA4bnJLa2UxbU5abmNZZkNUU3NIeFBFZkZtNjVXcTkwcTlhWEY5WkhrcFY0eFJXVQ?oc=5",
       "raw_summary": "광고 편성 20%까지 확대…SBS·iMBC 실적 반등할까 핀포인트뉴스",
+      "id": 3,
+      "summary": "광고 편성 비율 상향으로 주요 방송사의 실적 반등 가능성이 높아지고 있다."
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "유스연합",
+      "trusted": false,
+      "date": "2026.12.25",
+      "title": "KT스카이라이프 채널편성표 및 상품별 채널 비교",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPeGhLa3FXRmljWDh2cU5xSHdxR1FFY3Q5N2NEYmkzNTdrbHZaM3V6YXBldHdyTGItelpsWlRjdGw5MXBpUzRaRFYzR0ZDclZCd1pV?oc=5",
+      "raw_summary": "KT스카이라이프 전체 채널편성표 및 채널번호 안내, IPTV·위성방송 상품별 채널 비교 유스연합",
       "id": 4,
-      "summary": "방송광고 편성 한도를 20%까지 확대하면서 SBS와 iMBC의 실적 개선 가능성에 주목된다."
+      "summary": "IPTV·위성방송 상품별 채널 정보를 안내하고 비교 가능하도록 제공하고 있다."
     },
     {
       "group": "ai",
@@ -629,25 +629,25 @@
       "source": "이데일리",
       "trusted": true,
       "date": "2026.12.25",
-      "title": "오픈AI, ChatGPT·코덱스에 음향 생성 AI 도입",
+      "title": "오픈AI, ChatGPT에 음향 생성 AI 도입",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcjBmTkRXcllOQmNBSXBQQUwzYWpIUGNLeDJNNzl0MDdOOHUzUVVBbzF5eVVHdVVGS21xRDdSb2R4QWZmVW5rSi1fLVJFMFBfNUo2MndzLUFYN2xqaUhUQnlSLVBSMno2U2FuTnl6bmgyT0tmZGFpbUpoTXBJZ3o2Vw?oc=5",
       "raw_summary": "\"빗소리 깔고 천둥소리 넣어줘\"…오픈AI, 챗GPT·코덱스에 음향 생성 AI 도입 이데일리",
       "id": 5,
-      "summary": "오픈AI가 ChatGPT와 코덱스에 자연언어 명령으로 음향 콘텐츠를 생성하는 AI 기능을 추가했다."
+      "summary": "오픈AI가 ChatGPT와 Codex에 음성·음향 생성 기능을 추가해 사용자가 원하는 소리를 생성할 수 있게 했다."
     },
     {
       "group": "ai",
       "cat": "AI",
       "media": "언론기사",
       "must_include": false,
-      "source": "전자신문",
+      "source": "머니투데이",
       "trusted": true,
-      "date": "2026.12.27",
-      "title": "전 세계 AI 해킹 에이전트 8000개 육박, 한국 IP 7위",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56T2FPcHVhZmFURW1ESUhhR0lHMWZkRmYwUjlXQjhMdzc4NnY4T2hxdFdDby1KNFBoWkxocTBlRW5TTF9tNFZleUFUT3pIZw?oc=5",
-      "raw_summary": "전 세계 AI 해킹 에이전트 '8000개' 육박…한국 내 IP는 7번째로 많아 전자신문",
+      "date": "2026.12.25",
+      "title": "마이크로1, 무료 AI 토큰 모델로 가격 경쟁",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82RXNoTUtKbGN0OV9fOURWWkFLS3VDb1pXM3pDaDZMNnBRNlBWSGhPRTB2ellheERLaVJXQmxrcXllWnFIR0M0ODBaZG5YOGotNWQyNHFSOGFWN1liQWcxdVcyN0oyT0U1TmfSAW9BVV95cUxNdHpWcjlCWU5OWkVzXzhGSEN6MFZmaEU4VmcxTUJ5LWl1VEgtVkVDNzV5Y242Ym1reHhxaEJmV1ZyMXpzSkRha2lZaDB0MFZXbS11OXJNTUk3Zk5iRS14N1NhR2NLR1pvaDFVdW02S0k?oc=5",
+      "raw_summary": "\"AI 토큰값 비싸죠? 돈 안 내도 돼요, 대신\"...美 마이크로1의 승부수 머니투데이",
       "id": 6,
-      "summary": "악의적 AI 해킹 에이전트가 전 세계적으로 8000개에 근접했으며, 한국 내 IP가 7번째로 많은 것으로 확인됐다."
+      "summary": "미국 마이크로1사가 고가의 AI 토큰 비용 대신 대체 수익 모델을 제시하며 시장 진출을 추진 중이다."
     },
     {
       "group": "ai",
@@ -657,25 +657,25 @@
       "source": "전자신문",
       "trusted": true,
       "date": "2026.12.27",
-      "title": "KPST 대표, AI 거버넌스를 추론 엔진에 내장하는 방안 제시",
+      "title": "KPST, AI 거버넌스를 추론 엔진에 내장",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PNy0xc1ZGMExEcExxb1oxekZKOTZpbFVaMWtVX0Q1d3JUWUlaWDVkODh4R3h1ektZWWpQcVBGS1ZkNXYzVkJmeHh6a0tyZw?oc=5",
       "raw_summary": "[인사이트] 이준혁 KPST 대표 “AI 거버넌스 추론 엔진에 내장…보안·성능·기억 영속성 확보” 전자신문",
       "id": 7,
-      "summary": "이준혁 KPST 대표가 AI 보안·성능·기억 영속성 확보를 위해 거버넌스를 추론 엔진에 내재화하는 전략을 제안했다."
+      "summary": "KPST 대표가 AI 거버넌스를 추론 엔진에 통합해 보안·성능·기억 영속성을 확보하는 기술을 발표했다."
     },
     {
       "group": "ai",
       "cat": "AI",
       "media": "언론기사",
       "must_include": false,
-      "source": "뉴시스",
-      "trusted": true,
-      "date": "2026.12.27",
-      "title": "일본 중소 제조사, 인력난에 AI 도입…한국 기업에 새 기회",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uVzJja19KQ1VXRW5DeFZPNThwTl9uN01nT1pXdVp6R0ZyR3VXZkFfM0VwR3JBQ293SXR5aXNTRTFGcFJVVnVWV3pPYWV1bkx1ZUpzZ0xXNWJmTWR2V2s1SdIBeEFVX3lxTE0tdG5pZzE3S3UzaVRESW9SU3R3TW9LNTZteHlKR0lmWDZzTUZGcGRrU1hwY1BEY01CQUFrRnBUVW5xVjNVLVZhNTVWTkdBUGdtaGNRU2ZrdThES1VIX2RZel9rUFIzaHUzMHp6SHNsYzVnR3JSQ0NrSA?oc=5",
-      "raw_summary": "日 중소 제조사, 인력난에 AI 찾는다…\"韓 기업에 새 기회\" 뉴시스",
+      "source": "헬로티",
+      "trusted": false,
+      "date": "2026.12.25",
+      "title": "키보드 대신 목소리로…빅3의 음성 AI 시장 쟁탈전",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pdER4S2o4V1d3aVdGaFl6YlkzT09EMk1MSm9hT003YnREbzFaaGZ3S3RvTWVaSVJIbU9UdVpETzZscnAtaTc0X3p1b2hfMGVXWGhpUzFNODB1cHRWSUFZ?oc=5",
+      "raw_summary": "키보드 대신 목소리로…빅3의 음성 AI 시장 쟁탈전 헬로티",
       "id": 8,
-      "summary": "일본의 중소 제조사들이 심각한 인력난을 해결하기 위해 AI 도입을 확대하고 있으며, 이는 한국 AI 기업들에게 새로운 비즈니스 기회를 제공할 것으로 예상된다."
+      "summary": "구글, 애플, 마이크로소프트 등 빅테크 기업들이 음성 AI 기술을 중심으로 경쟁을 심화하고 있으며, 음성 인터페이스가 차세대 주요 입력 방식으로 주목받고 있다."
     },
     {
       "group": "youtube",
@@ -689,7 +689,7 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FR012S29zZVU3VWhPbHY5RmtBcW93RnBaUXBjbUpteGRpQVlFSzRueHlkTkFaQVJEdlpvM21zc2VFRTI2aEphWmthQklHZ09yMFJ2YWZLeWFwRUhpMlAwZGVHNWFSalRRQ2pOZw?oc=5",
       "raw_summary": "유튜브·소셜미디어, 도달률에서 스트리밍 앞서… 미디어 경쟁은 관심의 질로 매드타임스",
       "id": 9,
-      "summary": "유튜브와 소셜미디어가 스트리밍 서비스보다 도달률에서 우위를 점하고 있으며, 향후 미디어 산업의 경쟁력은 콘텐츠의 양보다 관심의 질에 좌우될 것이다."
+      "summary": "유튜브와 소셜미디어가 스트리밍 서비스보다 더 많은 사용자에게 도달하고 있으며, 향후 미디어 경쟁은 도달률보다 콘텐츠 품질과 관심도 확보가 핵심이 될 것으로 분석된다."
     },
     {
       "group": "youtube",
@@ -699,11 +699,11 @@
       "source": "조선일보",
       "trusted": true,
       "date": "2026.12.25",
-      "title": "개리, 1년간 고민한 캠핑용품 구매…'허락보단 용서가 빨라'",
+      "title": "개리, 1년간 고민한 캠핑용품 질러",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3ptempEdTdQYnVFQzdGcTlzM0VOX0h5OE1LNE9QWjJIai1BaGVUc2Nhc0gzNkRoSmZvclRuVnlZSlRmVEt1eWlDblJQek9aMjVGR2I1R3dYa3ZWQlRQaDk2bVlMQzd0SW1YOXJLX2dYb3FUb2xWSGpyOTFoRzU3dFc2WURmT2xScUlkTTdFSQ?oc=5",
       "raw_summary": "\"허락보단 용서가 빨라\" '10살 연하♥' 개리, 1년간 고민한 캠핑용품 질러 조선일보",
       "id": 10,
-      "summary": "개리가 연하 배우자와의 관계에서 허락을 구하기보다 먼저 행동하는 모습을 보이며 1년간 고민한 캠핑용품을 구매했다."
+      "summary": "유튜버 개리가 아내의 허락을 기다리지 않고 1년 동안 검토한 캠핑용품을 구매했다고 공개했다."
     },
     {
       "group": "youtube",
@@ -713,11 +713,11 @@
       "source": "오픈애즈",
       "trusted": true,
       "date": "2026.12.26",
-      "title": "유튜브 쇼츠 수익, 2월부터 기준 1,000만 회로 변경",
+      "title": "유튜브 쇼츠 수익 기준 2월부터 1,000만 회로 변경",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13bkVtNm9SbmU1QV96WlQ3NjhHOTJ1Vno3RWpzZ0x0M09hZnBRRjJnZGpOekpLX0pJZzdHVW41ZUNfanNvRlFFcjRQRmRCcmh5eXhiRlZ5emJXVE4wRUJFdzJiSWt4ekswOUdnQzZn?oc=5",
       "raw_summary": "유튜브 쇼츠 수익 6가지 착각, 2월부터 기준이 1,000만 회입니다 오픈애즈",
       "id": 11,
-      "summary": "유튜브 쇼츠의 수익 창출 기준이 2월부터 1,000만 회 조회로 변경되며, 창작자들이 사전에 정확한 정보를 숙지할 필요가 있다."
+      "summary": "유튜브 쇼츠 수익화 기준이 2월부터 기존 조건에서 1,000만 회 이상으로 변경되며, 창작자들의 이해가 필요하다."
     },
     {
       "group": "youtube",
@@ -727,11 +727,11 @@
       "source": "스포츠동아",
       "trusted": true,
       "date": "2026.12.27",
-      "title": "핑클·티아라, 숏폼으로 귀환…세대 대통합 이끈 완전체 행보",
+      "title": "숏폼 탄 핑클, 안방 뚫은 티아라…세대 대통합 이끈 완전체 행보",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ieFpUYVQ4Zkl2NWtXbk1TSWp0Y2FXRDRpallRYU5TQi13amFoWDZfdEtZelAtLUtXNHNRdmxTV2s0c3UyamFuSlNDQ2s1QnZPZmd1aTJEZC1sa0p0bXlsZFoyNTMxREoycFJPY1pR?oc=5",
       "raw_summary": "숏폼 탄 핑클, 안방 뚫은 티아라… 세대 대통합 이끈 완전체 행보 스포츠동아",
       "id": 12,
-      "summary": "90년대 걸그룹 핑클과 티아라가 숏폼 콘텐츠를 통해 귀환하면서 다양한 세대를 아우르는 콘텐츠로 주목받고 있다."
+      "summary": "레전드 걸그룹 핑클과 티아라가 숏폼 콘텐츠를 통해 재조명되면서 세대를 아우르는 대중적 관심을 얻고 있다."
     },
     {
       "group": "etc",
@@ -741,11 +741,11 @@
       "source": "뉴시스",
       "trusted": true,
       "date": "2026.12.19",
-      "title": "서울랜드, 가족 함께 즐기는 특별한 겨울 프로그램 운영",
+      "title": "온 가족이 함께 즐기는 특별한 겨울…서울랜드",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZSXhnZ1ZONWdqaGgzOW9lVGVMTGJIVDhlZUQxNWR6M0tjRDEyTE9qUzltbktQc0ZiY0UwaE1IclR6aUtDRlNnd1V6RVVsZVFtQTVIdUFxOVNDZFRFQ2txQdIBeEFVX3lxTE55akdjS0ExS1VhT29CR2tiZlBhOGtjdnZfS0l0Vm5qZkFVY1VUY2tQb3FtNnY3Zm9oeHR1aHNjVXRZNGtBNlY4ZnBNSm1SeFlrN2w3MEhKSWo2XzlOR0d6VGIydjZPNGlTbExONFdUV1JXNmJLV3NZdA?oc=5",
       "raw_summary": "온 가족이 함께 즐기는 특별한 겨울…서울랜드 뉴시스",
       "id": 13,
-      "summary": "서울랜드가 온 가족이 함께 즐길 수 있는 겨울 시즌 특별 프로그램을 선보이고 있다."
+      "summary": "서울랜드가 가족 단위 방문객을 위한 겨울 시즌 특별 프로그램을 운영 중이다."
     },
     {
       "group": "etc",
@@ -759,7 +759,7 @@
       "url": "https://news.google.com/rss/articles/CBMihwZBVV95cUxNQUVUV0RKWHNHQXJmXzhFVlRuOHVfb05xQjFSekN0eDF4RlhkLTBEbjU0elMtclN3dnBoUTNWZ2tqZzVja1FobTlWRm4tc2djQ2psR040QTFrNVZxaEYzMC15dVltRm5NOGxqR1NCc29xVmh0VDVvMUZ0RWc5bU56bWtRVmp4NzJhTk50TWtsTVFZNVdHc1VaUHdVcXpuQURoLXNjXzdlbE5rdjVpejJkclNDckk5Ymptak56RWtETlFibVNrM0loTTAwSk1fLTRtamQyQk14RC1SaGJ2U00tRng3TnFIX3ZTM2NWVEt4alhDZ041a2hpSU5VX2d4M0c3ZjdhY0Ffb3B1R0hQTnB6cXhLVVBUV0RNMW9IdURGMHZZdHphTGl0ZG11VWRELWFldFdvVUdtWlozY1dRbXZDMnRBZkU0b2t6YUJPMW9HbFZGOVlxVUdEN0dLXzU3Um15NjdWX19XQjNnckw5elpmQnI2RmM2T1RBelNHNmlPUk9nbUw2eGg5ejFMcXlId25SR3BtVzI3YkNIbUJJNzI2MXBueFNDVWZ5S1Y1NXdwYXI2dkR6UlhJY2ctam53TUdYLVFvQUdTdjlNSUR0cEpjMF94TmVpZGZsQWNDVE5pTU8zcm1tRFdsemlBVXBIMlJTejA2X21HVll6eGMxZHRjZUF0cWxYZ2lMWVU3VGdIVEcxUFozT3p1OFhmdHJ4R013aV9pQ1NUTTFfczY2YmZ5ZEU0RExvX0U0V2dsRG1EUDlCb3l3OUt5R3BpS3B3MkVSNWV5NE9NNXBCeG1wLWpJNW9HZnV0Yy1RUEJDcWduRVJPcTVKcGRzVDZLM3oyVENZeVQ1WXZhZU1kZVB6VmIxdUdMTi1zWVFKaENxYzlNRm5zUFlvaVRPcXFEZzRnUHlUVEtwbFZ4cnRtV2NXel94WVlrVEVlUl83cXJIVTdDZjk1aUtLS2pFdDlFVlNCZDNjU2dkZlRjUFNWdmFGdXVvY292dlU2cjEzMFZ5MnBMUi1JdnUwejRv?oc=5",
       "raw_summary": "서울랜드, 17일 크리스마스 마켓 오픈…할로윈과 이색 조합 전자신문",
       "id": 14,
-      "summary": "서울랜드가 17일 크리스마스 마켓을 개장하며 할로윈 테마와 크리스마스를 결합한 이색적인 행사를 진행한다."
+      "summary": "서울랜드가 17일부터 크리스마스 마켓을 오픈하며 할로윈 테마와 크리스마스를 접목한 이색 행사를 선보인다."
     },
     {
       "group": "etc",
@@ -773,7 +773,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0tuMHd1SS1CeGFzQnBMV24xdlNuMHJNbEk4UHpMNHJ2U3ZkLUdobXQweDdJb2k2aW9ERDk4TEdocXFXUW9GZm5sWmNIZlQwdzdadVkyRmk5bFRSZ3JSVWgzUXpDU0V5NmJmX3ZfN2thZGlUZm5ZOThvWnQ1Y1NXNjZwZUtJdw?oc=5",
       "raw_summary": "서울랜드 크리스마스 축제, 24~25일 산타 보물찾기와 불꽃쇼…KT 회원 종일권 1만 5천 원 여행레저신문",
       "id": 15,
-      "summary": "서울랜드가 24~25일 크리스마스 축제를 개최하며 산타 보물찾기와 불꽃쇼를 운영한다. KT 회원은 종일권을 1만 5천 원에 이용할 수 있다."
+      "summary": "서울랜드가 24~25일 크리스마스 축제를 개최하며 산타 보물찾기와 불꽃쇼를 진행한다. KT 회원 대상 종일권은 1만 5천 원에 판매된다."
     },
     {
       "group": "ai",
@@ -783,11 +783,11 @@
       "source": "TechCrunch AI",
       "trusted": true,
       "date": "2026.12.27",
-      "title": "구글, Gemini의 암호화폐 약화 방지를 위한 안전장치 추가",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "raw_summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "title": "트럼프, 칩 수출법안이 대만 공격을 '피할 수 없게' 만들 것이라고 경고",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "raw_summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
       "id": 16,
-      "summary": "구글이 AI 모델의 암호화 약화를 방지하기 위해 Gemini에 보안 장치를 추가한다. 안전성과 AI 성능 제한 사이의 균형 조절이 과제다."
+      "summary": "트럼프 전 대통령은 신규 반도체 수출규제가 '제3차 세계대전으로 이어질 수 있다'며 공화당 의원들에게 경고했다."
     },
     {
       "group": "drama",
@@ -797,11 +797,11 @@
       "source": "Variety Digital",
       "trusted": true,
       "date": "2026.12.23",
-      "title": "매튜 머서, Critical Role 실사 영화 스크립트와 Warframe 역할 논의",
+      "title": "매튜 머서, 'Critical Role' 실사 영화 각본과 'Warframe' 역할 언급",
       "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/",
       "raw_summary": "Critical Role star Matthew Mercer has had a considerable amount of work going on away from the D&D table this year. From his roles in the recently released “The Legend of Zelda: Ocarina of Time” remake and “Warframe” game update “Tau” to the announcements that he’s joining the upcoming “Kingdom Hearts 4″ and developing a […]",
       "id": 17,
-      "summary": "Critical Role 배우 매튜 머서가 실사 영화 스크립트 작업과 Warframe 등 다양한 프로젝트에 참여 중이다. 그는 Kingdom Hearts 4에 출연하고 싶은 디즈니 IP에 대해서도 언급했다."
+      "summary": "성우 매튜 머서가 'Critical Role' 실사 영화 각본, 'Warframe' 게임 업데이트 등 다양한 프로젝트에 참여하고 있다."
     }
   ],
   "channels": [
@@ -811,13 +811,13 @@
       "channel": "지식한입",
       "channel_url": "https://www.youtube.com/@%EC%A7%80%EC%8B%9D%ED%95%9C%EC%9E%85",
       "subscribers": "구독자 147만명",
-      "views": "조회수 47.4만회",
+      "views": "조회수 48.2만회",
       "published": "1일 전",
       "video_id": "zI_Hz7uysVo",
       "video_title": "최악이라는 캐나다∙미국 관계",
       "video_url": "https://www.youtube.com/watch?v=zI_Hz7uysVo",
       "guest": "단독 진행",
-      "feature": "캐나다·미국 관계 악화의 국제정치 배경 분석",
+      "feature": "캐나다·미국 관계 악화의 정치·경제적 배경 분석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -829,13 +829,13 @@
       "channel": "셜록현준",
       "channel_url": "https://www.youtube.com/@Sherlock_HJ",
       "subscribers": "구독자 146만명",
-      "views": "조회수 29.6만회",
+      "views": "조회수 29.8만회",
       "published": "2일 전",
       "video_id": "0IXB6-GW6N0",
       "video_title": "듄 세계관에 몰입하게 만드는 건축 해설",
       "video_url": "https://www.youtube.com/watch?v=0IXB6-GW6N0",
       "guest": "단독 진행",
-      "feature": "듄 영화 세계관 속 건축미학과 디자인 철학 해설",
+      "feature": "듄 영화 세계관 속 건축 미학과 디자인 철학 해설",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -847,13 +847,13 @@
       "channel": "투데이증시TV",
       "channel_url": "https://www.youtube.com/@eo_korea",
       "subscribers": "구독자 77.1만명",
-      "views": "조회수 778회",
-      "published": "15시간 전",
+      "views": "조회수 802회",
+      "published": "17시간 전",
       "video_id": "iTkn5F71oyo",
       "video_title": "[이오테크닉스 주가전망] 미중 휴전 6개월 연장 훈풍, 휴장 앞 272,000원 저점과 매물대 분석",
       "video_url": "https://www.youtube.com/watch?v=iTkn5F71oyo",
       "guest": "단독 진행",
-      "feature": "이오테크닉스 주가 분석 및 투자 포인트 해설",
+      "feature": "이오테크닉스 주가 흐름과 기술주 투자 포인트 분석",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -864,14 +864,14 @@
       "tierLabel": "메가 (일업로드→월리포트)",
       "channel": "안될과학 Unrealscience",
       "channel_url": "https://www.youtube.com/@Unrealscience",
-      "subscribers": "집계중",
-      "views": "조회수 12.1만회",
-      "published": "16시간 전",
+      "subscribers": "구독자 142만명",
+      "views": "조회수 12.7만회",
+      "published": "18시간 전",
       "video_id": "UoOkcl7Ce1w",
-      "video_title": "P-NP 난제, 채점은 쉬운데 풀기는 왜 어려울까? (오은진 교수)",
+      "video_title": "컴퓨터과학자들이 P=NP를 믿지 않는 이유 (오은진 교수)",
       "video_url": "https://www.youtube.com/watch?v=UoOkcl7Ce1w",
       "guest": "오은진 교수",
-      "feature": "P-NP 난제의 과학적 의의와 암호학적 함의 탐구",
+      "feature": "P=NP 문제와 현대 암호학의 근본 원리 심층 해석",
       "ad_type": "커머스",
       "ad_brand": "안될과학-모어사이언스 스마트스토어",
       "ad_industry": "브랜드/소비재",
@@ -883,17 +883,17 @@
       "channel": "너덜트",
       "channel_url": "https://www.youtube.com/@NERDULT",
       "subscribers": "구독자 224만명",
-      "views": "조회수 307.1만회",
+      "views": "조회수 304.8만회",
       "published": "2년 전",
-      "video_id": "N6hhVmw1J80",
-      "video_title": "더 나락 라이브",
-      "video_url": "https://www.youtube.com/watch?v=N6hhVmw1J80",
-      "guest": "전상협, 유현규, 임재형, 박주현, 유권",
-      "feature": "속보이는 라디오 방송사고 상황극 콘텐츠",
+      "video_id": "8C0f6HWdXkk",
+      "video_title": "혹시 포토샵 해본 적 있나?",
+      "video_url": "https://www.youtube.com/watch?v=8C0f6HWdXkk",
+      "guest": "단독 진행",
+      "feature": "포토샵 능력자의 직장 내 운명을 다룬 코믹 숏무비",
       "ad_type": "PPL",
-      "ad_brand": "PBS 라디오 방송국 스튜디오",
+      "ad_brand": "유료광고/커머스 감지 (영상 더보기 확인)",
       "ad_industry": "브랜드/소비재",
-      "description": "#코믹숏무비 #너덜트 #방송사고\n무슨 말만해도 논란이 돼버리는 속 보이는 라디오 현장\n\n\n연출 / 유현규\n각본 / 유현규\n촬영 / 김성훈 임재형\n조명 / 전상협 유현규\n동시녹음 / 김성훈 임재형\n미술 / 임재형\n조감독 / 임재형\n조연출 / 전상협 김성훈\n편집 / 유현규\n음악 / 김성훈\n믹싱 / 전상협\n색보정 / 유현규\n\n\nDJ 상협 역 / 전상협\n인스타그램\nhttps://www.instagram.com/j_negotiation\n\nPD 현규 역 / 유현규\n인스타그램\nhttps://www.instagram.com/gyuis_\n\nDJ 재형 역 / 임재형\n인스타그램\nhttps://www.instagram.com/jaehyung_log\n\n유튜버 유나 역 / 박주현\n인스타그램\nhttps://www.instagram.com/charmgirl_1005\n\n가수 유권 역 / 유권\n인스타그램\nhttps://www.instagram.com/uk_0530\n\n너덜트 공식 인스타그램\nhttps://www.instagram.com/nerd_ult\n\n\n※ 장소 제공 : PBS 라디오 방송국 스튜디오 \n인스타그램 https://www.instagram.com/pbsradio_official"
+      "description": "#코믹숏무비 #너덜트 #금기어\n할 줄 안다고 하면 모두 내 일이 된다. 눈만 마주치면 내 일이 된다\n\n\n연출 / 유현규\n각본 / 유현규\n촬영 / 전상협 임재형\n조명 / 유현규 전상협\n동시녹음 / 임재형 유현규\n미술 / 임재형\n조감독 / 임재형\n조연출 / 전상협\n편집 / 유현규 임재형 전상협\n믹싱 / 전상협\n색보정 / 유현규\nVFX / 유현규\n\n\n임 부장 역 / 임재형\n인스타그램\nhttps://www.instagram.com/jaehyung_log\n\n유 대리 역 / 유현규\n인스타그램\nhttps://www.instagram.com/gyuis_\n\n전 인턴 역 / 전상협\n인스타그램\nhttps://www.instagram.com/j_negotiation\n\n후배 역 / 장지수\n유튜브 장지수\nhttps://www.youtube.com/@jisoujang\n\n너덜트 공식 인스타그램\nhttps://www.instagram.com/nerd_ult\n\n\n\n🎓대학생을 위한 어도비 프로모션\n\n혜택1. 60% 학생 할인 & 2월 15일 ~ 29일 동안 특별 추가 할인 제공\n혜택2. 브랜드 제휴 & 클래스 101 1+1 혜택\n\n자세한 내용 보러가기 👉 https://www.adobe.co"
     },
     {
       "tier": "경쟁",
@@ -901,13 +901,13 @@
       "channel": "육식맨 YOOXICMAN",
       "channel_url": "https://www.youtube.com/@YOOXICMAN",
       "subscribers": "구독자 145만명",
-      "views": "조회수 106.5만회",
+      "views": "조회수 106.7만회",
       "published": "5일 전",
       "video_id": "8U-LLlNJm3s",
       "video_title": "창코나베 : '일본스모협회 공식 레시피'로 10,000칼로리 도전! (ちゃんこ鍋)",
       "video_url": "https://www.youtube.com/watch?v=8U-LLlNJm3s",
       "guest": "단독 진행",
-      "feature": "일본 스모협회 공식 창코나베 레시피로 10,000칼로리 도전",
+      "feature": "일본 스모협회 공식 창코나베로 10,000칼로리 대량 섭취 도전",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -919,13 +919,13 @@
       "channel": "이면서다",
       "channel_url": "https://www.youtube.com/@swab85",
       "subscribers": "구독자 134만명",
-      "views": "조회수 7.7만회",
+      "views": "조회수 7.8만회",
       "published": "3일 전",
       "video_id": "Ui96MSRmYKI",
       "video_title": "캐나다 명문 공대 중퇴하고 요리로 성공한 승우아빠가 자꾸 다른 일을 하는 이유",
       "video_url": "https://www.youtube.com/watch?v=Ui96MSRmYKI",
       "guest": "승우아빠",
-      "feature": "캐나다 명문대 중퇴 셰프의 요리 성공과 예능 활동 이야기",
+      "feature": "캐나다 명문대 중퇴 셰프의 요리 성공과 예능 진출기 인터뷰",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -943,7 +943,7 @@
       "video_title": "삼겹살 한 판! 이렇게 따라하면 완벽합니다. 소금VS시즈닝 / 역대급 김치찜 / 라드 볶음밥 / 저탄소 인증!",
       "video_url": "https://www.youtube.com/watch?v=ELa-Q96ro-k",
       "guest": "단독 진행",
-      "feature": "저탄소 인증 삼겹살 완벽 구이법과 한우 요리 팁",
+      "feature": "저탄소 인증 삼겹살 완벽 구이법과 기후친화 축산물 소개",
       "ad_type": "PPL",
       "ad_brand": "축산물품질평가원",
       "ad_industry": "이커머스",
@@ -955,15 +955,15 @@
       "channel": "떡볶퀸 Tteokbokqueen",
       "channel_url": "https://www.youtube.com/@Tteokbokqueen",
       "subscribers": "구독자 65.7만명",
-      "views": "조회수 21.0만회",
+      "views": "조회수 21.1만회",
       "published": "1일 전",
       "video_id": "DiPZLGii_eM",
       "video_title": "튀김 하나로 강남을 평정한 분식집",
       "video_url": "https://www.youtube.com/watch?v=DiPZLGii_eM",
       "guest": "단독 진행",
-      "feature": "튀김 한 판으로 강남 평정한 분식 맛집 탐방",
+      "feature": "튀김으로 강남을 평정한 화제의 분식점 맛집 탐방",
       "ad_type": "PPL",
-      "ad_brand": "튀김아저씨",
+      "ad_brand": "삼성",
       "ad_industry": "가전/테크",
       "description": "떡볶이 맛집 1,000곳 함께해요💞\n\n\n[튀김아저씨]\n주소 : 서울 강남구 삼성로 212\n\n\n-유료광고 미포함 영상은 모두 제돈제산입니다:)\n\n-본 채널의 모든 콘텐츠 (초상권,성명권,영상 녹화,영상 일부 캡쳐 등)에 대한 무단 도용과 협의되지 않은 상업적 목적의 사용을 금합니다. \n\n-음식에 대한 평가는 개인적인 기준이니 참고만 해주시고, 자신의 입맛에 맞는 다양한 정보를 탐색한 후 방문하시는걸 추천드립니다.\n\n💫INSTAGRAM \n @tteokbokqueen  \n\n💌E-MAIL\ntteokqueen@naver.com"
     },
@@ -979,7 +979,7 @@
       "video_title": "시꾸들아 나 진짜 열심히 살았더라… 연대기 몰아보다 오열한 크리스마스 홈파티🍷2027년도 잘 부탁해🎁.mov",
       "video_url": "https://www.youtube.com/watch?v=ise980R5GDk",
       "guest": "단독 진행",
-      "feature": "지난 연대기 추억 여행으로 성장 과정 회고 에세이",
+      "feature": "2026년 여정 돌아보며 성장과 감사를 나누는 감성 홈파티 영상",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -988,20 +988,20 @@
     {
       "tier": "급상승",
       "tierLabel": "급상승 신규 채널",
-      "channel": "뜬뜬 DdeunDdeun",
-      "channel_url": "https://www.youtube.com/@ddeunddeun",
+      "channel": "마음에 닿다",
+      "channel_url": "https://www.youtube.com/@%C4%90%E1%BA%A1iB%C3%A1c010",
       "subscribers": "집계중",
-      "views": "조회수 2690.0만회",
-      "published": "7일 전",
-      "video_id": "SgA9TnYXv_k",
-      "video_title": "[EN] 제4회 핑계고 시상식ㅣEP.125",
-      "video_url": "https://www.youtube.com/watch?v=SgA9TnYXv_k",
-      "guest": "유재석 외 출연진",
-      "feature": "제4회 핑계고 시상식으로 연말 추억 나눔과 시상",
-      "ad_type": "PPL",
-      "ad_brand": "써브웨이",
+      "views": "조회수 1,330회",
+      "published": "4일 전",
+      "video_id": "7jW7gLnzMLw",
+      "video_title": "미국 타임지 선정! 무명전설 최고 미남 가수 TOP8 공개! 1위는 과연 누구",
+      "video_url": "https://www.youtube.com/watch?v=7jW7gLnzMLw",
+      "guest": "단독 진행",
+      "feature": "무명전설 최고 미남 가수 TOP8 순위 공개 및 스타성 분석",
+      "ad_type": "없음",
+      "ad_brand": "",
       "ad_industry": "브랜드/소비재",
-      "description": "2026년 마지막 페이지를 장식할 '제4회 핑계고 시상식'을 찾아 주신 계원 여러분 환영합니다.\n\n각자의 자리에서 핑계고와 함께 웃어 주셨던 계원들이 오늘만큼은 한자리에 모이는 날인데요. 흥겨운 오프닝 축하 무대부터 새롭게 마련된 시상 부문, 장내를 후끈 달아오르게 한 럭키 드로우까지!\n\n사실 시상식은 핑계고~🐓\n연말 분위기 내면서 한 해의 추억도 나누고 실컷 떠들어제껴보려고요.\n\n한 해 동안 핑계고에 보내 주신 응원과 사랑에 감사드리며 흐뭇하고 즐거운 마음으로 함께해 주시길 바랍니다.\n\n[식순]\n00:00 오프닝\n02:38 축하 무대 ①\n13:39 근황 보고는 핑계고\n1:13:59 신인상\n1:17:14 써브웨이 프레시&헬시 인기스타상\n1:21:29 럭키 드로우\n1:37:23 우수상\n1:41:28 핑계고 에피소드 작품상\n1:47:10 스핀오프 작품상\n1:55:16 유재석의 정\n2:05:00 축하 무대 ②\n2:18:52 최우수상\n2:24:53 대상\n2:40:05 엔딩\n\n───\n유선배 복지 콘텐츠 🐓핑계고🐓\n우리도 언제 올릴지 몰라요 ⚠불시 업로드⚠\n☁구독 & 좋아요 & 알림설정 필수☁\n\n───\n[채널 '뜬뜬' of 안테나플러스]\n연출 | 조은진 조수빈 김다윤 "
+      "description": "무명전설 최고의 미남 가수 TOP8 대공개! 과연 가장 매력적인 외모와 압도적인 무대 존재감을 가진 1위의 주인공은 누구일까요?\n\n하루, 장한별, 성리, 황윤성, 이대환, 이루네, 정연호, 박민수까지! 무명전설을 빛낸 여덟 명의 인기 트로트 가수들의 외모, 무대 매력, 스타일, 가창력과 결승전 성적을 집중 분석합니다.\n\n미국 타임지 선정이라는 화제의 이야기부터 무명전설 가수들의 실제 경연 성적과 스타성까지 자세히 살펴봅니다. 이번 미남 순위는 타임지의 공식 발표가 아닌 공개 활동과 무대 매력을 바탕으로 구성한 주관적인 순위입니다.\n\n여러분이 생각하는 무명전설 최고의 미남 가수는 누구인가요? 가장 좋아하는 가수의 이름을 댓글로 남겨주세요!\n\n영상이 재미있으셨다면 좋아요, 공유, 구독과 알림 설정 부탁드립니다. 여러분의 응원은 더 좋은 영상을 만드는 데 큰 힘이 됩니다.\n\n#무명전설 #하루 #장한별 #성리 #트로트가수"
     }
   ],
   "week1Tracking": {
@@ -1221,7 +1221,7 @@
         "initial_text": "조회수 34.2만회"
       }
     ],
-    "totalTracked": 173
+    "totalTracked": 175
   },
   "advertisers": [
     {
@@ -1251,6 +1251,20 @@
       "date": "2026.12.28",
       "video": "더 나락 라이브",
       "url": "https://www.youtube.com/watch?v=N6hhVmw1J80"
+    },
+    {
+      "key": "너덜트::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "너덜트",
+      "channel_url": "https://www.youtube.com/@NERDULT",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 1,
+      "date": "2026.12.28",
+      "video": "혹시 포토샵 해본 적 있나?",
+      "url": "https://www.youtube.com/watch?v=8C0f6HWdXkk"
     },
     {
       "key": "정육왕 MeatCreator::축산물품질평가원",
@@ -2229,6 +2243,28 @@
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922243&bidPbancOrd=000"
     },
     {
+      "dday": "D-16",
+      "deadline": "2027.01.13",
+      "agency": "나라장터 (한국언론진흥재단)",
+      "budget": "5.5억 원",
+      "budget_krw": 550000000,
+      "tier": "1억+",
+      "title": "2027년 한국산업은행 SNS마케팅 민간협력사 선정",
+      "keywords": "SNS · 마케팅",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916484&bidPbancOrd=000"
+    },
+    {
+      "dday": "진행중",
+      "deadline": "공고 참조",
+      "agency": "나라장터 (주식회사 성남시민프로축구단)",
+      "budget": "2.9억 원",
+      "budget_krw": 288070000,
+      "tier": "1억+",
+      "title": "2027년 성남시민프로축구단 홈경기 마케팅 운영 대행업체 입찰공고",
+      "keywords": "마케팅",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01906827&bidPbancOrd=000"
+    },
+    {
       "dday": "D-3",
       "deadline": "2026.12.31",
       "agency": "나라장터 ((주)굿먼데이)",
@@ -2403,41 +2439,19 @@
       "title": "2027년 (재)스마트팜연구개발사업단 홍보물(매거진 및 SNS 콘텐츠) 제작 용역",
       "keywords": "SNS · 콘텐츠 · 홍보",
       "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01913608&bidPbancOrd=000"
-    },
-    {
-      "dday": "D-2",
-      "deadline": "2026.12.30",
-      "agency": "나라장터 (전북특별자치도 정읍시)",
-      "budget": "4,439만 원",
-      "budget_krw": 44392000,
-      "tier": "전략추천",
-      "title": "2027년 정읍시 블로그 및 SNS 콘텐츠 제작 및 운영 용역 수의계약 안내공고",
-      "keywords": "콘텐츠 제작 · SNS · 콘텐츠",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921445&bidPbancOrd=000"
-    },
-    {
-      "dday": "D-8",
-      "deadline": "2027.01.05",
-      "agency": "나라장터 (전북특별자치도 전주시 의회사무국)",
-      "budget": "4,202만 원",
-      "budget_krw": 42020000,
-      "tier": "전략추천",
-      "title": "2027년 전주시의회 유튜브 영상 콘텐츠 제작",
-      "keywords": "콘텐츠 제작 · 유튜브 · 콘텐츠",
-      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919032&bidPbancOrd=000"
     }
   ],
   "market": [
     {
       "name": "KOSPI",
       "value": "5,246.43",
-      "change": "+1.80%",
+      "change": "+1.86%",
       "dir": "up"
     },
     {
       "name": "KOSDAQ",
       "value": "737.23",
-      "change": "-0.84%",
+      "change": "-1.30%",
       "dir": "down"
     },
     {
@@ -2454,14 +2468,14 @@
     },
     {
       "name": "원/달러",
-      "value": "1,332.8원",
-      "change": "-0.72%",
-      "dir": "down"
+      "value": "1,336.0원",
+      "change": "+0.34%",
+      "dir": "up"
     },
     {
       "name": "원/100엔",
-      "value": "821.0원",
-      "change": "-1.14%",
+      "value": "822.9원",
+      "change": "-0.06%",
       "dir": "down"
     }
   ]
