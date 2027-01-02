@@ -2,36 +2,36 @@
   "date": "2027-01-02",
   "weekday": "토",
   "dateLabel": "2027.01.02 (토) · 07:00 업데이트",
-  "generatedAt": "2027-01-02 11:33:07",
-  "addedAdsToday": 4,
+  "generatedAt": "2027-01-02 11:33:20",
+  "addedAdsToday": 0,
   "signals": [
     {
       "badge": "드라마",
       "color": "var(--purple)",
-      "href": "#article-10",
-      "title": "힐러리 더프 등 유명인들의 새해 전야 파티 및 레드카펫 모습(2026년 12월)",
-      "desc": "LA의 악천후로 인한 '듄: Part Three' 월드프리미어 연기와 함께 여러 유명인들의 새해 전야 행사 참석 모습을 담은 기사입니다."
+      "href": "#article-1",
+      "title": "중국, AI 숏드라마 이어 'AI 예능' 열풍...주요 방송사도 제작 나서",
+      "desc": "중국에서 AI 숏드라마에 이어 AI 예능 제작 열풍이 불고 있으며, 주요 방송사들도 참여하기 시작했다."
     },
     {
       "badge": "AI",
       "color": "var(--blue)",
-      "href": "#article-1",
-      "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단",
-      "desc": "공공분야 AI에이전트 전화 서비스에 대한 가이드라인이 마련되며, 상담사가 통화 종료를 판단하는 방식으로 운영될 예정이다."
+      "href": "#article-5",
+      "title": "美 영상 AI 힉스필드, 아르투와 손잡고 한국 시장 공략",
+      "desc": "미국의 영상 AI 기업 힉스필드가 국내 기업 아르투와 협력하여 한국 시장 진출을 추진하고 있다."
     },
     {
       "badge": "YT",
       "color": "var(--rose)",
-      "href": "#article-5",
+      "href": "#article-9",
       "title": "베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명",
-      "desc": "베스티의 곡 '연애의 조건'이 역주행 열풍을 일으키며 유튜브 월간 시청자 2억명을 돌파했다."
+      "desc": "베스티의 '연애의 조건'이 역주행하며 유튜브 월간 시청자 2억명을 돌파했다."
     },
     {
-      "badge": "입찰",
-      "color": "var(--teal)",
-      "href": "#govSection",
-      "title": "공공 입찰·지원사업 20건 · 유튜브 분석 11개 채널 · 광고 DB 82건",
-      "desc": "방송영상콘텐츠 제작지원 드라마 악몽 후반작업 VFX/CG 제작 용역"
+      "badge": "서울랜드",
+      "color": "var(--amber)",
+      "href": "#article-13",
+      "title": "온 가족이 함께 즐기는 특별한 겨울…서울랜드",
+      "desc": "서울랜드가 가족이 함께 즐길 수 있는 겨울 특별 프로그램을 운영 중이다."
     }
   ],
   "dramaMetrics": {
@@ -606,18 +606,74 @@
   },
   "articles": [
     {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "AI타임스",
+      "trusted": true,
+      "date": "2026.12.30",
+      "title": "중국, AI 숏드라마 이어 'AI 예능' 열풍...주요 방송사도 제작 나서",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkNWtFVWtRODFMUjZ4N3lQcGZNNjYtLS1FM3VXU1dVQkU1RUVzeFNVcHhJX1RLTlFRQUFLaTZvV21kRDJrMm43T0taTUhEZGJnVzBrb25OTE5pS2h6dVA1U2prRkJIV3Yxd3c?oc=5",
+      "raw_summary": "중국, AI 숏드라마 이어 'AI 예능' 열풍...주요 방송사도 제작 나서 AI타임스",
+      "id": 1,
+      "summary": "중국에서 AI 숏드라마에 이어 AI 예능 제작 열풍이 불고 있으며, 주요 방송사들도 참여하기 시작했다."
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "조선일보",
+      "trusted": true,
+      "date": "2026.12.30",
+      "title": "'오빠' 가고 '거거' 온다… 중국 드라마 급부상에 K콘텐츠 흔들리나",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUlTMGJGaEVHNTdWZzVZbC1rTVRMWGhJbTFCUjNXVE9qdVItSGd2SEJjdGJrbUY1MlVxa3V4cUMxdUhIWnRqYWlXd2lyMFh2cDFmbHpxeFZrSjVOS0k3cGVmTkFUaUFyMGEtYWltc2dxanB1MHdjLU02QVVCckpDUURhMFUwcnNZaE1rc1ZkeFotNXg2?oc=5",
+      "raw_summary": "‘오빠’ 가고 ‘거거’ 온다… 중국 드라마 급부상에 K콘텐츠 흔들리나 조선일보",
+      "id": 2,
+      "summary": "중국 드라마의 급부상으로 한류 콘텐츠의 영향력이 약해지고 있는 상황이 발생하고 있다."
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "iMBC 연예",
+      "trusted": true,
+      "date": "2026.12.30",
+      "title": "'흑백'이냐 '현혹'이냐…넷플릭스VS디즈니+, 새해 첫주 대작 맞대결",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BV3haVU5rSExMWWdVazNfOVBIVkFsTHJQSEFOOXEtdnNEUzhXcEFYTWRGLXhMdnBDQjVxQURlMF9YMG8ta1RLYnJqRWNKVUQyR215aQ?oc=5",
+      "raw_summary": "'흑백'이냐 '현혹'이냐…넷플릭스VS디즈니+, 새해 첫주 대작 맞대결 iMBC 연예",
+      "id": 3,
+      "summary": "넷플릭스와 디즈니+가 새해 첫주에 대작 콘텐츠를 동시에 출시하며 스트리밍 시장 경쟁을 벌이고 있다."
+    },
+    {
+      "group": "drama",
+      "cat": "드라마",
+      "media": "언론기사",
+      "must_include": false,
+      "source": "iMBC 연예",
+      "trusted": true,
+      "date": "2026.12.30",
+      "title": "[TV톡] 반등 노린 KBS의 승부수, 2026년 성적표는 '씁쓸'",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwS1FXc1liQVp0U3ltdUU1UDFkZnJITGVRRXJ2c2JFYURFdXJFanc2dTlSUi1qb1pmc3p6YTlWc1o1bWRiVzhLRm1BUURQNlNTSzRoOQ?oc=5",
+      "raw_summary": "[TV톡] 반등 노린 KBS의 승부수, 2026년 성적표는 '씁쓸' iMBC 연예",
+      "id": 4,
+      "summary": "KBS가 시청률 반등을 노렸지만 2026년 성적이 기대에 미치지 못했다."
+    },
+    {
       "group": "ai",
       "cat": "AI",
       "media": "언론기사",
       "must_include": false,
-      "source": "전자신문",
+      "source": "매일경제",
       "trusted": true,
       "date": "2026.12.30",
-      "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sUS0yLWFXSnBnal92ZDExZkxyUlVpNzhVMG5WcDVHbzBlSU4xM1cwWmNJYURmVzdwYmdTRDlhMUVfa21NemdDUThRZnFDdw?oc=5",
-      "raw_summary": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단 전자신문",
-      "id": 1,
-      "summary": "공공분야 AI에이전트 전화 서비스에 대한 가이드라인이 마련되며, 상담사가 통화 종료를 판단하는 방식으로 운영될 예정이다."
+      "title": "美 영상 AI 힉스필드, 아르투와 손잡고 한국 시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYa1ZtUjFadFdxRXBCVFdxNjBBR3R1dE1CSFpYZXZIVURaemtGaVV5eUZzRGdGaUtnNWpDYURxRXpMVnh6c29LTThIa2R0Zw?oc=5",
+      "raw_summary": "美 영상 AI 힉스필드, 아르투와 손잡고 한국 시장 공략 매일경제",
+      "id": 5,
+      "summary": "미국의 영상 AI 기업 힉스필드가 국내 기업 아르투와 협력하여 한국 시장 진출을 추진하고 있다."
     },
     {
       "group": "ai",
@@ -630,8 +686,8 @@
       "title": "문체부 예산 9조원 시대…AI가 K콘텐츠 성장 공식 바꾼다",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETElQMzN2SnVrRHRVOHh4clpuYmRTTVY1dWVXYklfVVRoNlhlVThvT25UWVpKMmNMZDZMMEsyT0M2aG01MEpqbDJ2VjJITGdDd1ZhSDNB?oc=5",
       "raw_summary": "문체부 예산 9조원 시대…AI가 K콘텐츠 성장 공식 바꾼다 지디넷코리아",
-      "id": 2,
-      "summary": "문화체육관광부 예산이 9조원대로 편성되면서 AI 기술이 한류 콘텐츠의 성장 방식을 혁신할 것으로 전망된다."
+      "id": 6,
+      "summary": "문화체육관광부 예산이 9조원 규모로 확대되며 AI가 K콘텐츠 성장의 핵심 요소로 부상하고 있다."
     },
     {
       "group": "ai",
@@ -644,8 +700,8 @@
       "title": "인간 기억으로 뜬 AI 아이돌의 '인간 착취'",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUV1JhWXktdzFsZjBDemNlVnBEOGlxU2lNaUFiRWp2d0g1TWkwVFN0Q2VTdXF4VlQ4WnM2MmpuZTh0WXdibkRJZ1pVSUwyRW5DVF9xZjVn?oc=5",
       "raw_summary": "인간 기억으로 뜬 AI 아이돌의 ‘인간 착취’ 중앙일보",
-      "id": 3,
-      "summary": "인간의 기억과 데이터를 학습한 AI 아이돌 서비스에서 인간 착취 문제가 제기되고 있다."
+      "id": 7,
+      "summary": "실제 인간의 기억과 데이터를 활용한 AI 아이돌의 윤리 문제와 인간 착취 우려가 제기되고 있다."
     },
     {
       "group": "ai",
@@ -658,8 +714,8 @@
       "title": "인간과 '디지털 직원' 함께 일한다…美 AI 기업의 성장 공식",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByeDNzTjVTYmpVb3VSWVNDQzQySTNMVTlEdnhhbEtxckVaemdGR2NlWEpxRVh6OFFOMGJtM3VPa3FpVkNJanFPajVwMV9CTmhLZ0E5ZklCNkZfOXdTQjF2TzBJZnlWSnE4ZS1aOdIBckFVX3lxTE9ZdnlsNlM1OVdzejJ3alJsNVNVVGVFRlh6RWl1MjhDZWdVQVQ5R0wxSndNVnlUNlA1S3JRSEh6TnRwaVZBOWRRTGZ3QTB0Wkc4cGo1RVZwQ3ZWOU1OTzJId3JvOV83VTMxUmlMX1lSX1Jodw?oc=5",
       "raw_summary": "인간과 '디지털 직원' 함께 일한다…美 AI 기업의 성장 공식 머니투데이",
-      "id": 4,
-      "summary": "미국의 AI 기업들이 인간 직원과 디지털 직원(AI)을 협력시키는 방식으로 비즈니스 성장을 이루고 있다."
+      "id": 8,
+      "summary": "미국 AI 기업들이 인간과 디지털 직원을 함께 활용하는 방식으로 성장하고 있다."
     },
     {
       "group": "youtube",
@@ -672,8 +728,8 @@
       "title": "베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85b2pCT05PbVk1X1FUTkZVTEp3dlFDVVBYS2FIN19hQm5zSVpJZy1URHU1blcxZzQ1WjhDNHVFS3FfWGVXMlpvSlJtQmdlbmZaSzVrNEtqM1dudFXSAWBBVV95cUxNUUh5Wjl0ZnhQb0pVdXBybVJfVmdMTHhDaXFUQlhWUDFTak5IUzVmRGV0MDFfM0o1elRDMHRmLW5ubmhDRzhRUzVXV1JyLUM4UlVZbFd6cGJzQVFUbGNReVI?oc=5",
       "raw_summary": "[가요소식] 베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명 연합뉴스",
-      "id": 5,
-      "summary": "베스티의 곡 '연애의 조건'이 역주행 열풍을 일으키며 유튜브 월간 시청자 2억명을 돌파했다."
+      "id": 9,
+      "summary": "베스티의 '연애의 조건'이 역주행하며 유튜브 월간 시청자 2억명을 돌파했다."
     },
     {
       "group": "youtube",
@@ -686,8 +742,8 @@
       "title": "베스티, 유튜브 월간 시청자 2억명 돌파…전 세계가 빠진 '연애의 조건'",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tSDNoSGk2Y2I0Y0lwRHowTU5xa0tiLWt4VkNsSHJrTDJjMGROUzdDbS1hUHg0dUJZT1VxLVJPWHd2M2FMSGVNZDl4eGlvdTNjalNz?oc=5",
       "raw_summary": "베스티, 유튜브 월간 시청자 2억명 돌파…전 세계가 빠진 ‘연애의 조건’ 매일경제",
-      "id": 6,
-      "summary": "베스티가 유튜브 월간 시청자 2억명을 기록하며 '연애의 조건'으로 전 세계적 인기를 얻고 있다."
+      "id": 10,
+      "summary": "베스티 '연애의 조건'이 전 세계적 인기로 유튜브 월간 시청자 2억명을 기록했다."
     },
     {
       "group": "youtube",
@@ -700,8 +756,8 @@
       "title": "'역주행' 베스티, 유튜브 월간 시청자 2억명 돌파",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUbmdJcHY3OVlsSk8xNVNOTm1zaWU5S1J6d1h0MVdpRjZ3VEIzZnctZUhoNllNLVVkVEtDT2pCTDljTHJqMWtfWTcxbXV1bm5CU1pwLW1wUV9KRkVTVDhDZdIBeEFVX3lxTE03Q0M1dlVGMHhyYmNvQ3A1bU5McUhOSTl2dENUNV80eXlmU3FzVkh2Q1JkdHZ6ZUFwQ3otYzNFMEw2ZWdLRzhUNmJoS1BRMkZJRnZQRnd2Tlo4b2FjeEpicGpLeVZmSVU3SnNkdW00WEdQdzk2SHZndA?oc=5",
       "raw_summary": "'역주행' 베스티, 유튜브 월간 시청자 2억명 돌파 뉴시스",
-      "id": 7,
-      "summary": "역주행 중인 베스티가 유튜브 월간 시청자 2억명을 달성했다."
+      "id": 11,
+      "summary": "베스티가 역주행곡으로 유튜브 월간 시청자 2억명을 돌파했다."
     },
     {
       "group": "youtube",
@@ -714,8 +770,50 @@
       "title": "유튜브 쇼츠 리믹스 6가지 착각, 내 쇼츠는 기본으로 열려 있습니다",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDay1acG9xZ3JjdEdaMVZOWnE4Y2l0X1ZyclBSRkctcmtCMVV0eHk4ZkRUS0xNVGxGWGtjMXRXRjBKdXJxLXdrLVFsOWVmM3NHdXdIWlFEZnVzMkZrcnFRRS1rRms1ZHJXSG5vdVZn?oc=5",
       "raw_summary": "유튜브 쇼츠 리믹스 6가지 착각, 내 쇼츠는 기본으로 열려 있습니다 오픈애즈",
-      "id": 8,
-      "summary": "유튜브 쇼츠 리믹스 기능에 대한 일반적인 오해 6가지를 설명하며, 사용자의 쇼츠가 기본적으로 열려 있다는 점을 강조합니다."
+      "id": 12,
+      "summary": "유튜브 쇼츠 리믹스 기능의 6가지 흔한 오해를 설명한다."
+    },
+    {
+      "group": "etc",
+      "cat": "기타 · 서울랜드",
+      "media": "언론기사",
+      "must_include": true,
+      "source": "뉴시스",
+      "trusted": true,
+      "date": "2026.12.19",
+      "title": "온 가족이 함께 즐기는 특별한 겨울…서울랜드",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZSXhnZ1ZONWdqaGgzOW9lVGVMTGJIVDhlZUQxNWR6M0tjRDEyTE9qUzltbktQc0ZiY0UwaE1IclR6aUtDRlNnd1V6RVVsZVFtQTVIdUFxOVNDZFRFQ2txQdIBeEFVX3lxTE55akdjS0ExS1VhT29CR2tiZlBhOGtjdnZfS0l0Vm5qZkFVY1VUY2tQb3FtNnY3Zm9oeHR1aHNjVXRZNGtBNlY4ZnBNSm1SeFlrN2w3MEhKSWo2XzlOR0d6VGIydjZPNGlTbExONFdUV1JXNmJLV3NZdA?oc=5",
+      "raw_summary": "온 가족이 함께 즐기는 특별한 겨울…서울랜드 뉴시스",
+      "id": 13,
+      "summary": "서울랜드가 가족이 함께 즐길 수 있는 겨울 특별 프로그램을 운영 중이다."
+    },
+    {
+      "group": "etc",
+      "cat": "기타 · 서울랜드",
+      "media": "언론기사",
+      "must_include": true,
+      "source": "이데일리",
+      "trusted": true,
+      "date": "2026.12.29",
+      "title": "\"오후 7시에 새해맞이\"…서울랜드, 눈썰매장 열고 신년축제",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWlItbUMxcXdyQ2FHcnd5Y1F2Rm9CVEhBOEZPMjJXc2F3Wl96SnRiM3ZIeVlOcUZLVzZ5Z3RYZUNHZWZfTU4wNmVfTjJCdFg4VFRxNTBDUlVlaExGRFNLb0dqZ2NtQWozNXJQNG5QM1RSQ0V5YkIzQVI3Mld1RWhJdA?oc=5",
+      "raw_summary": "\"오후 7시에 새해맞이\"…서울랜드, 눈썰매장 열고 신년축제 이데일리",
+      "id": 14,
+      "summary": "서울랜드가 눈썰매장과 신년축제를 개최하며 오후 7시 새해맞이 행사를 진행한다."
+    },
+    {
+      "group": "etc",
+      "cat": "기타 · 서울랜드",
+      "media": "언론기사",
+      "must_include": true,
+      "source": "스포츠동아",
+      "trusted": true,
+      "date": "2026.12.29",
+      "title": "서울랜드의 새해는 오후 7시에 온다…천원 운세에 200인 양몰이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTdVIwaXhDTHlYNmFtMkZGak52MnBzVTd5eUo1Z29DSEd0LXdGdkNMN185UjhhMUxFLUI2WEhSSnVOZmNFYm5mSnhXZ1JERzV2Sy1ldXpwTVVDeVZHay1LclJKRXlqU1BWNWlMdFNQQQ?oc=5",
+      "raw_summary": "서울랜드의 새해는 오후 7시에 온다…천원 운세에 200인 양몰이 [PS] 스포츠동아",
+      "id": 15,
+      "summary": "서울랜드가 새해맞이 특별 행사를 개최하며 오후 7시 개장, 천원의 운세 서비스와 200명 규모의 양몰이 행사 진행."
     },
     {
       "group": "ai",
@@ -725,11 +823,11 @@
       "source": "TechCrunch AI",
       "trusted": true,
       "date": "2027.01.01",
-      "title": "소셜미디어를 계속 사용한다면 피드 통제권을 되찾는 방법",
+      "title": "소셜 미디어를 계속 사용한다면 피드 제어권을 되찾는 방법",
       "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
       "raw_summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
-      "id": 9,
-      "summary": "소셜미디어 완전 탈퇴는 어렵지만, 피드를 정리하고 자신의 필요에 맞게 조정하여 더 나은 경험을 만들 수 있는 방법을 제시합니다."
+      "id": 16,
+      "summary": "소셜 미디어 완전 탈퇴가 어렵다면, 피드를 재정비하고 자신의 필요에 맞게 조정하는 실질적인 방법들을 제시한다."
     },
     {
       "group": "drama",
@@ -739,11 +837,11 @@
       "source": "Variety Digital",
       "trusted": true,
       "date": "2027.01.01",
-      "title": "힐러리 더프 등 유명인들의 새해 전야 파티 및 레드카펫 모습(2026년 12월)",
+      "title": "힐러리 더프, 라이언 식레스트 등 셀럽들의 뉴욕 이브 축제 참석 (2026년 12월)",
       "url": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
       "raw_summary": "December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and high winds. When the (dry) carpet was eventually rolled out, Zendaya, Timothée Chalamet, Anya Taylor-Joy and Florence […]",
-      "id": 10,
-      "summary": "LA의 악천후로 인한 '듄: Part Three' 월드프리미어 연기와 함께 여러 유명인들의 새해 전야 행사 참석 모습을 담은 기사입니다."
+      "id": 17,
+      "summary": "로스앤젤레스 날씨 악화로 '듄 파트3' 월드프리미어가 연기되었으며, 제니다 등 셀럽들의 뉴이어스 이브 행사 참석 소식."
     }
   ],
   "channels": [
@@ -759,7 +857,7 @@
       "video_title": "떡볶이 2000원 탕수육 4000원?!😳 광주 상추튀김이 유명한 40년 전통 호야분식에서 전메뉴 시켰더니...",
       "video_url": "https://www.youtube.com/watch?v=mdEkN-t7RR0",
       "guest": "단독 진행",
-      "feature": "광주 40년 전통 호야분식 전메뉴 리뷰, 가성비 갓성비 먹방",
+      "feature": "광주 40년 전통 호야분식의 전메뉴 리뷰",
       "ad_type": "커머스",
       "ad_brand": "굿쯔, 가든즈",
       "ad_industry": "브랜드/소비재",
@@ -771,31 +869,31 @@
       "channel": "백종원 PAIK JONG WON",
       "channel_url": "https://www.youtube.com/@paik_jongwon",
       "subscribers": "구독자 578만명",
-      "views": "조회수 12.5만회",
+      "views": "조회수 13.0만회",
       "published": "2일 전",
-      "video_id": "AgzYXyMSALY",
-      "video_title": "초간단 술안주 3종 모음",
-      "video_url": "https://www.youtube.com/watch?v=AgzYXyMSALY",
+      "video_id": "qrmxD0oQT94",
+      "video_title": "[출장 중 배고파_워싱턴 D.C.] 아침부터 치킨을 먹는다고요? 와플까지 곁들인 미국식 아침 한 상",
+      "video_url": "https://www.youtube.com/watch?v=qrmxD0oQT94",
       "guest": "단독 진행",
-      "feature": "초간단 술안주 3종 레시피, 백걸리와의 페어링",
-      "ad_type": "PPL+커머스",
-      "ad_brand": "백걸리",
+      "feature": "워싱턴 D.C.의 파운딩 파머스에서 즐기는 미국식 아침",
+      "ad_type": "없음",
+      "ad_brand": "",
       "ad_industry": "브랜드/소비재",
-      "description": "00:04 : 새꼬막\n02:31 : 들기름두부구이\n04:15 : 매콤곤약볶음\n\n오늘 밤은 새꼬막, 들기름두부구이, 매콤곤약볶음에 백걸리 한 잔이오!\n\n👉구매 바로 가기 : https://smartstore.naver.com/paiksool\n\n“이 영상은 크리에이터 브랜드 홍보가 포함되어 있으며,\n크리에이터가 판매에 따른 일정 수익을 갖습니다.”\n\n경고 : 지나친 음주는 뇌졸중, 기억력 손상이나 치매를 유발합니다.\n음주운전은 자신과 다른 사람의 생명을 위태롭게 할 수 있습니다.\n임신 중 음주는 기형아의 출생 위험을 높입니다.\n\n#백종원 #백걸리 #새꼬막 #들기름두부구이 #매콤곤약볶음"
+      "description": "워싱턴 D.C.에서 먹은 푸짐한 미국식 아침 한 상입니다 🍗🧇\n농장에서 가져온 신선한 재료로 요리하는 파운딩 파머스에 다녀왔는데요\n바삭하게 튀긴 치킨에 와플, 부드러운 스크램블 에그까지!각각 먹어도 익숙한 음식들이 한 접시에 모였습니다 😋\n\n여기에 하얀 슈거파우더를 듬뿍 입힌 동그란 베녜와 \n달콤한 한입에 곁들이는 커피 한 모금까지 ☕\n\n출장 중 아침부터 제대로 든든하게 챙겨 먹었네요~\n\n—————————————\n\n＜계 산 서＞\n브렉퍼스트 치킨 & 와플 2개 39.98달러\n파운딩 파머스 브렉퍼스트 1개 16.99달러\n(스테이크 선택 시 추가금 5.00달러)\n엉클 벅스 베녜 1개 13.50달러\n커피 3잔 14.97달러\n\n————————————\n\n합계 : 90.44달러(USD)(3인 기준 / 1인당 약 40,400원)\n※ 세금 및 팁 미포함\n※ 가격 및 원화 환산 금액은 영상 기준입니다\n\n==================================\n📍 배고파 지도 : https://maps.app.goo.gl/5TBYPt6DpK8VLBPDA\n\n#백종원 #배고파 #워싱턴DC"
     },
     {
       "tier": "메가",
       "tierLabel": "메가 (금업로드→토리포트)",
       "channel": "디글 :Diggle",
-      "channel_url": "https://www.youtube.com/@youquizontheblock_official",
-      "subscribers": "구독자 121만명",
+      "channel_url": "https://www.youtube.com/@Diggle",
+      "subscribers": "집계중",
       "views": "조회수 1.7만회",
       "published": "16시간 전",
       "video_id": "64iTkCKXVVA",
       "video_title": "[#유퀴즈온더블럭] 대상만 22번 받은 국민 MC의 무게🏆 우리들의 위대한 쇼맨 유재석이 털어놓는 '인간 유재석'의 이야기💌",
       "video_url": "https://www.youtube.com/watch?v=64iTkCKXVVA",
       "guest": "유재석",
-      "feature": "유재석의 인간적 면모 공개, 대상 22회 수상 MC의 이야기",
+      "feature": "유퀴즈온더블럭 출연, 유재석의 인간적 이야기 공개",
       "ad_type": "PPL",
       "ad_brand": "티빙",
       "ad_industry": "브랜드/소비재",
@@ -813,7 +911,7 @@
       "video_title": "매일 면 뽑는 라멘집ㅣ면성재",
       "video_url": "https://www.youtube.com/watch?v=XikHJyNEqiY",
       "guest": "단독 진행",
-      "feature": "매일 면을 뽑는 라멘점 방문, 수제 면 라멘 제조 과정",
+      "feature": "매일 면을 뽑는 라멘집 '마시타야 켄이치' 방문",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
@@ -822,20 +920,20 @@
     {
       "tier": "메가",
       "tierLabel": "메가 (금업로드→토리포트)",
-      "channel": "픽잇 :Pick it",
+      "channel": "스튜디오 수제",
       "channel_url": "https://www.youtube.com/@STUDIO_SUZE",
       "subscribers": "구독자 126만명",
-      "views": "조회수 11.3만회",
-      "published": "1일 전",
-      "video_id": "iLDJXdNSwGg",
-      "video_title": "[전참시] 호박즙으로 붓기 빼자마자 바로 먹는ㅋㅋ 풍자 연예대상 대기실 먹방 MBC240113방송 #전지적참견시점 #풍자 #신기루",
-      "video_url": "https://www.youtube.com/watch?v=iLDJXdNSwGg",
+      "views": "조회수 222.2만회",
+      "published": "1년 전",
+      "video_id": "QkURfyDZuTw",
+      "video_title": "겨울 여행 대장 통영❄️ 제철 맞은 굴왕국에서 찾은 필승 맛집 1위🥇| 또간집 EP.68",
+      "video_url": "https://www.youtube.com/watch?v=QkURfyDZuTw",
       "guest": "풍자",
-      "feature": "전참시 연예대상 대기실 먹방, 호박즙 부기 제거 비법",
-      "ad_type": "없음",
-      "ad_brand": "",
+      "feature": "겨울 통영 여행, 제철 굴 맛집 투어 및 먹방",
+      "ad_type": "PPL",
+      "ad_brand": "유료광고/커머스 감지 (영상 더보기 확인)",
       "ad_industry": "브랜드/소비재",
-      "description": "#전지적참견시점 #풍자 #신기루 #이국주\n\n[전지적 참견 시점] 토요일 밤 11시 10분 방송!\n\nMBC 예능 디제잉- 너의 취향을 픽잇!\n픽잇 :Pick it 바로가기👉\nwww.youtube.com/@_pickit"
+      "description": "전국구 1등 맛집만 모인 겨울 여행대장 통영에서 역대급 제철 음식 먹고 왔습니다..\n통영시 전체가 다 삐라맛이었던 찐찐찐로컬분들의 또간집.. 그리고 통영에 진심이 된 풍자의 새해 첫 먹방\n\n#풍자 #또간집 #먹방\n또간집 69화  창원 편 (1월 31일 6시 30분) 재밌는 거 올라온다\n\n[ 또간집 선서 ] \n✋🏻맛집 광고✋🏻 \n✋🏻맛집 협찬✋🏻 \n✋🏻맛집 비즈니스✋🏻 \n안 받겠습니다.\n \n- 하지만.. 풍자가 쫌.. 많이 먹어요.. - \n🙆‍♀️맛집 외 광고 / 협찬 / 비즈니스🙆‍♀️\nsuze.official@studiosuze.co.kr"
     },
     {
       "tier": "경쟁",
@@ -849,7 +947,7 @@
       "video_title": "[맛객리우] 국내 대표 미식 유튜버들과 함께한 1인 50만 원 중식 코스! (with 비밀이야, 더들리)",
       "video_url": "https://www.youtube.com/watch?v=C8qrgPyiap8",
       "guest": "비밀이야, 더들리",
-      "feature": "국내 미식 유튜버 협업, 1인 50만 원 중식 코스 리뷰",
+      "feature": "국내 미식 유튜버와 함께한 1인 50만 원 중식 코스",
       "ad_type": "PPL",
       "ad_brand": "비밀이야",
       "ad_industry": "브랜드/소비재",
@@ -860,36 +958,36 @@
       "tierLabel": "vs 살찐삼촌 (간편요리/숏폼)",
       "channel": "1분요리 뚝딱이형",
       "channel_url": "https://www.youtube.com/@1mincook",
-      "subscribers": "집계중",
+      "subscribers": "구독자 305만명",
       "views": "조회수 5.1만회",
       "published": "18시간 전",
       "video_id": "Db1AenX4HLY",
-      "video_title": "이렇게 맛있는 걸 왜 맨날 국물에만 넣어 먹었을까요?",
+      "video_title": "햄이랑 소시지 지겨우신 분들 이거 한번 사 보세요!",
       "video_url": "https://www.youtube.com/watch?v=Db1AenX4HLY",
       "guest": "단독 진행",
-      "feature": "유부를 국물이 아닌 덮밥으로 요리하는 신개념 레시피",
-      "ad_type": "없음",
-      "ad_brand": "",
+      "feature": "유부제육과 유부계란덮밥 요리 레시피",
+      "ad_type": "커머스",
+      "ad_brand": "뚝딱이형 푸드몰",
       "ad_industry": "브랜드/소비재",
       "description": "유부제육과 유부계란덮밥 레시피입니다.\n블로그와 뚝딱이형 푸드몰은 아래 링크에서 확인하실 수 있습니다.\nhttps://litt.ly/1mincook\n시청해 주셔서 감사합니다.\n#유부 #돼지불고기양념 #레시피"
     },
     {
       "tier": "경쟁",
       "tierLabel": "vs 뭐먹사 (디저트/신상)",
-      "channel": "이상한 과자가게  weird sweets shop",
-      "channel_url": "https://www.youtube.com/@sweetshop_s2",
-      "subscribers": "구독자 166만명",
-      "views": "조회수 49.6만회",
-      "published": "1년 전",
-      "video_id": "nMth9eqj1bk",
-      "video_title": "새벽에 갑자기 망고아이스크림을 만들어봤는데요..(대환장 방법으로요)",
-      "video_url": "https://www.youtube.com/watch?v=nMth9eqj1bk",
+      "channel": "헝그리도넛",
+      "channel_url": "https://www.youtube.com/@%ED%97%9D%EA%B7%B8%EB%A6%AC%EB%8F%84%EB%84%9B",
+      "subscribers": "집계중",
+      "views": "조회수 5,847회",
+      "published": "1일 전",
+      "video_id": "AR8tLUwALhY",
+      "video_title": "한 번 뜯으면 멈출 수 없다! 대한민국을 홀린 악마의 과자 15가지",
+      "video_url": "https://www.youtube.com/watch?v=AR8tLUwALhY",
       "guest": "단독 진행",
-      "feature": "새벽 즉흥 제작, 대환장 방법의 망고아이스크림 제조",
+      "feature": "한국인이 못 끊는 악마의 과자 15가지 스토리텔링",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
-      "description": "#디저트 #dessert #아이스크림"
+      "description": "딱 하나만 먹으려고 뜯었는데, 정신 차려 보니 봉지를 털고 있던 적 있으시죠? 여러분 잘못이 아닙니다. 그 과자가 너무했던 거예요.\n교실에서 몰래 부숴 먹던 생라면에서 나온 뿌셔뿌셔, 공장 화재로 사라졌다 돌아온 과자, 자기가 만든 과자 통에 묻어 달라고 한 사람까지. 한국인이 못 끊는 과자 15가지에 숨은 이야기를 모았습니다.\n\n딱 하나만 가져갈 수 있다면, 여러분의 최애 과자는 무엇인가요? 댓글로 남겨 주세요.\n\n0:00 딱 하나만 먹으려고 했는데\n0:29 뿌셔뿌셔\n1:35 빈츠\n2:18 국산 과자 중 이름이 제일 긴 과자\n2:58 쵸코하임\n3:59 공장이 불타 사라졌던 과자\n5:06 스윙칩\n5:48 회의실 혼잣말이 이름이 된 과자\n6:40 먹태깡\n7:32 비쵸비\n8:20 꼬북칩\n9:16 제크\n10:10 칙촉\n11:07 도도한나쵸\n11:43 자기가 만든 과자 통에 묻힌 남자\n13:01 허니버터칩\n14:10 우리가 한 봉지 앞에서 무너지는 이유\n14:53 딱 하나만 고른다면?\n\n※ 소개 순서는 순위가 아닙니다. 판매량과 매출은 각 기사가 나온 때의 수치입니다.\n\n#과자 #추억의과자 #편의점과자\n\n■ 영상 일부 인용\nyoutu.be/1w0kPwWfs3M\nyo"
     },
     {
       "tier": "경쟁",
@@ -902,8 +1000,8 @@
       "video_id": "kzcViPcQPAg",
       "video_title": "타파스 노포 도장깨기!😤부하들 참교육하고 왔습니다 | 바르셀로나 타파스 투어",
       "video_url": "https://www.youtube.com/watch?v=kzcViPcQPAg",
-      "guest": "단독 진행",
-      "feature": "바르셀로나 타파스 노포 9곳 투어, 부하 참교육 미식 기행",
+      "guest": "부하들",
+      "feature": "바르셀로나 타파스 노포 9곳 투어 및 참교육",
       "ad_type": "PPL",
       "ad_brand": "urreria",
       "ad_industry": "브랜드/소비재",
@@ -921,29 +1019,11 @@
       "video_title": "(1시간 반복) 꿈꾸던 어른이 되었나요 | 한결같은현지네",
       "video_url": "https://www.youtube.com/watch?v=FKsXsGb0gjs",
       "guest": "단독 진행",
-      "feature": "1시간 반복 커버곡, 성수동 내추럴와인 바 '위하우스' 소개",
+      "feature": "1시간 반복 커버곡, 성수동 내추럴와인 바 소개",
       "ad_type": "없음",
       "ad_brand": "",
       "ad_industry": "브랜드/소비재",
       "description": "이렇게 하는 거 맞나요 ㅎㅎ 한 시간 반복 영상 요청이 있어서 올려봅니다.\n커버 풀 버전도 280만 뷰가 넘어가네요. \n\n이전 영상 댓글에 제가 성수동에서 운영 중인 내추럴와인 바 '위하우스'를 소개했었는데요. 생각보다 많은 분이 유튜브를 보고 예약해주시고 또 와서 격려도 해주시더라고요.\n\n멀리 사시는 구독자님들도 이 추운 계절에 가게까지 와주셔서 정말 감사하고 감동입니다. 과분한 사랑과 관심에 얼떨떨하고 행복하기도 한 요즘이네요.\n감기 조심하시고 항상 마음이 평안하시길, 새해 복 많이 받으시길 바라겠습니다!"
-    },
-    {
-      "tier": "급상승",
-      "tierLabel": "급상승 신규 채널",
-      "channel": "핫 인터페이스",
-      "channel_url": "https://www.youtube.com/@Hot_Interface",
-      "subscribers": "집계중",
-      "views": "조회수 1.1만회",
-      "published": "1일 전",
-      "video_id": "hS6XA-Eqwz8",
-      "video_title": "일본 먹방 1위 데려왔더니 한국 10위에 밀린 상황, 그런데 돈은 쯔양이 1위?",
-      "video_url": "https://www.youtube.com/watch?v=hS6XA-Eqwz8",
-      "guest": "단독 진행",
-      "feature": "한·일 여성 먹방 유튜버 TOP10 구독자·수입 비교 분석",
-      "ad_type": "PPL",
-      "ad_brand": "LG",
-      "ad_industry": "가전/테크",
-      "description": "한국과 일본의 여자 먹방 유튜버 TOP10을 화면 반반에 세우고 구독자와 수입을 비교했습니다.\n일본 1위 기노시타 유카가 한국 10위 조이에게 구독자 수로 밀린 이유, 그리고 구독자 6위 쯔양이 추정 수입에서는 한국 1위인 까닭을 봅니다.\n\n구독자 수: 유튜브 채널 표시 기준(2026년 12월 29일)\n월 광고수입: vidIQ 추정치(2026년 12월 28일). 본인이 공개한 금액이 아니며 협찬·굿즈 수입은 빠져 있습니다.\n순위는 이 영상에서 정한 기준으로 뽑은 여성 먹방 유튜버 10명씩입니다.\n\n0:00 10위·9위\n3:39 8위·7위\n6:29 6위 쯔양\n9:05 돈 얘기\n10:48 5위·4위\n13:46 3위·2위\n16:52 1위\n20:47 TOP3 막대\n\n출처\n유튜브 채널(한국): DONA 도나, HIU 하이유, Jane ASMR 제인, Hongyu ASMR 홍유, 설기양SULGI, [햄지]Hamzy, tzuyang쯔양, 쏘영 Ssoyoung, Eat with Boki, Fume, ZOEY ASMR\n유튜브 채널(일본): Yuka Kinoshita木下ゆうか, MIYU ASMR, HANGRY MONSTER, えびまよ【海老原まよい】, 大食い主婦 もぐちゃん, あ"
     }
   ],
   "week1Tracking": {
@@ -1163,7 +1243,7 @@
         "initial_text": "조회수 9.8만회"
       }
     ],
-    "totalTracked": 209
+    "totalTracked": 208
   },
   "advertisers": [
     {
@@ -1195,6 +1275,20 @@
       "url": "https://www.youtube.com/watch?v=64iTkCKXVVA"
     },
     {
+      "key": "1분요리 뚝딱이형::1분요리 뚝딱이형 푸드몰",
+      "program": "1분요리 뚝딱이형",
+      "channel_url": "https://www.youtube.com/@1mincook",
+      "tier": "경쟁",
+      "ad_type": "커머스",
+      "brand": "1분요리 뚝딱이형 푸드몰",
+      "industry": "브랜드/소비재",
+      "guest": "단독 진행",
+      "count": 2,
+      "date": "2027.01.02",
+      "video": "햄이랑 소시지 지겨우신 분들 이거 한번 사 보세요!",
+      "url": "https://www.youtube.com/watch?v=Db1AenX4HLY"
+    },
+    {
       "key": "백종원 PAIK JONG WON::백걸리",
       "program": "백종원 PAIK JONG WON",
       "channel_url": "https://www.youtube.com/@paik_jongwon",
@@ -1221,6 +1315,20 @@
       "date": "2027.01.02",
       "video": "일본 먹방 1위 데려왔더니 한국 10위에 밀린 상황, 그런데 돈은 쯔양이 1위?",
       "url": "https://www.youtube.com/watch?v=hS6XA-Eqwz8"
+    },
+    {
+      "key": "스튜디오 수제::유료광고/커머스 감지 (영상 더보기 확인)",
+      "program": "스튜디오 수제",
+      "channel_url": "https://www.youtube.com/@STUDIO_SUZE",
+      "tier": "메가",
+      "ad_type": "PPL",
+      "brand": "유료광고/커머스 감지 (영상 더보기 확인)",
+      "industry": "브랜드/소비재",
+      "guest": "풍자",
+      "count": 1,
+      "date": "2027.01.02",
+      "video": "겨울 여행 대장 통영❄️ 제철 맞은 굴왕국에서 찾은 필승 맛집 1위🥇| 또간집 EP.68",
+      "url": "https://www.youtube.com/watch?v=QkURfyDZuTw"
     },
     {
       "key": "채널십오야::유료광고/커머스 감지 (영상 더보기 확인)",
@@ -2187,20 +2295,6 @@
       "date": "2026.12.12",
       "video": "이번 팔도 홍콩반점 짬뽕은 구독자분들과 함께 먹어봤습니다",
       "url": "https://www.youtube.com/watch?v=9Un93gHYypM"
-    },
-    {
-      "key": "1분요리 뚝딱이형::1분요리 뚝딱이형 푸드몰",
-      "program": "1분요리 뚝딱이형",
-      "channel_url": "https://www.youtube.com/@1mincook",
-      "tier": "경쟁",
-      "ad_type": "커머스",
-      "brand": "1분요리 뚝딱이형 푸드몰",
-      "industry": "브랜드/소비재",
-      "guest": "단독 진행",
-      "count": 1,
-      "date": "2026.12.12",
-      "video": "이렇게 쉬운데 여태껏 왜 사 먹었죠?",
-      "url": "https://www.youtube.com/watch?v=_raJZCEGVGw"
     },
     {
       "key": "비밀이야 bimirya::유로까브",
